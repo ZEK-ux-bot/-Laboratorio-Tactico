@@ -6,7 +6,8 @@ en data/noticias.json con su fuente y fecha, para que Zek elija qué trabajar.
 
 Reglas:
 - Un titular nunca entra como "confirmado": entra como "rumor" si su redacción es
-  condicional ("podría", "estaría", "interesa"...) y como "reportado" si no.
+  condicional ("podría", "estaría", "interesa"...) o si el medio no está en CONFIABLES,
+  y como "reportado" solo si es firme y viene de un medio con historial.
 - No se duplican notas (mismo enlace o mismo titular).
 - Solo competiciones dentro de la cobertura de Once Ideal.
 - Antes de agregar, caduca rumores y reportes sin novedades (14 días).
@@ -81,9 +82,30 @@ def competicion(titulo: str) -> str | None:
     return None
 
 
-def estado_inicial(titulo: str) -> str:
+# Medios con historial (niveles 1-2 de MANUAL_GUIONES.md §19). Cualquier otro medio
+# (agregadores, portales de traducción, cuentas sin historial) entra como "rumor".
+CONFIABLES = {
+    "the athletic", "bbc", "bbc sport", "sky sports", "sky sport", "espn", "espn deportes", "reuters",
+    "associated press", "ap news", "efe", "agencia efe", "afp", "the guardian", "the times",
+    "the telegraph", "talksport", "marca", "as", "diario as", "mundo deportivo", "sport", "relevo",
+    "cadena ser", "cope", "el pais", "kicker", "bild", "sport bild", "lequipe", "rmc sport",
+    "la gazzetta dello sport", "gazzetta", "corriere dello sport", "sky sport italia", "record",
+    "a bola", "opta analyst", "the analyst", "goal", "goalcom", "fox sports", "tudn", "mediotiempo",
+    "espn mexico", "espn argentina", "marca usa", "uefacom", "uefa", "france 24", "flashscore", "flashscorees",
+    "bein sports", "dazn",
+}
+
+
+def confiable(medio: str) -> bool:
+    return normalizar(medio) in {normalizar(c) for c in CONFIABLES}
+
+
+def estado_inicial(titulo: str, medio: str = "") -> str:
+    """'reportado' solo si la redacción es firme Y el medio tiene historial; si no, 'rumor'."""
     low = titulo.casefold()
-    return "rumor" if any(p in low for p in CONDICIONAL) else "reportado"
+    if any(p in low for p in CONDICIONAL):
+        return "rumor"
+    return "reportado" if confiable(medio) else "rumor"
 
 
 def leer_feed(xml_texto: str, ahora: dt.datetime, max_dias: float = 2.5) -> list[dict]:
@@ -120,7 +142,7 @@ def leer_feed(xml_texto: str, ahora: dt.datetime, max_dias: float = 2.5) -> list
             continue
         salida.append({"titulo": titulo, "url": enlace, "medio": medio or "Google Noticias",
                        "fecha": fecha.date().isoformat(), "competicion": comp,
-                       "estado": estado_inicial(titulo)})
+                       "estado": estado_inicial(titulo, medio)})
     return salida
 
 
