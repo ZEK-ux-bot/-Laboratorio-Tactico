@@ -1,0 +1,43 @@
+name: Once Ideal · Radar de noticias
+
+# Todos los días a las 07:40 hora de Ciudad de México (13:40 UTC) revisa titulares
+# RSS y los agrega al registro (data/noticias.json) como "rumor" o "reportado".
+# NO publica nada: solo actualiza el registro para que Zek elija qué trabajar.
+on:
+  schedule:
+    - cron: "40 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: once-ideal-radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Dependencias
+        run: python -m pip install "requests>=2.31,<3"
+      - name: Pruebas de reglas editoriales
+        run: python -m unittest tests.test_noticias tests.test_radar -v
+      - name: Revisar titulares y actualizar registro
+        run: python src/radar.py
+      - name: Guardar el registro en el repo
+        run: |
+          if git diff --quiet -- data/noticias.json; then
+            echo "Sin notas nuevas."
+            exit 0
+          fi
+          git config user.name "once-ideal-radar"
+          git config user.email "once-ideal-radar@users.noreply.github.com"
+          git add data/noticias.json
+          git commit -m "radar: notas nuevas $(date -u +%F)"
+          git push

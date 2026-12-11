@@ -77,3 +77,19 @@ python src/guion.py historia --tema "El Ajax de Cruyff"
 ```
 
 El registro vive en `data/noticias.json` (queda versionado en el repo, como bitácora) y los borradores se guardan en `output/guiones/`.
+
+## Identidad visual
+
+Logo, paleta, tipografía, semáforo de la verdad y estilo de pizarra: [`marca/MARCA.md`](marca/MARCA.md). Todo se genera con `python src/marca.py`.
+
+## Radar de noticias (automático)
+
+Todos los días a las 07:40 (hora de Ciudad de México), el workflow `radar.yml` revisa titulares RSS del fútbol europeo, fichajes incluidos, y los agrega al registro como **rumor** (si la redacción es condicional) o **reportado**. Nunca los agrega como confirmados ni duplica notas. Nada se publica: tú eliges qué trabajar con `python src/noticias.py listar`.
+
+Para correrlo a mano: `python src/radar.py --dry-run`.
+
+## Episodios
+
+Cada episodio vive en `episodios/<fecha>-<formato>-<tema>/` con su `guion.md` y un `episodio.py` que genera el video y la miniatura con el motor `src/video.py`.
+
+- **Piloto:** [`episodios/2026-12-encaja-richarlison/`](episodios/2026-12-encaja-richarlison/), "¿Encaja o no encaja?" sobre Richarlison y el Manchester United.

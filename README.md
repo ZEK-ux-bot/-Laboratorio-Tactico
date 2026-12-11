@@ -7,6 +7,9 @@ YouTube y TikTok: **@onceidealfc** · Instagram: **@onceideal.fc**
 - Identidad, formatos, tono y reglas editoriales: [`IDENTIDAD.md`](IDENTIDAD.md)
 - Registro de noticias con fuentes y estados: `src/noticias.py`
 - Plantillas de guion (Noticiero, ¿Encaja o no encaja?, La Pizarra, Historias): [`plantillas/`](plantillas/) y `src/guion.py`
+- Identidad visual (logo, paleta, semáforo de la verdad, pizarra): [`marca/MARCA.md`](marca/MARCA.md) y `src/marca.py`
+- Radar diario de titulares hacia el registro: `src/radar.py` y `.github/workflows/radar.yml`
+- Motor de pizarras animadas: `src/video.py` · Piloto: [`episodios/2026-12-encaja-richarlison/`](episodios/2026-12-encaja-richarlison/)
 
 ---
 
