@@ -53,7 +53,7 @@ Contexto + "pero" + giro. Ej.: "{TITULAR}. Todo mundo ya está opinando… pero 
 {FUENTES}
 
 ## Checklist antes de aprobar
-- [ ] Pasa el checklist de MANUAL_GUIONES.md (sección 9)
+- [ ] `python src/revisor.py <guion>` da 80+ y pasa la rúbrica de MANUAL_GUIONES.md (sección 22)
 - [ ] Lo mejor está adelante; hay re-gancho a la mitad
 - [ ] El estado de la noticia se dice en voz alta al inicio
 - [ ] El veredicto se presenta como opinión, no como hecho

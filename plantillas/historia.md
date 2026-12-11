@@ -44,7 +44,7 @@ Si se conecta con una noticia actual, decir su estado: "{ETIQUETA_ESTADO}"
 {FUENTES}
 
 ## Checklist antes de aprobar
-- [ ] Pasa el checklist de MANUAL_GUIONES.md (sección 9)
+- [ ] `python src/revisor.py <guion>` da 80+ y pasa la rúbrica de MANUAL_GUIONES.md (sección 22)
 - [ ] Lo mejor está adelante; hay re-gancho a la mitad
 - [ ] Fechas, marcadores y citas verificados (club, liga, UEFA, hemeroteca)
 - [ ] Anécdotas sin fuente fuera, o marcadas como "se cuenta que…"

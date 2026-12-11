@@ -41,7 +41,7 @@ Contexto + "pero" + giro, o pregunta con tensión. Tema: {TITULAR}
 {FUENTES}
 
 ## Checklist antes de aprobar
-- [ ] Pasa el checklist de MANUAL_GUIONES.md (sección 9)
+- [ ] `python src/revisor.py <guion>` da 80+ y pasa la rúbrica de MANUAL_GUIONES.md (sección 22)
 - [ ] Si cabe en 30 s, dura 30 s
 - [ ] Números y símbolos escritos para la voz ("cuatro, dos, tres, uno", "contra")
 - [ ] Rótulo de ilustración en las pizarras sin datos reales

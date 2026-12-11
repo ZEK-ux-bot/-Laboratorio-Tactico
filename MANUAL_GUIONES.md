@@ -1,226 +1,399 @@
 # Once Ideal · Manual de guiones
 
-*Versión 1 · 11 de diciembre de 2026. Fuentes al final.*
+*Versión 2 · 11 de diciembre de 2026 · reemplaza a la v1. Fuentes al final.*
 
-Este manual junta lo que funciona para escribir guiones de video (YouTube, Shorts, Reels y TikTok): guías de retención, el documento interno de MrBeast, Paddy Galloway, Kallaway, George Blackman (guionista de Ali Abdaal), la regla "pero / por lo tanto" de South Park, la escritura para radio y TV, el reporte oficial de retención de YouTube y guías para escribir para voz sintética. Todo está aplicado a Once Ideal y a nuestras reglas editoriales.
+Este manual explica cómo se escribe un guion de Once Ideal, de la idea al texto que lee la voz. Junta la ciencia de la curiosidad, a guionistas y creadores que viven de esto (Kallaway, George Blackman, Johnny Harris, Paddy Galloway, Veritasium y el documento interno de MrBeast), a explicadores de noticias (Ros Atkins de la BBC, Vox, Tifo Football), reglas de radio y TV, estructuras de narrativa (South Park, Pixar, *Made to Stick*) y datos de retención. Cada técnica viene con un ejemplo de Once Ideal.
 
----
-
-## 0. Las 10 reglas (si solo lees esto)
-
-1. **El guion empieza en el título.** Primero el título y la portada; el guion cumple esa promesa. Si la promesa no es clara, no se escribe.
-2. **Escribe el final primero.** Si sabes a qué conclusión llegas (el veredicto, el "detalle"), el gancho es honesto y cada bloque sirve para algo.
-3. **Gancho en 1–3 s (Short) o en 5–15 s (largo).** Nada de "hola", nombre del canal ni "suscríbete" antes del gancho.
-4. **El gancho no repite el título: le suma algo.** Un dato, un contraste, una imagen.
-5. **Entre cada idea va un "pero" o un "por lo tanto", nunca un "y luego".**
-6. **Una idea por frase. Frases de 20 palabras o menos.** Se escribe para el oído, no para el ojo.
-7. **Algo cambia cada 2–3 s en un Short y cada 30–60 s en un video largo:** imagen, pregunta, dato o giro.
-8. **Lo mejor va adelante.** El público se va yendo con el tiempo; un gran momento escondido al final casi nadie lo ve.
-9. **El cierre es corto.** Una pregunta o una invitación y se acaba. Nada de resumir el video.
-10. **El estado de la noticia se dice en voz alta y la fuente va primero** ("Según talkSPORT…"). El gancho puede ser fuerte, pero nunca miente.
+**Cómo usarlo:** la sección 0 es la versión corta. Las partes I a VII explican el porqué y el cómo. El revisor automático (`python src/revisor.py`) revisa la mayoría de las reglas por ti.
 
 ---
 
-## 1. Antes de escribir: idea y empaque
+## 0. Las 12 reglas
 
-- **La idea pesa más que la edición.** Galloway reparte el éxito así: idea 40%, título y portada 30%, retención 20% y presentación 10%. Los creadores grandes dedican cerca del 30% de su tiempo a idear y empacar; los chicos, apenas el 5%.
-- **Prueba del vistazo:** ¿se entiende la idea en 2 segundos con el título y la portada? Si no, cambia la idea, no el guion.
-- **Núcleo, casual y nuevo (CCN de Galloway):** cada video debe servirle al fan clavado, al aficionado casual y a alguien que no nos conoce. En nuestro caso: la táctica le habla al clavado; el chisme del fichaje, al casual; el gancho claro, al nuevo.
-- **Escribe 10 títulos y quédate con uno.** Haz 2 o 3 versiones de portada.
-- **El primer minuto confirma la promesa de la portada.** Si la portada dice "¿Encaja o no?", en el primer minuto ya tiene que estar la pregunta y por qué importa.
+1. **La idea y el título primero.** Si la idea no se entiende en 2 segundos con título y portada, no se escribe.
+2. **Escribe el final antes que el gancho.** Si no sabes a qué conclusión llegas, el gancho promete cosas que el video no cumple.
+3. **El gancho da dos cosas: de qué trata y por qué quedarse.** En 1–3 s en un Short y en 5–15 s en un video largo. Sin saludo antes.
+4. **La curiosidad es un hueco pequeño.** Da lo suficiente para que el público sepa qué le falta, no tanto que ya no le falte nada.
+5. **Después del gancho va la zona de anclaje.** Una a tres frases que convierten el "a ver" en "me quedo": prueba, contraste o un método con nombre.
+6. **Entre ideas va un "pero" o un "por lo tanto", nunca un "y luego".**
+7. **Una idea por frase y 20 palabras o menos.** Se escribe para el oído, como se habla.
+8. **Algo cambia cada 2–3 s en un Short y cada 30–90 s en un video largo.**
+9. **Lo mejor va adelante.** Más de la mitad de la gente se va en el primer minuto.
+10. **El cierre es una pregunta o una invitación, nunca un resumen.**
+11. **Solo "clickbait tipo 1":** el título llama la atención pero dice la verdad. El estado de la noticia se dice en voz alta y la fuente va primero.
+12. **Lee el guion en voz alta (o con la voz sintética) antes de aprobarlo.** Si te trabas, el público también se traba.
 
-## 2. El proceso (8 pasos)
+---
 
-1. **Idea + estado de la noticia** (registro): ¿qué pasó, qué tan seguro es y por qué le importa a alguien?
-2. **Título y portada** (10 títulos → 1).
-3. **El final** (payoff): la conclusión o el "detalle" en una frase.
-4. **Tres ganchos distintos** (sección 3) y elegir uno.
-5. **Esqueleto con pero / por lo tanto:** los bloques en una línea cada uno, unidos solo por "pero" o "por lo tanto".
-6. **Primer borrador hablado:** se escribe como se dice (sección 6).
-7. **Pasada de recorte:** quita todo lo que el público ya entendió (el error de "demasiado, demasiado pronto").
-8. **Lectura en voz alta o con la voz sintética** + checklist (sección 9).
+## Parte I · Por qué funciona
 
-## 3. Ganchos
+### 1. La curiosidad es un hueco (Loewenstein)
+La curiosidad aparece cuando la atención se concentra en un hueco entre lo que sabes y lo que quieres saber. Ese hueco se siente como una falta, y la gente se mueve para llenarlo. Dos consecuencias prácticas:
+- **Hace falta algo de conocimiento previo.** Nadie tiene curiosidad por algo de lo que no sabe nada. Por eso el gancho primero nombra el tema ("Richarlison, el United") y luego abre el hueco.
+- **El hueco pequeño engancha más que el grande.** "¿Por qué el City pierde los balones divididos en el minuto 70?" engancha más que "¿Qué le pasa al City?".
 
-### La fórmula de 3 tiempos (Kallaway)
-1. **Contexto:** nombra el tema en las primeras 5–7 palabras, con algo con lo que el público ya conecta.
-2. **Interrupción:** una palabra de contraste: *pero, aunque, sin embargo*.
-3. **Giro:** lo contrario de lo que el público espera, todavía dentro del tema.
+### 2. Ideas que se pegan (*Made to Stick*, hermanos Heath)
+Una idea se recuerda si es **simple, inesperada, concreta, creíble, emocional y contada como historia**.
 
-> *"Todos dicen que el Madrid necesita un 9… **pero** el problema no está arriba. Está en quién le pasa el balón."*
-
-La clave es llegar más rápido al valor con menos palabras, no hablar más rápido.
-
-### Seis tipos de gancho para fútbol
-
-| Tipo | Cómo suena en Once Ideal |
+| Principio | En Once Ideal |
 |---|---|
-| **Contraste o contrario** | "Haaland metió tres goles y aun así el City jugó peor que nunca." |
-| **Pregunta con tensión** | "¿Cómo le gana un equipo de media tabla al Bayern teniendo 30% de posesión?" |
-| **Dato que pega** | "El Arsenal lleva 11 goles de tiro de esquina. Nadie en Europa tiene más." *(con fuente)* |
-| **Predicción** | "Si el Barça no cambia esto en enero, no pasa de octavos." *(marcada como opinión)* |
-| **Investigador** | "Vi los 90 minutos dos veces y encontré el detalle que nadie comentó." |
-| **Demostración visual** | Arranca con la pizarra en movimiento: "Mira lo que hace el lateral en este segundo." |
+| Simple | Una sola idea central por video ("le falta un 9 que fije a los centrales"). |
+| Inesperada | El giro del gancho ("ganó, pero jugó peor que nunca"). |
+| Concreta | La pizarra en lugar de lo abstracto: "mira dónde se para el lateral". |
+| Creíble | Fuentes con nombre y el semáforo de la verdad. |
+| Emocional | Lo que está en juego para el aficionado: el título, el clásico, el ídolo. |
+| Historia | Causa y efecto: "por lo tanto…", "pero…". |
 
-### Cómo NO empezar
-- "Hola, ¿cómo están? Bienvenidos a Once Ideal…" (saludo antes del gancho).
-- Repetir el título tal cual: el público ya lo leyó y se salta lo que sigue.
-- Abrir con lo obvio ("el fútbol es un deporte de once contra once…"): si empiezas con algo básico, la gente supone que todo será así.
-- Un gancho que el video no cumple: es clickbait, rompe la confianza y la retención se cae después.
+### 3. El empaque (título y portada) pesa tanto como el video
+- **Paddy Galloway** (estratega de MrBeast): los creadores chicos se van casi todo el tiempo en grabar y editar. Los grandes dedican cerca del **30% del tiempo a idear y empacar**, contra un 5% de los chicos. Su embudo: **100 ideas → 10 buenas → 1**.
+- **Veritasium distingue dos tipos de clickbait.** El tipo 1 llama la atención y dice la verdad sobre el contenido. El tipo 2 engaña o exagera. En Once Ideal solo existe el tipo 1.
+- **Johnny Harris:** el título plantea una pregunta; el primer minuto la refuerza y el final la contesta. Escribe 7 títulos o más, casi siempre con "cómo" o "por qué".
+- **Galloway (CCN):** cada video debe servirle a tres públicos a la vez. Al **núcleo** (el clavado de la táctica), al **casual** (el que sigue el chisme del fichaje) y al **nuevo** (alguien que nunca nos ha visto y necesita un gancho clarísimo).
 
-### Para Shorts y Reels
-- **Gancho en 1–3 s**, con texto en pantalla que dice lo mismo que la voz y una imagen que se mueve.
-- La primera imagen importa tanto como la primera frase: arrancamos con la pizarra ya en movimiento o con un número grande.
+---
 
-## 4. Estructura de un Short (30–60 s)
+## Parte II · El proceso (de la idea al guion)
 
-| Tiempo | Trabajo | Ejemplo |
+Adaptado de los 7 pasos de Ros Atkins (*The Art of Explanation*), con lo nuestro encima.
+
+### Paso 1 · Preparar
+Antes de investigar decide **para quién** es (núcleo, casual, nuevo), **qué preguntas** debe contestar y **cuánto dura**. La duración define el presupuesto de palabras:
+
+| Formato | Duración | Palabras aproximadas* |
 |---|---|---|
-| 0–3 s | **Gancho** | "¿Richarlison al United? Suena a locura… pero aquí está el detalle." |
-| 3–8 s | **Contexto + estado** | "Ojo: no es oficial. Lo reportó talkSPORT." |
-| 8–40 s | **Cuerpo:** una idea por frase, algo cambia cada 2–3 s, lista de 3 | "Uno… Dos… Y tres…" |
-| 40–50 s | **Giro o matiz** ("pero ojo") | "Pero lleva cuatro meses sin jugar." |
-| 50–55 s | **Veredicto + cierre corto** | "Para mí, encaja como parche. ¿Tú lo firmas?" |
+| Short / Reel | 30 s | 75–85 |
+| Short / Reel | 45 s | 110–125 |
+| Short / Reel | 60 s | 140–160 |
+| Noticiero | 6 min | 850–950 |
+| ¿Encaja o no encaja? | 10 min | 1,400–1,600 |
+| La Pizarra | 12 min | 1,600–1,900 |
 
-- Los videos de menos de 30 s tienden a verse completos más seguido. Si cabe en 30, que dure 30.
-- **Bucle opcional:** que la última frase conecte con la primera para que se vea otra vez.
-- El cierre no pide like, pide una opinión concreta (genera comentarios).
+*Medido en nuestro Short: la voz habló a **174 palabras por minuto**, casi al ritmo de un conductor de noticias de TV. Las pizarras y las pausas necesitan aire, así que conviene planear con 150–160 palabras por minuto. El revisor calcula la duración por ti.
 
-## 5. Estructura de un video largo (5–12 min)
+### Paso 2 · Juntar la información
+Arma cinco listas: **resumen** de la historia; **preguntas** que se haría el público; lo que **no tienes claro**; los **temas** a cubrir; el **contexto**.
 
+Para fichajes usamos el método de Tifo Football en su serie de fichajes "sensatos": analiza al club, detecta 2–3 carencias, elige las métricas que encajan con su estilo, arma la lista de candidatos y míralos jugar antes de opinar.
+
+### Paso 3 · Destilar
+Busca huecos y revisa que cada fuente sea directa y confiable (sección 18). Reduce todo a su forma más simple: **seleccionar, no comprimir**.
+
+### Paso 4 · Ordenar
+Escribe **el final primero**. Luego el esqueleto: cada bloque en una línea, unidos solo por "pero" o "por lo tanto". Prueba dos puntos de arranque distintos.
+
+### Paso 5 · Enlazar
+Nada de cortes secos. Cada bloque deja una frase que anuncia lo que viene: "ahorita te enseño por qué", "y aquí viene lo bueno".
+
+### Paso 6 · Apretar
+Léelo en voz alta. Quita obstáculos, complicaciones y distracciones. Revisa que el gancho enganche y que el final cierre. Pasa el revisor y pide otra opinión.
+
+### Paso 7 · Entregar
+Genera la voz, escúchala completa y corrige pronunciaciones y pausas.
+
+---
+
+## Parte III · El gancho
+
+### 4. Lo que tiene que lograr
+Kallaway lo resume en dos cosas: **claridad del tema** (sé de qué trata) y **curiosidad dirigida a mí** (es para mí y quiero saber qué sigue). Lo normal: el tema en la primera frase y el contraste en las 1–2 siguientes. Son 2–3 líneas en total.
+
+### 5. Los 4 errores que matan un gancho
+
+| Error | Cómo se ve | Arreglo | Ejemplo en Once Ideal |
+|---|---|---|---|
+| **Retraso** | El tema llega tarde ("Banda, esto que les voy a contar está loquísimo…") | El tema en el primer o segundo segundo | ❌ "No van a creer lo que pasó anoche…" → ✅ "El Madrid perdió el clásico en una sola jugada." |
+| **Confusión** | Frases enredadas o pasivas | Palabras simples (nivel de 6º de primaria), voz activa | ❌ "La implementación de un bloque medio por parte del técnico…" → ✅ "El técnico echó al equipo 20 metros atrás." |
+| **Irrelevancia** | Habla de ti, no del público | Habla en "tú"; toca algo que al público le importa | ❌ "Yo siempre he pensado que…" → ✅ "Si le vas al Barça, esto te va a doler." |
+| **Desinterés** | No hay hueco de curiosidad | Abre un hueco con **contraste** | ❌ "Hoy hablamos del Arsenal." → ✅ "El Arsenal tiene menos la pelota que el año pasado… y gana más." |
+
+### 6. La fórmula de 3 tiempos (contexto + interrupción + giro)
+1. **Contexto:** el tema en las primeras 5–7 palabras, con algo que el público ya conoce.
+2. **Interrupción:** una palabra de contraste: *pero, aunque, sin embargo*.
+3. **Giro:** lo contrario de lo que el público espera, sin salirse del tema.
+
+**El contraste puede ser explícito o implícito.** En el explícito se nombran los dos lados: "Todos piden un 9 para el Madrid, pero el problema está en quién le da el pase". En el implícito solo se nombra el lado nuevo, porque el otro se sobreentiende: "El fichaje que el Madrid necesita no es un delantero".
+
+### 7. Tres capas sincronizadas
+En los primeros 3 segundos de un Short trabajan juntas tres cosas: **lo que se dice**, **el texto en pantalla** (2–4 palabras, el mismo mensaje) y **lo que se ve** (la pizarra ya en movimiento o un número gigante). Si una de las tres dice otra cosa, el gancho se debilita.
+
+### 8. La zona de anclaje (las 1–3 frases después del gancho)
+El gancho lleva la curiosidad de 0 a 1; la zona de anclaje la lleva de 1 a 10. Hay seis maneras:
+
+| Método | Cuándo | Ejemplo |
+|---|---|---|
+| **Adelantar la prueba** | Tienes un dato real | "El Arsenal lleva 11 goles de tiro de esquina. Nadie en Europa tiene más." |
+| **Adelantar la transformación** | No hay dato, pero sí un resultado | "Después de este video vas a ver los partidos del City de otra forma." |
+| **Contraste rápido** | La premisa suena común | "Todos ven al Barça presionar arriba. Casi nadie ve lo que hace cuando falla." |
+| **La caja mágica** | Hay un método o concepto | "Se llama el tercer hombre, y es la razón de todo." |
+| **Responder la objeción** | El público va a dudar | "Y no, no es suerte: lo ha hecho en 6 de sus últimos 8 partidos." |
+| **Reforzar la afirmación** | El término del gancho es nuevo | "Un equipo sin 9. Literal: nadie juega de delantero." |
+
+### 9. Banco de 25 ganchos (por tipo)
+*Cada uno se usa solo si el video lo cumple y si el estado de la noticia lo permite.*
+
+**Contraste**
+1. "[Equipo] ganó, pero jugó peor que nunca. Te explico."
+2. "Todos hablan de [fichaje]… pero nadie está viendo esto."
+3. "El problema de [equipo] no es [lo obvio]. Es [lo no obvio]."
+4. "[Equipo] tiene menos la pelota… y gana más. ¿Cómo?"
+5. "Un delantero que no juega desde [mes]… ¿al [equipo]? Suena a locura. Pero aquí está el detalle."
+
+**Pregunta con hueco pequeño**
+6. "¿Por qué [equipo] siempre se cae en los últimos 20 minutos?"
+7. "¿Cómo le gana un equipo con 30% de posesión al [equipo grande]?"
+8. "¿Qué cambió [técnico] en el medio tiempo? Una sola cosa."
+9. "¿Encaja [jugador] en el [equipo]? Tres razones a favor y una en contra."
+
+**Dato que pega** *(siempre con fuente)*
+10. "[Número que sorprende]. Y no es casualidad."
+11. "[Jugador] toca menos el balón que nadie en su equipo… y es el más importante."
+12. "En [N] partidos, [equipo] no ha recibido un gol de cabeza. Mira por qué."
+
+**Investigador / demostración**
+13. "Vi el partido dos veces para encontrar el detalle que decidió todo."
+14. "Este movimiento de cinco segundos explica toda la temporada de [equipo]."
+15. "Esto no lo vas a ver en los resúmenes."
+16. "Mira dónde se para el lateral en esta jugada."
+
+**Rumor (con el semáforo)**
+17. "Ojo con este rumor: [rumor]. Esto es lo que sí sabemos."
+18. "[Medio] dice que [jugador] va al [equipo]. ¿Le sirve? Vamos por partes."
+19. "Todos lo dan por hecho, pero todavía no hay nada oficial. Te explico qué falta."
+
+**Predicción / opinión** *(marcada)*
+20. "Si [equipo] no arregla esto, [consecuencia]. Para mí, es así de simple."
+21. "Para mí, [jugador] es el fichaje más inteligente del mercado. Y no es por los goles."
+
+**Historias**
+22. "En [año], [club] estaba a un partido de [algo]… y pasó otra cosa."
+23. "Nadie se acuerda de [jugador], pero cambió cómo se juega [posición]."
+24. "La final que se perdió en un solo cambio."
+25. "Así se le ganaba a [equipo histórico]. Y [rival] fue el primero en descubrirlo."
+
+---
+
+## Parte IV · Estructuras por formato
+
+### 10. Short / Reel (30–55 s)
+| Tiempo | Trabajo | Palabras* |
+|---|---|---|
+| 0–3 s | Gancho (tres capas sincronizadas) | 8–15 |
+| 3–8 s | Zona de anclaje + estado y fuente | 12–20 |
+| 8–40 s | Cuerpo: una idea por frase, lista de 3, algo cambia cada 2–3 s | 60–80 |
+| 40–48 s | "Pero ojo": el matiz | 10–15 |
+| 48–55 s | Veredicto + cierre corto | 12–18 |
+
+*Con 150–160 palabras por minuto.
+
+- **Si cabe en 30 segundos, que dure 30.** Un Short no se estira: cada segundo de relleno baja el porcentaje visto.
+- **Subtítulos quemados siempre.** En el celular, la mayoría ve los videos sin sonido. Un estudio de Verizon Media y Publicis encontró que el 92% lo hace, y que el 80% termina más seguido un video con subtítulos. Usamos bloques de 3–4 palabras con la palabra clave en naranja.
+- **Bucle opcional:** que la última frase conecte con la primera para que el video se repita solo.
+- **Cierre:** una pregunta concreta que invite a comentar ("¿Tú lo firmas o no?"), nunca "dale like".
+
+### 11. Noticiero (5–8 min)
+Cada nota usa la **pirámide invertida** de las noticias: lo más importante primero y luego el contexto. Le agregamos dos cosas:
+1. **Gancho de la nota** (contraste o dato), no un titular de periódico.
+2. **Estado y fuente** primero ("Según *The Athletic*…").
+3. **Por qué importa** (la "frase núcleo"): Ros Atkins siempre dice "y la razón por la que importa es…". No supongas que al público ya le importa: díselo.
+4. **El detalle táctico** (20–30 s): lo que nadie más explica.
+5. **Enlace a la siguiente nota** con "pero" o "por lo tanto", o con una frase que anuncie lo que viene.
+
+El noticiero abre con la nota más fuerte dicha como gancho, no con un saludo.
+
+### 12. ¿Encaja o no encaja? (8–12 min)
 | Bloque | Tiempo | Trabajo |
 |---|---|---|
-| **Gancho** | 0:00–0:15 | Promesa concreta + tensión. Confirma la portada. |
-| **Puente** | 0:15–0:30 | Qué te vas a llevar y por qué confiar ("vi los datos de X"). Un mapa de 1 frase. |
-| **Bloques** | 30–90 s c/u | Cada uno abre con su **mini-gancho** (no con "punto dos"), entrega algo y deja un hilo suelto para el siguiente. |
-| **Re-gancho** | a la mitad | Algo inesperado o sube lo que está en juego ("y aquí es donde todo cambia"). |
-| **Remate** | final | Se cierra la pregunta del gancho. |
-| **Cierre** | ≤15 s | Pregunta + siguiente video. Sin resumen. |
+| Gancho | 0:00–0:15 | Contexto + "pero" + giro; confirma la portada. |
+| Anclaje + estado | 0:15–0:45 | Qué se sabe, quién lo dice, por qué importa. |
+| El jugador | ~2 min | Qué hace bien, qué le cuesta, en qué posiciones (datos con fuente). |
+| El equipo | ~2 min | Sistema, qué le falta (método Tifo: carencias → métricas). |
+| **Re-gancho** | a la mitad | "Y aquí es donde todo cambia…" |
+| El choque | 2–3 min | Opción A y opción B: qué gana y qué pierde el equipo, a quién le quita el puesto. |
+| Riesgo | ~45 s | Lo que no hay que esconder. |
+| Veredicto | ~40 s | "Para mí…", con condición ("depende de…"). |
+| Cierre | ≤15 s | Pregunta + siguiente video. |
 
-- **El minuto 1 es el más importante** (MrBeast): ahí se va más gente. Luego los minutos 1–3 y 3–6.
+### 13. La Pizarra (10–15 min)
+1. **La pregunta** (una sola).
+2. **Primero la evidencia visual, luego el contexto** (la fórmula de Johnny Harris en Vox): la jugada en la pizarra y después la explicación.
+3. **El concepto en palabras simples**, definido la primera vez.
+4. **El problema que resuelve** ("no podían romper un bloque bajo, **por lo tanto**…").
+5. **Por qué funciona**, **pero** cómo lo puede frenar el rival.
+6. **El "¿y qué?"**: qué significa de aquí en adelante.
+
+**Guion a dos columnas**, como trabaja Johnny Harris: a la izquierda lo que se dice y a la derecha lo que se ve. Cada frase tiene su acción en la pizarra. Si una frase no tiene nada que mostrar, probablemente sobra.
+
+### 14. Historias (10–20 min)
+Usa la **columna vertebral** de Pixar (Kenn Adams), adaptada:
+
+> **Había una vez…** (el club o jugador y su mundo) → **Todos los días…** (cómo jugaba, qué era normal) → **Hasta que un día…** (el quiebre) → **Por eso…** → **Por eso…** → **Hasta que finalmente…** (el desenlace) → **Y desde entonces…** (lo que dejó en el fútbol de hoy).
+
+Técnicas que George Blackman encontró en un video de Ryan Trahan y que sirven aquí:
+- **Contexto inmediato:** las reglas del mundo al principio (época, liga, qué estaba en juego).
+- **Urgencia visible:** un reloj, un marcador o una tabla que avanza.
+- **Personajes recurrentes:** el técnico, el presidente, el rival de siempre; que el público los reconozca.
+- **Ritmo alterno:** después de un tramo intenso va un momento tranquilo para que el público respire.
+- **Tres actos con cambio de personaje:** el protagonista no termina igual que empezó.
+- **Anticlímax con sentido:** ganar no siempre se siente como se esperaba.
+- **Cierre abierto:** algo que deja pensando o anuncia la siguiente historia.
+
+### 15. El mapa del video largo
+- **El minuto 1 es el más importante.** El documento interno filtrado de MrBeast (su autenticidad no está confirmada) dice que ahí se va la mayor parte del público. En los minutos 1–3 se pasa de anunciar a **mostrar**, y cerca del minuto 3 va un **re-enganche planeado**. En Once Ideal, ese re-enganche es la pizarra más fuerte o el dato que nadie trae.
+- **Ciclo por bloque (George Blackman): preparar → tensión → recompensa.** *Preparar:* antes del dato, di por qué importa en los próximos 30–60 s. *Tensión:* suelta la información poco a poco, al ritmo del público. *Recompensa:* un momento de "ah, ya entendí", no un clímax, y de ahí directo al siguiente bloque. En un explicador, la preparación casi siempre es un problema o un hueco de conocimiento.
+- **Prueba del Short** (Galloway): si los primeros 30 s del video largo funcionan solos como Short, el inicio es fuerte. Además nos da el Short gratis.
 - **Cambia algo cada 30–90 s:** pizarra nueva, dato, pregunta, cambio de tono o de ritmo.
+- **Cada bloque abre con su mini-gancho**, no con "punto dos".
 - **Hilos abiertos:** "la tercera razón es la que más le preocupa a Pochettino, ahorita llegamos".
-- **Alterna el ritmo:** después de un bloque denso va uno más tranquilo.
-- **No anuncies el final antes de tiempo** ("ya para terminar…"): la gente se va.
+- **No anuncies el final** ("ya para terminar…"): la gente se va.
+- **El cierre es solo la invitación** (Blackman): en cuanto se dice lo último de valor, se termina.
 
-### Plantilla de La Pizarra (explicador táctico)
-1. **Nombra el concepto en palabras simples.**
-2. **El problema que resuelve:** "No podían romper un bloque bajo, **por lo tanto**…"
-3. **Un ejemplo claro** en la pizarra.
-4. **Por qué funciona**, **pero** cómo lo puede frenar el rival.
-5. **El "¿y qué?":** qué significa para el equipo de aquí en adelante.
+---
 
-Un mismo concepto se convierte en un Short (una idea y una pizarra) y en un video largo (dos o tres ejemplos más el "cómo frenarlo").
+## Parte V · Frase por frase
 
-## 6. Escribir para el oído
+### 16. Escribir para el oído
+- **Como se habla:** como si se lo contaras a un amigo en la sobremesa.
+- **Una idea por frase y 20 palabras o menos.**
+- **Quién hizo qué a quién**, que es como escribe Johnny Harris (siguiendo a Steven Pinker): sujeto, verbo y objeto concretos. "Rodri cortó el pase", no "se produjo una interrupción del circuito".
+- **Presente y voz activa:** "El United busca un 9".
+- **La fuente va primero:** "Según talkSPORT, el United…".
+- **Nombre completo la primera vez** y luego el apellido.
+- **Un número por frase**, redondo y dicho: "casi cuatro meses". Si es grande, compáralo con algo que el público conozca.
+- **Palabras simples** (nivel de 6º de primaria) y **"tú" en lugar de "yo"**.
+- **No subestimes al público.** Johnny Harris cita a Cleo Abram: la mayoría sobreestima cuánto contexto tiene la audiencia y subestima su inteligencia. Da el contexto, pero no expliques lo obvio.
+- **Si ya se entendió, sigue adelante.**
 
-Reglas de radio y TV adaptadas:
-- **Como se habla.** Imagina que se lo cuentas a un amigo en la sobremesa.
-- **Una idea por frase, 20 palabras o menos.**
-- **Voz activa y presente:** "El United busca un 9", no "Un 9 es buscado por el United".
-- **La fuente va primero:** "Según talkSPORT, el United…" y no "El United… según talkSPORT".
-- **Nombre completo la primera vez** ("Mauricio Pochettino") y luego el apellido.
-- **Números redondos y dichos:** "casi cuatro meses", no "3.6 meses". Un solo número por frase.
-- **Quita lo que no sirve:** nombres o lugares que no aportan, cifras de relleno. "Seleccionar, no comprimir."
-- **Si el público ya entendió, sigue adelante.**
-- **Pero / por lo tanto entre bloques.** Si entre dos ideas cabe un "y luego", falta conflicto o falta causa.
+### 17. Ritmo y enlaces
+- **"Pero" y "por lo tanto"** entre bloques. Si entre dos ideas cabe un "y luego", falta conflicto o falta causa.
+- **Frases que anuncian lo que viene:** "ahorita te enseño…", "y aquí viene lo bueno…".
+- **Repetir una palabra clave** da ritmo (lo usa Ros Atkins): "Sin 9. Sin presión. Sin goles."
+- **Dos voces** (Johnny Harris): la voz **explicadora**, precisa, para el cuerpo; y la voz del **momento clave**, más emotiva, para el cierre y los momentos importantes.
+- **Evita las frases hechas del periodismo deportivo** ("el elenco merengue", "a todas luces", "cabe destacar", "en lo que respecta a"). Busca tu propia forma de decirlo.
+- **Muletillas de la casa** ("mira", "fíjate", "ojo", "aquí está el detalle"): una por bloque como máximo.
 
-### Muletillas de la casa (con medida)
-"Mira", "fíjate", "ojo", "aquí está el detalle", "ahora bien". Máximo una por bloque, para que no se vuelvan tic.
+### 18. Escribir para la voz sintética
+- **El punto marca la pausa larga, la coma una respiración y los puntos suspensivos (…) el suspenso.**
+- **Frases cortas.** La voz sintética se pierde en oraciones con muchas comas.
+- **Números y símbolos en letra:** "cuatro, dos, tres, uno", "uno a cero", "contra", "por ciento".
+- **Nombres difíciles** escritos como suenan si la voz los pronuncia mal (se prueba primero).
+- **Signos completos** (¿…?, ¡…!): cambian la entonación.
+- **Un poco más rápido en Shorts** (1.05–1.1×).
+- **Siempre se escucha antes de aprobar.**
 
-## 7. Escribir para voz sintética
+---
 
-La forma en que se escribe el texto pesa más que la voz que eliges. Si el texto suena tieso leído en voz alta, la voz sintética va a sonar igual.
+## Parte VI · Rigor
 
-- **El punto es la pausa principal.** La coma es una respiración. Los puntos suspensivos (…) dan suspenso. Úsalos a propósito: "Suena a locura… pero aquí está el detalle."
-- **Frases cortas.** La voz sintética se pierde en oraciones largas con muchas comas.
-- **Números en letra** cuando importa cómo se dicen ("cuatro, dos, tres, uno", "diez millones de libras").
-- **Sin símbolos ni abreviaturas:** nada de "%", "vs", "pts" ni "1-0"; se escribe "uno a cero", "contra", "puntos".
-- **Nombres difíciles escritos como suenan** si la voz los pronuncia mal (se prueba primero).
-- **Signos de pregunta y exclamación completos** (¿…?, ¡…!): cambian la entonación.
-- **Para Shorts, un poco más de velocidad** (1.05–1.1×) que para videos largos.
-- **Siempre escucha el resultado antes de aprobar.**
+### 19. Confiabilidad de las fuentes (fichajes)
+Los foros de fútbol clasifican a periodistas y medios por niveles. Lo adaptamos al semáforo de la verdad:
 
-## 8. Rigor (no negociable)
+| Nivel | Quién | Qué permite |
+|---|---|---|
+| **0 · Oficial** | Club, liga, UEFA, el jugador | **Confirmado** |
+| **1 · Muy confiable** | Periodistas con historial probado; casi nunca son los primeros, pero cuando lo dicen suele ser cierto | **Reportado** o, con otro independiente, **corroborado** |
+| **2 · Con fuentes** | Medios que a veces aciertan | **Reportado** |
+| **3–4 · Poco confiable** | Tabloides, cuentas sin historial | **Rumor** (o no se usa) |
+| **5 · Agregadores** | Sitios que repiten lo de otros | **No cuentan como fuente**: hay que ir a la original |
 
-- El gancho puede ser fuerte, **pero no puede afirmar más que el estado de la noticia**. Un rumor se llama rumor desde la primera frase en que aparece.
-- Las opiniones van marcadas ("para mí").
-- Cada cifra tiene fuente en la descripción.
-- Si una pizarra no viene de datos reales, lleva el rótulo "Ilustración táctica · posiciones no exactas".
+**Lección del piloto:** cinco medios que repiten a talkSPORT siguen siendo **una sola fuente**. Por eso Richarlison quedó como "reportado".
 
-## 9. Checklist antes de aprobar un guion
+### 20. Reglas de oro
+- **Que los hechos hablen** (Ros Atkins): frases cortas, muchos hechos, tono sobrio.
+- **Clickbait solo tipo 1.**
+- **Las opiniones van marcadas** ("para mí") y con su condición ("depende de…").
+- **Cada cifra con fuente** en la descripción.
+- **Las pizarras sin datos reales** llevan "Ilustración táctica · posiciones no exactas".
+- **Equilibrio:** ser justo con todos los involucrados (Atkins revisa cada guion por imparcialidad).
 
-**Empaque**
-- [ ] ¿Se entiende el título + portada en 2 segundos?
-- [ ] ¿El primer minuto (o los primeros 3 s en un Short) confirma lo que promete la portada?
+---
 
-**Gancho**
-- [ ] ¿Arranca sin saludo?
-- [ ] ¿Le suma algo al título (dato, contraste, imagen) en lugar de repetirlo?
-- [ ] ¿Escribiste 3 ganchos y elegiste el mejor?
+## Parte VII · Revisión
 
-**Cuerpo**
-- [ ] ¿Entre cada bloque va un "pero" o un "por lo tanto"?
-- [ ] ¿Algo cambia cada 2–3 s (Short) o cada 30–90 s (largo)?
-- [ ] ¿Cada bloque abre con mini-gancho?
-- [ ] ¿Lo mejor está adelante?
-- [ ] ¿Quitaste lo que el público ya entendió?
+### 21. Las 10 preguntas de Ros Atkins
+1. ¿Es la forma **más simple** de decirlo?
+2. ¿Tiene el **detalle esencial**, ni más ni menos?
+3. ¿Respeta la **complejidad** real del tema?
+4. ¿Es **eficiente** (cada frase hace un trabajo)?
+5. ¿Es **preciso**?
+6. ¿Tiene el **contexto** necesario?
+7. ¿Hay **distracciones** que sobran?
+8. ¿Es **entretenido** de escuchar?
+9. ¿Le es **útil** al público?
+10. ¿Tiene un **propósito claro**?
 
-**Voz**
-- [ ] ¿Frases de 20 palabras o menos y una idea por frase?
-- [ ] ¿Números, símbolos y nombres escritos para la voz?
-- [ ] ¿Lo escuchaste en voz alta o con la voz sintética?
+### 22. Rúbrica (100 puntos)
+| Área | Puntos | Qué se evalúa |
+|---|---|---|
+| Empaque | 15 | Idea clara en 2 s; título y portada alineados; tipo 1 |
+| Gancho | 20 | Sin saludo; tema en 1–2 s; contraste; tres capas |
+| Anclaje | 10 | Prueba, contraste o caja mágica después del gancho; cada bloque con preparar → tensión → recompensa |
+| Estructura | 20 | Pero / por lo tanto; cambios a tiempo; lo mejor adelante; re-gancho |
+| Escritura | 15 | ≤20 palabras; voz activa; un número por frase; sin frases hechas |
+| Voz | 5 | Números y símbolos en letra; pausas; pronunciación |
+| Rigor | 10 | Estado en voz alta; fuente primero; opinión marcada |
+| Cierre | 5 | ≤15 s; pregunta; sin resumen |
 
-**Rigor y cierre**
-- [ ] ¿El estado de la noticia se dice en voz alta y la fuente va primero?
-- [ ] ¿La opinión está marcada como opinión?
-- [ ] ¿El cierre dura 15 s o menos y no resume el video?
+**80 puntos o más** se puede producir. **Entre 65 y 79** hay que corregir y volver a revisar. **Menos de 65** se reescribe.
 
-## 10. Después de publicar: leer la retención
+### 23. Revisor automático
+`python src/revisor.py <guion.md | carpeta del episodio>` revisa:
+- Saludo antes del gancho.
+- Frases de más de 20 palabras.
+- Conectores "y luego" o "y después".
+- Fichajes o rumores mencionados sin estado ni fuente.
+- Fuente al final de la frase ("…, según X").
+- Números y símbolos sin escribir para la voz.
+- Frases hechas.
+- Muletillas repetidas.
+- Cierre con resumen.
+- Duración estimada contra la del formato.
 
-YouTube muestra cuatro formas en la gráfica de retención:
-- **Línea plana:** la gente ve esa parte completa.
-- **Caída gradual:** lo normal; se van poco a poco.
-- **Subida:** la gente repite o comparte esa parte. Ojo: a veces es porque no se entendió.
-- **Caída brusca:** ahí se saltan o se van. **Ese es el punto a corregir en el siguiente guion.**
+Da una calificación de 0 a 100 en las reglas que puede medir. El resto de la rúbrica (empaque, contraste, anclaje) lo revisa una persona.
 
-El dato clave es **cuántos siguen después de los primeros 30 segundos**: dice si el inicio cumplió lo que prometían el título y la portada. Si el mejor momento quedó al final, en el siguiente video va antes.
+### 24. Después de publicar
+- **Formas de la gráfica de retención** (YouTube): una **línea plana** significa que vieron completa esa parte. Una **caída gradual** es lo normal. Una **subida** es que la repitieron o la compartieron, aunque a veces es porque no se entendió. Una **caída brusca** es donde se fueron: **ahí se corrige el siguiente guion**.
+- **El dato clave** es cuántos siguen después de los primeros 30 s (o 3 s en Shorts).
+- **Referencias de retención (estudios de terceros, aproximadas):** el promedio de la plataforma ronda el 24% y más de la mitad del público se va en el primer minuto. En el estudio de AIR Media-Tech (21,755 videos), el mejor cuarto empieza en 46% para videos de 3–5 min y en 41% para 5–15 min. En videos de menos de 1 min, 70% o más ya es bueno.
+- **Cuando la gráfica cae a mitad de un bloque** (Blackman), revisa en orden: ¿la preparación era débil?, ¿no dijimos por qué importaba lo que venía?, ¿la recompensa del bloque anterior no pegó?
+- **Bitácora:** por cada video se anota el gancho usado, la retención a 30 s (o 3 s), dónde cayó y qué cambiamos.
 
-Cada video publicado agrega una línea a la bitácora: qué gancho usamos, retención a los 30 s (o a los 3 s en Shorts), dónde cayó y qué cambiamos.
-
-## 11. Banco de ganchos para Once Ideal
-
-1. "Todos hablan de [fichaje]… pero nadie está viendo esto."
-2. "¿[Jugador] al [equipo]? Suena a locura… pero aquí está el detalle."
-3. "[Equipo] ganó, pero jugó peor que nunca. Te explico."
-4. "Este movimiento de [segundos] explica toda la temporada de [equipo]."
-5. "El problema de [equipo] no es [lo obvio]. Es [lo no obvio]."
-6. "Ojo con este rumor: [rumor]. Esto es lo que sí sabemos."
-7. "Tres razones por las que [jugador] sí encaja… y una por la que no."
-8. "Si [equipo] no arregla esto, [consecuencia]." *(opinión)*
-9. "Así se le gana a [equipo]. Y [rival] ya lo descubrió."
-10. "[Número que sorprende]. Y no es casualidad."
-11. "Vi el partido dos veces para encontrar el detalle que decidió todo."
-12. "[Técnico] cambió una sola cosa y el equipo es otro."
-13. "Esto no lo vas a ver en los resúmenes."
-14. "¿Por qué [jugador estrella] desaparece en los partidos grandes? Mira esto."
-15. "Lo que [equipo] hace sin balón es lo más inteligente de [liga] ahorita."
-
-*Cada gancho se usa solo si el video lo cumple y si el estado de la noticia lo permite.*
+### 25. Práctica (para mejorar rápido)
+- **Copiar a mano** (lo recomienda Kallaway): reescribe a mano 3 ganchos de videos que funcionaron para entender su estructura. Para aprender, no para publicarlos.
+- **10 títulos, 3 ganchos, 1 elegido** en cada video.
+- **Antes y después:** guarda la versión 1 y la final de cada guion para ver qué cambió (como en el Short de Richarlison).
 
 ---
 
 ## Fuentes consultadas
 
-- YouTube, Ayuda: informe de retención de la audiencia (formas de la curva, momentos clave, recomendaciones).
-- Documento interno "How to Succeed in MrBeast Production", según lo publicado por medios (el minuto 1, re-enganches, cierres).
-- Paddy Galloway: entrevistas con Colin and Samir, Creator Science y Open Residency (idea y empaque, CCN, 10 títulos).
-- Kallaway: "How to Create Irresistible Hooks" y "I Studied 100 Viral Hooks", vía resúmenes publicados (fórmula de 3 tiempos, arquetipos).
-- George Blackman, *Write On Time* (newsletter): "5 Retention-Killing YouTube Mistakes" y "13 Unexpectedly Effective YouTube Storytelling Techniques".
+**Ciencia y narrativa**
+- George Loewenstein, "The Psychology of Curiosity" (1994), vía PBS NOVA y artículos académicos sobre la teoría del hueco de información.
+- Chip y Dan Heath, *Made to Stick* (2007): principios SUCCESs.
+- Kenn Adams, la columna vertebral de las historias (Story Spine), popularizada por las 22 reglas de Pixar (Emma Coats): entrevista en NPR (junio de 2026).
 - Trey Parker y Matt Stone (South Park), clase en NYU: regla "but / therefore".
-- Universidad de Florida (IFAS), "News Writing for Television and Radio"; manuales de periodismo de difusión (CWI, Universidad de Arkansas): escribir para el oído.
-- Guías de estructura y ganchos para YouTube y videos cortos (Prepublish, Sumera, UpTube, StoryGenerator, YouTubersHub, guías de hooks 2026).
-- Guías de escritura para voz sintética (Artlist sobre ElevenLabs, Podcastle, Vidyard, Deepgram, Google Cloud Chirp 3).
-- Guía de explicadores tácticos sin rostro (Clippie) y el caso de Tifo Football (The Athletic).
 
-> **Límite:** los videos de YouTube no se pueden ver desde aquí. Lo que sale de videos (Kallaway, Galloway) viene de transcripciones y resúmenes publicados, no de verlos directamente.
+**Creadores y guionistas**
+- Kallaway: "Give me 15 mins, and I'll make your hooks impossible to skip" y "The 'Invisible' Hook…" (transcripciones en Sozai); resúmenes de "How to Create Irresistible Hooks" e "I Studied 100 Viral Hooks".
+- George Blackman (*Write On Time*): "13 Unexpectedly Effective YouTube Storytelling Techniques" y su ciclo preparar-tensión-recompensa (entrevista en VidPros).
+- Johnny Harris, entrevista en *How I Write* (David Perell), resumen de Bullet Point Podcast; análisis de su fórmula "evidencia visual, luego contexto".
+- Paddy Galloway: entrevistas con Colin and Samir ("The New Rules of YouTube"), Creator Science y Startup Ideas Podcast.
+- Veritasium, "Clickbait is Unreasonably Effective" (2021), vía resúmenes de Glasp y GIGAZINE.
+- Documento "How to Succeed in MrBeast Production" (filtrado en 2024, autenticidad no confirmada), vía Simon Willison y Creator Handbook.
+- Ed Lawrence (Film Booth), entrevista en *Creators on Air*.
+- Kurzgesagt: proceso de investigación y revisión con expertos.
+
+**Periodismo y explicadores**
+- Ros Atkins (BBC): "The art of the viral news explainer" (Reuters Institute) y los 7 pasos de *The Art of Explanation* (Irish Examiner).
+- Tifo Football (The Athletic): entrevista en Storybench sobre su proceso.
+- Vox y el formato explicador: JEA, RJI y guías sobre el estilo Vox.
+- Escritura para radio y TV: Universidad de Florida (IFAS), CWI Pressbooks, Universidad de Arkansas; pirámide invertida y frase núcleo (Purdue OWL y manuales de periodismo).
+- Guías de confiabilidad de fuentes de fichajes (Barça Universal, SoccerWhizz).
+
+**Datos**
+- YouTube Ayuda: informe de retención de la audiencia.
+- Referencias de retención 2026: AIR Media-Tech, Prepublish, ContentGrove, TubeLab.
+- Velocidad del habla en español: Omni Calculator y un estudio de la Universidad de Szeged (el español mexicano resultó el más rápido de los cuatro dialectos medidos); medición propia con la voz del Short (174 palabras por minuto).
+- Subtítulos y videos sin sonido: Verizon Media y Publicis Media (vía Kapwing, NextTV y Storyblocks).
+- Guías de escritura para voz sintética: Artlist (ElevenLabs), Podcastle, Vidyard, Deepgram, Google Cloud.
+
+> **Límite:** los videos no se pueden ver desde aquí. Lo que viene de videos sale de transcripciones y resúmenes publicados. Las cifras de retención son de estudios de terceros: sirven de guía, no son reglas de YouTube.

@@ -49,7 +49,7 @@ Estado del contexto (si es noticia): "{ETIQUETA_ESTADO}"
 {FUENTES}
 
 ## Checklist antes de aprobar
-- [ ] Pasa el checklist de MANUAL_GUIONES.md (sección 9)
+- [ ] `python src/revisor.py <guion>` da 80+ y pasa la rúbrica de MANUAL_GUIONES.md (sección 22)
 - [ ] Lo mejor está adelante; hay re-gancho a la mitad
 - [ ] Una sola pregunta, respondida
 - [ ] Conceptos definidos en palabras simples
