@@ -5,6 +5,15 @@ Motores de voz (todos gratis y con licencia comercial):
 - "chatterbox" (por defecto): Chatterbox de Resemble AI, licencia MIT. Usa el paquete
   de español de México/LATAM si carga; si no, el multilingüe v3. Si existe
   marca/voz_referencia.wav, clona esa voz (p. ej. la de Zek). Necesita torch.
+- "heygen": HeyGen Voice (heygen-voice-1), la elegida por Zek. Muy natural; API de
+  prepago (se recarga desde 5 USD). Necesita el secreto HEYGEN_API_KEY y la variable
+  HEYGEN_VOZ con el voice_id (`python src/voz.py voces-heygen` lista voces en español).
+- "elevenlabs": ElevenLabs (eleven_v4 por defecto). Muy natural, con voces mexicanas
+  en su biblioteca. Plan gratis de 10 mil caracteres al mes (sin uso comercial);
+  comercial desde el plan Starter. Secreto ELEVENLABS_API_KEY, variable ELEVENLABS_VOZ.
+- "azure": voces neuronales de Microsoft Azure (es-MX). Muy naturales; gratis hasta
+  500 mil caracteres al mes en el plan F0. Necesita AZURE_SPEECH_KEY y
+  AZURE_SPEECH_REGION (secretos de GitHub). Voz: AZURE_VOZ (por defecto es-MX-JorgeNeural).
 - "piper": voz es_MX-claude-high (Apache-2.0). Ligera pero robótica.
 
 Cada escena tiene su frase. Se sintetiza,
@@ -24,6 +33,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# Nombres que nunca se parten entre dos subtítulos (se unen con espacio duro).
+NO_PARTIR = ("Once Ideal", "Manchester United", "talkSPORT")
 ENTRADA = 0.35      # segundos de aire antes de que empiece a hablar en cada escena
 COLA = 0.6          # aire mínimo después de la frase
 CPS_ESTIMADO = 14.5  # caracteres por segundo aproximados de Piper es_MX
@@ -95,15 +106,229 @@ def _chatterbox():
     raise RuntimeError("No se pudo cargar ninguna variante de Chatterbox")
 
 
-def _sintetizar_chatterbox(texto: str, salida: Path) -> None:
+def _sintetizar_chatterbox(texto: str, salida: Path, ajustes: dict | None = None) -> None:
     import torchaudio
     modelo, _ = _chatterbox()
     ref = str(REFERENCIA) if REFERENCIA.exists() else None
-    wav = modelo.generate(texto, language_id="es", audio_prompt_path=ref, **CB_AJUSTES)
+    wav = modelo.generate(texto, language_id="es", audio_prompt_path=ref, **{**CB_AJUSTES, **(ajustes or {})})
     torchaudio.save(str(salida), wav, modelo.sr)
 
 
-def sintetizar(texto: str, salida: Path, simular: bool = False, motor: str = "chatterbox") -> float:
+# ------------------------------------------------------------------ Azure
+AZURE_VOZ = "es-MX-JorgeNeural"
+AZURE_VELOCIDAD = "+4%"   # un poco más ágil que lo normal, sin sonar acelerado
+
+
+def ssml_azure(texto: str, voz: str = AZURE_VOZ, velocidad: str = AZURE_VELOCIDAD) -> str:
+    from xml.sax.saxutils import escape, quoteattr
+    idioma = "-".join(voz.split("-")[:2]) if voz.count("-") >= 2 else "es-MX"
+    return (f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xml:lang='{idioma}'>"
+            f"<voice name={quoteattr(voz)}><prosody rate={quoteattr(velocidad)}>{escape(texto)}</prosody>"
+            f"</voice></speak>")
+
+
+def _sintetizar_azure(texto: str, salida: Path) -> None:
+    import time
+    import requests
+    clave = os.getenv("AZURE_SPEECH_KEY", "").strip()
+    region = os.getenv("AZURE_SPEECH_REGION", "").strip()
+    if not clave or not region:
+        raise RuntimeError("Faltan los secretos AZURE_SPEECH_KEY y AZURE_SPEECH_REGION")
+    voz = os.getenv("AZURE_VOZ", "").strip() or AZURE_VOZ
+    velocidad = os.getenv("AZURE_VELOCIDAD", "").strip() or AZURE_VELOCIDAD
+    url = f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1"
+    cabeceras = {"Ocp-Apim-Subscription-Key": clave, "Content-Type": "application/ssml+xml",
+                 "X-Microsoft-OutputFormat": "riff-24khz-16bit-mono-pcm", "User-Agent": "OnceIdeal"}
+    cuerpo = ssml_azure(texto, voz, velocidad).encode("utf-8")
+    for intento in range(4):
+        r = requests.post(url, headers=cabeceras, data=cuerpo, timeout=60)
+        if r.status_code == 200 and r.content[:4] == b"RIFF":
+            salida.write_bytes(r.content)
+            return
+        if r.status_code in (429, 500, 502, 503) and intento < 3:
+            time.sleep(2 ** intento * 2)
+            continue
+        raise RuntimeError(f"Azure respondió {r.status_code}: {r.text[:200]}")
+
+
+def voces_azure(prefijo: str = "es-MX") -> list[str]:
+    """Lista las voces disponibles de un idioma (para elegir AZURE_VOZ)."""
+    import requests
+    region = os.environ["AZURE_SPEECH_REGION"].strip()
+    r = requests.get(f"https://{region}.tts.speech.microsoft.com/cognitiveservices/voices/list",
+                     headers={"Ocp-Apim-Subscription-Key": os.environ["AZURE_SPEECH_KEY"].strip()}, timeout=30)
+    r.raise_for_status()
+    return [f"{v['ShortName']} · {v.get('Gender', '')} · {v.get('VoiceType', '')}"
+            for v in r.json() if v.get("Locale", "").startswith(prefijo)]
+
+
+# ------------------------------------------------------------------ HeyGen
+HEYGEN_API = "https://api.heygen.com"
+HEYGEN_VELOCIDAD = 1.05  # rango permitido 0.75–1.25
+
+
+def _heygen_clave() -> str:
+    clave = os.getenv("HEYGEN_API_KEY", "").strip()
+    if not clave:
+        raise RuntimeError("Falta el secreto HEYGEN_API_KEY")
+    return clave
+
+
+def url_audio_heygen(respuesta: dict) -> tuple[str, float | None]:
+    """Saca audio_url y duración, venga o no envuelta en "data"."""
+    datos = respuesta.get("data", respuesta) if isinstance(respuesta, dict) else {}
+    if isinstance(datos, list):
+        datos = datos[0] if datos else {}
+    url = datos.get("audio_url") or respuesta.get("audio_url")
+    if not url:
+        raise RuntimeError(f"HeyGen no devolvió audio_url: {str(respuesta)[:200]}")
+    return url, datos.get("duration")
+
+
+def _sintetizar_heygen(texto: str, salida: Path) -> None:
+    import time
+    import requests
+    voz = os.getenv("HEYGEN_VOZ", "").strip()
+    if not voz and os.getenv("VOZ_AUTOMATICA") == "1":
+        voz = _elegir_auto(voces_heygen(), "HeyGen")
+    if not voz:
+        raise RuntimeError("Falta la variable HEYGEN_VOZ (voice_id). Lista voces con: python src/voz.py voces-heygen")
+    try:
+        velocidad = float(os.getenv("HEYGEN_VELOCIDAD", "") or HEYGEN_VELOCIDAD)
+    except ValueError:
+        velocidad = HEYGEN_VELOCIDAD
+    velocidad = min(1.25, max(0.75, velocidad))
+    modelo = os.getenv("HEYGEN_MODELO", "").strip() or "heygen-voice-1"
+    cuerpo = {"voice_id": voz, "text": texto, "model": modelo, "language": "es", "speed": velocidad}
+    cab = {"X-Api-Key": _heygen_clave(), "Content-Type": "application/json"}
+    for intento in range(4):
+        r = requests.post(f"{HEYGEN_API}/v3/models/audio/tts", headers=cab, json=cuerpo, timeout=180)
+        if r.status_code == 200:
+            url, _ = url_audio_heygen(r.json())
+            audio = requests.get(url, timeout=120)
+            audio.raise_for_status()
+            crudo = salida.with_suffix(".heygen")
+            crudo.write_bytes(audio.content)
+            # Normaliza a WAV pase lo que pase con el formato que devuelva.
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(crudo), "-ac", "1", "-ar", "44100",
+                            str(salida)], check=True)
+            crudo.unlink(missing_ok=True)
+            return
+        if r.status_code in (409, 429, 500, 502, 503) and intento < 3:
+            time.sleep(2 ** intento * 3)
+            continue
+        raise RuntimeError(f"HeyGen respondió {r.status_code}: {r.text[:300]}")
+
+
+def voces_heygen() -> list[str]:
+    """Voces públicas de HeyGen en español (voice_id · nombre · género · idioma)."""
+    import requests
+    cab = {"X-Api-Key": _heygen_clave()}
+    filas, cursor = [], None
+    for _ in range(15):
+        params = {"type": "public", "limit": 100}
+        if cursor:
+            params["token"] = cursor
+        r = requests.get(f"{HEYGEN_API}/v3/models/audio/voices", headers=cab, params=params, timeout=30)
+        r.raise_for_status()
+        js = r.json()
+        datos = js.get("data", js)
+        lista = datos.get("voices", datos.get("items", [])) if isinstance(datos, dict) else datos
+        for vz in lista or []:
+            texto = " ".join(str(vz.get(k, "")) for k in ("language", "languages", "locale", "accent", "name")).lower()
+            if any(x in texto for x in ("spanish", "español", "es-", "'es'", " es ", "mexic", "latam")) or vz.get("language") == "es":
+                filas.append(" · ".join(str(vz.get(k, "")) for k in ("voice_id", "name", "gender", "language", "accent")))
+        cursor = (js.get("next_token") or js.get("next_cursor") or
+                  (datos.get("next_token") if isinstance(datos, dict) else None))
+        if not cursor:
+            break
+    return filas
+
+
+def _elegir_auto(filas: list[str], servicio: str) -> str:
+    """Prefiere una voz masculina mexicana; si no, la primera en español."""
+    if not filas:
+        raise RuntimeError(f"{servicio}: no encontré voces en español")
+    def puntos(f: str) -> int:
+        b = f.lower()
+        return 2 * any(x in b for x in ("mexic", "es-mx", "latam", "latin")) + ("male" in b and "female" not in b)
+    elegida = max(filas, key=puntos)
+    print(f"{servicio}: voz elegida automáticamente -> {elegida}")
+    return elegida.split(" · ")[0].strip()
+
+
+# ------------------------------------------------------------------ ElevenLabs
+ELEVEN_API = "https://api.elevenlabs.io"
+
+
+def _eleven_clave() -> str:
+    clave = os.getenv("ELEVENLABS_API_KEY", "").strip()
+    if not clave:
+        raise RuntimeError("Falta el secreto ELEVENLABS_API_KEY")
+    return clave
+
+
+def voces_elevenlabs() -> list[str]:
+    """Voces en español: biblioteca compartida (mexicanas primero) y las de tu cuenta."""
+    import requests
+    cab = {"xi-api-key": _eleven_clave()}
+    filas = []
+    try:
+        r = requests.get(f"{ELEVEN_API}/v1/shared-voices", headers=cab,
+                         params={"language": "es", "page_size": 100}, timeout=30)
+        r.raise_for_status()
+        for vz in r.json().get("voices", []):
+            filas.append(" · ".join(str(vz.get(k, "")) for k in ("voice_id", "name", "gender", "accent", "language")))
+    except Exception as exc:  # noqa: BLE001
+        print("Aviso: biblioteca compartida no disponible:", exc, file=sys.stderr)
+    r = requests.get(f"{ELEVEN_API}/v1/voices", headers=cab, timeout=30)
+    r.raise_for_status()
+    for vz in r.json().get("voices", []):
+        etiquetas = vz.get("labels") or {}
+        texto = " ".join(str(x) for x in etiquetas.values()).lower()
+        if "spanish" in texto or "mexic" in texto or etiquetas.get("language") == "es":
+            filas.append(" · ".join([vz.get("voice_id", ""), vz.get("name", ""), str(etiquetas.get("gender", "")),
+                                     str(etiquetas.get("accent", "")), "cuenta"]))
+    return filas
+
+
+def _sintetizar_elevenlabs(texto: str, salida: Path) -> None:
+    import time
+    import requests
+    voz = os.getenv("ELEVENLABS_VOZ", "").strip()
+    if not voz and os.getenv("VOZ_AUTOMATICA") == "1":
+        voz = _elegir_auto(voces_elevenlabs(), "ElevenLabs")
+    if not voz:
+        raise RuntimeError("Falta la variable ELEVENLABS_VOZ (voice_id). Lista voces con: python src/voz.py voces-elevenlabs")
+    modelo = os.getenv("ELEVENLABS_MODELO", "").strip() or "eleven_v4"
+    cab = {"xi-api-key": _eleven_clave(), "Content-Type": "application/json"}
+    cuerpo = {"text": texto, "model_id": modelo, "language_code": "es"}
+    for intento in range(4):
+        r = requests.post(f"{ELEVEN_API}/v1/text-to-speech/{voz}", headers=cab, json=cuerpo,
+                          params={"output_format": "mp3_44100_128"}, timeout=180)
+        if r.status_code == 200 and r.content:
+            crudo = salida.with_suffix(".mp3")
+            crudo.write_bytes(r.content)
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(crudo), "-ac", "1", "-ar", "44100",
+                            str(salida)], check=True)
+            crudo.unlink(missing_ok=True)
+            return
+        if r.status_code in (429, 500, 502, 503) and intento < 3:
+            time.sleep(2 ** intento * 3)
+            continue
+        raise RuntimeError(f"ElevenLabs respondió {r.status_code}: {r.text[:300]}")
+
+
+def muestra(textos: list[str], salida: Path, motor: str) -> Path:
+    """Una sola llamada con toda la narración: para comparar voces gastando lo mínimo."""
+    os.environ.setdefault("VOZ_AUTOMATICA", "1")
+    sintetizar(" ".join(textos), salida, motor=motor)
+    return salida
+
+
+def sintetizar(texto: str, salida: Path, simular: bool = False, motor: str = "chatterbox",
+               ajustes: dict | None = None) -> float:
+    """`ajustes` cambia el estilo de Chatterbox (p. ej. más energía para Shorts)."""
     salida.parent.mkdir(parents=True, exist_ok=True)
     if simular:
         seg = max(1.0, len(texto) / CPS_ESTIMADO)
@@ -111,7 +336,16 @@ def sintetizar(texto: str, salida: Path, simular: bool = False, motor: str = "ch
                         "anullsrc=r=22050:cl=mono", "-t", f"{seg:.2f}", str(salida)], check=True)
         return duracion(salida)
     if motor == "chatterbox":
-        _sintetizar_chatterbox(texto, salida)
+        _sintetizar_chatterbox(texto, salida, ajustes)
+        return duracion(salida)
+    if motor == "azure":
+        _sintetizar_azure(texto, salida)
+        return duracion(salida)
+    if motor == "heygen":
+        _sintetizar_heygen(texto, salida)
+        return duracion(salida)
+    if motor == "elevenlabs":
+        _sintetizar_elevenlabs(texto, salida)
         return duracion(salida)
     if motor != "piper":
         raise ValueError(f"Motor de voz desconocido: {motor}")
@@ -152,12 +386,37 @@ def _tc(seg: float) -> str:
     return f"{h:02d}:{mi:02d}:{s:02d},{ms:03d}"
 
 
+def _palabras(texto: str) -> list[str]:
+    for nombre in NO_PARTIR:
+        texto = texto.replace(nombre, nombre.replace(" ", "\u00a0"))
+    return [w for w in texto.split(" ") if w]
+
+
+def bloques(textos: list[str], voz: list[float], duraciones: list[float],
+            palabras_por_bloque: int = 7) -> list[tuple[float, float, str]]:
+    """(inicio, fin, texto) de cada bloque de subtítulo, en tiempo global del video."""
+    out, inicio_escena = [], 0.0
+    for texto, v, d in zip(textos, voz, duraciones):
+        palabras = _palabras(texto)
+        nb = max(1, -(-len(palabras) // palabras_por_bloque))
+        tam = -(-len(palabras) // nb)
+        grupos = [palabras[i:i + tam] for i in range(0, len(palabras), tam)]
+        pesos = [sum(len(w) for w in b) for b in grupos]
+        t = inicio_escena + ENTRADA
+        for b, p in zip(grupos, pesos):
+            fin = t + v * p / max(sum(pesos), 1)
+            out.append((t, fin, " ".join(b)))
+            t = fin
+        inicio_escena += d
+    return out
+
+
 def subtitulos(textos: list[str], voz: list[float], duraciones: list[float], salida: Path,
                palabras_por_bloque: int = 7) -> Path:
     """SRT: cada frase dentro del tramo real de su escena, repartida por bloques de palabras."""
     lineas, n, inicio_escena = [], 1, 0.0
     for texto, v, d in zip(textos, voz, duraciones):
-        palabras = texto.split()
+        palabras = _palabras(texto)
         # Bloques parejos: nunca una palabra suelta al final.
         nb = max(1, -(-len(palabras) // palabras_por_bloque))
         tam = -(-len(palabras) // nb)
@@ -179,3 +438,19 @@ def unir(video: Path, audio: Path, salida: Path) -> Path:
                     "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
                     "-shortest", "-movflags", "+faststart", str(salida)], check=True)
     return salida
+
+
+if __name__ == "__main__":  # python src/voz.py voces | voces-heygen
+    if sys.argv[1:] == ["voces"]:
+        for linea in voces_azure():
+            print(linea)
+    elif sys.argv[1:] == ["voces-elevenlabs"]:
+        filas = voces_elevenlabs()
+        print(f"{len(filas)} voces en español:")
+        for linea in filas:
+            print(linea)
+    elif sys.argv[1:] == ["voces-heygen"]:
+        filas = voces_heygen()
+        print(f"{len(filas)} voces en español:")
+        for linea in filas:
+            print(linea)

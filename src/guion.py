@@ -23,9 +23,10 @@ FORMATOS = {
     "encaja": "encaja.md",
     "pizarra": "pizarra.md",
     "historia": "historia.md",
+    "short": "short.md",
 }
 # Los formatos que dependen de una noticia no arrancan sin una nota del registro.
-REQUIEREN_NOTA = {"noticiero", "encaja"}
+REQUIEREN_NOTA = {"noticiero", "encaja", "short"}
 
 
 def armar(formato: str, nota: dict | None = None, tema: str = "",

@@ -340,7 +340,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--revisar", action="store_true", help="Solo cuadros de muestra")
     ap.add_argument("--voz", action="store_true", help="Narración con voz sintética (ver --motor)")
-    ap.add_argument("--motor", choices=["chatterbox", "piper"], default="chatterbox",
+    ap.add_argument("--motor", choices=["chatterbox", "heygen", "elevenlabs", "azure", "piper"], default="chatterbox",
                     help="Motor de voz: chatterbox (natural, por defecto) o piper (ligero)")
     ap.add_argument("--simular-voz", action="store_true", help="Silencios con duración estimada")
     ap.add_argument("--voz-grabada", action="store_true",

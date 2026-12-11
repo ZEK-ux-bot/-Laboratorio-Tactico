@@ -38,6 +38,17 @@ Natural, mexicano y tranquilo, como un amigo que te explica el fútbol en la sob
 
 Ejemplo: *"A ver, ¿por qué el Barça no puede salir jugando? Fíjate en esto…"*
 
+### Tono v2 (después del estudio de referentes, dic 2026)
+
+Lo que aprendimos de Charlie Carrillo, el Leoncito del Fútbol y Cracks (detalle en [`ESTUDIO_REFERENTES.md`](ESTUDIO_REFERENTES.md)):
+
+- **El gancho va primero.** La primera frase es el título dicho en voz alta: una opinión clara, un dato que pega o un "pero no por lo que tú piensas". Nada de "hola, bienvenidos" antes.
+- **Firma propia.** Momento táctico: **"aquí está el detalle"**. Cierre: **"Esto es Once Ideal. Nos vemos en el siguiente detalle."**
+- **Listas numeradas** ("uno, dos y tres") para ordenar la explicación.
+- **Lo vertical primero:** cada tema sale como Short o Reel de 30 a 60 segundos, con subtítulos grandes en pantalla y la palabra clave en naranja. Si pega, se hace la versión larga.
+- **Opinión con seguridad**, siempre con el estado de la noticia dicho en voz alta.
+- **Una voz con identidad.** La mejor opción es la voz de Zek, grabada o clonada con su permiso (`marca/voz_referencia.wav`).
+
 ## Cobertura
 
 Arrancamos con las cinco grandes ligas y la Champions League. El sistema ya contempla las segundas divisiones de esas ligas, la Europa League y la Conference League, para crecer sin rehacer nada.
@@ -98,7 +109,9 @@ Cada episodio vive en `episodios/<fecha>-<formato>-<tema>/` con su `guion.md` y 
 
 Cada episodio tiene una frase por escena (`NARRACION` en su `episodio.py`). Hay dos formas de ponerle voz:
 
-1. **Voz sintética (gratis):** en GitHub ve a **Actions → "Once Ideal · Episodio con voz" → Run workflow**. Genera la narración con Piper (voz mexicana `es_MX-claude-high`), alarga cada escena si la frase no cabe para que la voz nunca se corte ni se acelere, y deja en **Artifacts** el MP4 con voz, la pista `.wav`, los subtítulos `.srt` y la miniatura.
+0. **HeyGen Voice (la elegida, dic 2026):** la voz más natural que probamos. API de prepago (se recarga desde 5 USD; un Short de 50 s cuesta centavos). Requiere el secreto `HEYGEN_API_KEY` y la variable `HEYGEN_VOZ` con el `voice_id`; el workflow imprime las voces en español disponibles. Velocidad opcional con `HEYGEN_VELOCIDAD` (0.75–1.25, por defecto 1.05).
+0. **Voz de Azure (alternativa gratis):** voces neuronales mexicanas de Microsoft, gratis hasta 500 mil caracteres al mes (plan F0). Requiere los secretos `AZURE_SPEECH_KEY` y `AZURE_SPEECH_REGION` en GitHub. La voz se cambia con la variable `AZURE_VOZ` (por defecto `es-MX-JorgeNeural`); el workflow imprime la lista de voces mexicanas disponibles.
+1. **Otras voces sintéticas (gratis):** en GitHub ve a **Actions → "Once Ideal · Episodio con voz" → Run workflow** y elige el motor. Genera la narración con Piper (voz mexicana `es_MX-claude-high`), alarga cada escena si la frase no cabe para que la voz nunca se corte ni se acelere, y deja en **Artifacts** el MP4 con voz, la pista `.wav`, los subtítulos `.srt` y la miniatura.
 2. **Tu propia voz:** graba cada frase como `salida/voz/00_intro.wav`, `01_titular.wav`… (la lista está en el guion) y corre `python <episodio>/episodio.py --voz-grabada`. El video se ajusta igual a tus tiempos.
 
 Para la descripción en YouTube con voz sintética, agrega: "Voz sintética: Piper es_MX-claude-high (dataset Apache-2.0)".

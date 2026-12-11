@@ -6,8 +6,21 @@
 
 ---
 
-## 0:00 · Arranque (10–15 s)
-"¿Qué onda? Esto es Once Ideal. Hoy te traigo [N] noticias del fútbol europeo y, como siempre, no nada más qué pasó: también por qué importa en la cancha."
+## Antes de escribir (ver MANUAL_GUIONES.md)
+- **Título elegido** (de 10 opciones):
+- **Final en una frase** (escríbelo primero):
+- **3 ganchos** (elige uno):
+  1.
+  2.
+  3.
+- **Esqueleto** (une los bloques solo con "pero" o "por lo tanto"):
+
+---
+
+## 0:00 · Gancho (≤10 s) · sin saludo
+Arranca con la noticia más fuerte, dicha como gancho (no como titular de periódico):
+"[Gancho de la nota 1: contraste, dato o pregunta]."
+Luego, en una frase: "Esto es Once Ideal: hoy van [N] noticias y el detalle que nadie te explica."
 
 ## Nota 1 · {TITULAR}
 - **Qué pasó (30–45 s):** [contar la noticia en 2–3 frases, sin adornar]
@@ -24,8 +37,8 @@
 - Estado:
 - El detalle táctico:
 
-## Cierre (10–15 s)
-"Esas fueron las de hoy. ¿Cuál de estas te late más? Déjamelo en comentarios y nos vemos mañana en Once Ideal."
+## Cierre (≤15 s, sin resumen)
+"¿Cuál te late más? Te leo en los comentarios. Esto es Once Ideal. Nos vemos en el siguiente detalle."
 
 ---
 
@@ -33,6 +46,8 @@
 {FUENTES}
 
 ## Checklist antes de aprobar
+- [ ] Arranca sin saludo; el gancho le suma algo al título
+- [ ] Entre notas hay un "pero" o un "por lo tanto", no un "y luego"
 - [ ] Cada nota dice en voz alta su estado real (rumor / reportado / corroborado / confirmado / desmentido)
 - [ ] Ningún rumor suena a confirmado
 - [ ] Fuentes con fecha en la descripción
