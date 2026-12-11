@@ -306,7 +306,7 @@ def main() -> int:
     ap.add_argument("--revisar", action="store_true")
     ap.add_argument("--voz", action="store_true")
     ap.add_argument("--simular-voz", action="store_true")
-    ap.add_argument("--motor", choices=["chatterbox", "azure", "piper"], default="chatterbox")
+    ap.add_argument("--motor", choices=["chatterbox", "heygen", "azure", "piper"], default="chatterbox")
     args = ap.parse_args()
     out = AQUI / "salida"
     out.mkdir(exist_ok=True)

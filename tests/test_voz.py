@@ -45,3 +45,23 @@ class TestAzure(unittest.TestCase):
             for k, v in viejo.items():
                 if v is not None:
                     os.environ[k] = v
+
+
+class TestHeyGen(unittest.TestCase):
+    def test_audio_url_con_y_sin_data(self):
+        self.assertEqual(voz.url_audio_heygen({"data": {"audio_url": "https://x/a.wav", "duration": 2.5}}),
+                         ("https://x/a.wav", 2.5))
+        self.assertEqual(voz.url_audio_heygen({"audio_url": "https://x/b.wav"}), ("https://x/b.wav", None))
+        with self.assertRaises(RuntimeError):
+            voz.url_audio_heygen({"data": {}})
+
+    def test_sin_voz_avisa_como_listarlas(self):
+        import os
+        viejo = os.environ.pop("HEYGEN_VOZ", None)
+        try:
+            with tempfile.TemporaryDirectory() as tmp, self.assertRaises(RuntimeError) as ctx:
+                voz._sintetizar_heygen("hola", Path(tmp) / "x.wav")
+            self.assertIn("voces-heygen", str(ctx.exception))
+        finally:
+            if viejo is not None:
+                os.environ["HEYGEN_VOZ"] = viejo

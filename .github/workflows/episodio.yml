@@ -1,7 +1,7 @@
 name: Once Ideal · Episodio con voz
 
 # Corre a mano desde Actions -> "Once Ideal · Episodio con voz" -> Run workflow.
-# Genera la narración con Azure (voz neuronal es-MX), Chatterbox o Piper, ajusta cada
+# Genera la narración con HeyGen Voice, Azure, Chatterbox o Piper, ajusta cada
 # escena a su frase y entrega el MP4 con voz, la pista de audio, los subtítulos y la
 # miniatura en Artifacts. NO publica nada.
 on:
@@ -14,8 +14,8 @@ on:
       motor:
         description: "Motor de voz"
         type: choice
-        options: [azure, chatterbox, piper]
-        default: azure
+        options: [heygen, azure, chatterbox, piper]
+        default: heygen
 
 permissions:
   contents: read
@@ -52,6 +52,11 @@ jobs:
           key: voz-${{ github.event.inputs.motor }}-v1
       - name: Pruebas
         run: python -m unittest tests.test_noticias tests.test_radar tests.test_marca tests.test_voz -v
+      - name: Voces en español disponibles en HeyGen
+        if: ${{ github.event.inputs.motor == 'heygen' }}
+        env:
+          HEYGEN_API_KEY: ${{ secrets.HEYGEN_API_KEY }}
+        run: python src/voz.py voces-heygen || echo "No se pudo listar (revisa el secreto HEYGEN_API_KEY)"
       - name: Voces mexicanas disponibles en Azure
         if: ${{ github.event.inputs.motor == 'azure' }}
         env:
@@ -63,11 +68,14 @@ jobs:
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
           AZURE_VOZ: ${{ vars.AZURE_VOZ }}
+          HEYGEN_API_KEY: ${{ secrets.HEYGEN_API_KEY }}
+          HEYGEN_VOZ: ${{ vars.HEYGEN_VOZ }}
+          HEYGEN_VELOCIDAD: ${{ vars.HEYGEN_VELOCIDAD }}
           EPISODIO: ${{ github.event.inputs.episodio }}
           MOTOR: ${{ github.event.inputs.motor }}
         run: |
           case "$EPISODIO" in episodios/*) ;; *) echo "Ruta inválida"; exit 1 ;; esac
-          case "$MOTOR" in azure|chatterbox|piper) ;; *) MOTOR=azure ;; esac
+          case "$MOTOR" in heygen|azure|chatterbox|piper) ;; *) MOTOR=heygen ;; esac
           test -f "$EPISODIO/episodio.py"
           python "$EPISODIO/episodio.py" --voz --motor "$MOTOR"
       - name: Subir resultado

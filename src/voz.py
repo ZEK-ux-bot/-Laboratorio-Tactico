@@ -5,6 +5,9 @@ Motores de voz (todos gratis y con licencia comercial):
 - "chatterbox" (por defecto): Chatterbox de Resemble AI, licencia MIT. Usa el paquete
   de español de México/LATAM si carga; si no, el multilingüe v3. Si existe
   marca/voz_referencia.wav, clona esa voz (p. ej. la de Zek). Necesita torch.
+- "heygen": HeyGen Voice (heygen-voice-1), la elegida por Zek. Muy natural; API de
+  prepago (se recarga desde 5 USD). Necesita el secreto HEYGEN_API_KEY y la variable
+  HEYGEN_VOZ con el voice_id (`python src/voz.py voces-heygen` lista voces en español).
 - "azure": voces neuronales de Microsoft Azure (es-MX). Muy naturales; gratis hasta
   500 mil caracteres al mes en el plan F0. Necesita AZURE_SPEECH_KEY y
   AZURE_SPEECH_REGION (secretos de GitHub). Voz: AZURE_VOZ (por defecto es-MX-JorgeNeural).
@@ -156,6 +159,86 @@ def voces_azure(prefijo: str = "es-MX") -> list[str]:
             for v in r.json() if v.get("Locale", "").startswith(prefijo)]
 
 
+# ------------------------------------------------------------------ HeyGen
+HEYGEN_API = "https://api.heygen.com"
+HEYGEN_VELOCIDAD = 1.05  # rango permitido 0.75–1.25
+
+
+def _heygen_clave() -> str:
+    clave = os.getenv("HEYGEN_API_KEY", "").strip()
+    if not clave:
+        raise RuntimeError("Falta el secreto HEYGEN_API_KEY")
+    return clave
+
+
+def url_audio_heygen(respuesta: dict) -> tuple[str, float | None]:
+    """Saca audio_url y duración, venga o no envuelta en "data"."""
+    datos = respuesta.get("data", respuesta) if isinstance(respuesta, dict) else {}
+    if isinstance(datos, list):
+        datos = datos[0] if datos else {}
+    url = datos.get("audio_url") or respuesta.get("audio_url")
+    if not url:
+        raise RuntimeError(f"HeyGen no devolvió audio_url: {str(respuesta)[:200]}")
+    return url, datos.get("duration")
+
+
+def _sintetizar_heygen(texto: str, salida: Path) -> None:
+    import time
+    import requests
+    voz = os.getenv("HEYGEN_VOZ", "").strip()
+    if not voz:
+        raise RuntimeError("Falta la variable HEYGEN_VOZ (voice_id). Lista voces con: python src/voz.py voces-heygen")
+    try:
+        velocidad = float(os.getenv("HEYGEN_VELOCIDAD", "") or HEYGEN_VELOCIDAD)
+    except ValueError:
+        velocidad = HEYGEN_VELOCIDAD
+    velocidad = min(1.25, max(0.75, velocidad))
+    cuerpo = {"voice_id": voz, "text": texto, "model": "heygen-voice-1", "language": "es", "speed": velocidad}
+    cab = {"X-Api-Key": _heygen_clave(), "Content-Type": "application/json"}
+    for intento in range(4):
+        r = requests.post(f"{HEYGEN_API}/v3/models/audio/tts", headers=cab, json=cuerpo, timeout=180)
+        if r.status_code == 200:
+            url, _ = url_audio_heygen(r.json())
+            audio = requests.get(url, timeout=120)
+            audio.raise_for_status()
+            crudo = salida.with_suffix(".heygen")
+            crudo.write_bytes(audio.content)
+            # Normaliza a WAV pase lo que pase con el formato que devuelva.
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(crudo), "-ac", "1", "-ar", "44100",
+                            str(salida)], check=True)
+            crudo.unlink(missing_ok=True)
+            return
+        if r.status_code in (409, 429, 500, 502, 503) and intento < 3:
+            time.sleep(2 ** intento * 3)
+            continue
+        raise RuntimeError(f"HeyGen respondió {r.status_code}: {r.text[:300]}")
+
+
+def voces_heygen() -> list[str]:
+    """Voces públicas de HeyGen en español (voice_id · nombre · género · idioma)."""
+    import requests
+    cab = {"X-Api-Key": _heygen_clave()}
+    filas, cursor = [], None
+    for _ in range(15):
+        params = {"type": "public", "limit": 100}
+        if cursor:
+            params["token"] = cursor
+        r = requests.get(f"{HEYGEN_API}/v3/models/audio/voices", headers=cab, params=params, timeout=30)
+        r.raise_for_status()
+        js = r.json()
+        datos = js.get("data", js)
+        lista = datos.get("voices", datos.get("items", [])) if isinstance(datos, dict) else datos
+        for vz in lista or []:
+            texto = " ".join(str(vz.get(k, "")) for k in ("language", "languages", "locale", "accent", "name")).lower()
+            if any(x in texto for x in ("spanish", "español", "es-", "'es'", " es ", "mexic", "latam")) or vz.get("language") == "es":
+                filas.append(" · ".join(str(vz.get(k, "")) for k in ("voice_id", "name", "gender", "language", "accent")))
+        cursor = (js.get("next_token") or js.get("next_cursor") or
+                  (datos.get("next_token") if isinstance(datos, dict) else None))
+        if not cursor:
+            break
+    return filas
+
+
 def sintetizar(texto: str, salida: Path, simular: bool = False, motor: str = "chatterbox",
                ajustes: dict | None = None) -> float:
     """`ajustes` cambia el estilo de Chatterbox (p. ej. más energía para Shorts)."""
@@ -170,6 +253,9 @@ def sintetizar(texto: str, salida: Path, simular: bool = False, motor: str = "ch
         return duracion(salida)
     if motor == "azure":
         _sintetizar_azure(texto, salida)
+        return duracion(salida)
+    if motor == "heygen":
+        _sintetizar_heygen(texto, salida)
         return duracion(salida)
     if motor != "piper":
         raise ValueError(f"Motor de voz desconocido: {motor}")
@@ -264,7 +350,12 @@ def unir(video: Path, audio: Path, salida: Path) -> Path:
     return salida
 
 
-if __name__ == "__main__":  # python src/voz.py voces  -> voces es-MX de Azure
+if __name__ == "__main__":  # python src/voz.py voces | voces-heygen
     if sys.argv[1:] == ["voces"]:
         for linea in voces_azure():
+            print(linea)
+    elif sys.argv[1:] == ["voces-heygen"]:
+        filas = voces_heygen()
+        print(f"{len(filas)} voces en español:")
+        for linea in filas:
             print(linea)
