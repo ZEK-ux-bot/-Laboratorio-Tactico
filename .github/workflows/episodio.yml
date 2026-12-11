@@ -1,0 +1,54 @@
+name: Once Ideal · Episodio con voz
+
+# Corre a mano desde Actions -> "Once Ideal · Episodio con voz" -> Run workflow.
+# Genera la narración con Piper (voz es_MX, gratis y local en el runner), ajusta cada
+# escena a su frase y entrega el MP4 con voz, la pista de audio, los subtítulos y la
+# miniatura en Artifacts. NO publica nada.
+on:
+  workflow_dispatch:
+    inputs:
+      episodio:
+        description: "Carpeta del episodio"
+        required: true
+        default: "episodios/2026-12-encaja-richarlison"
+
+permissions:
+  contents: read
+
+jobs:
+  episodio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Herramientas y fuentes libres (Montserrat, Inter)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg librsvg2-bin fonts-montserrat fonts-inter
+          fc-match "Montserrat:weight=210"
+          fc-match "Inter"
+      - name: Dependencias de Python
+        run: python -m pip install -r requirements.txt
+      - name: Pruebas
+        run: python -m unittest tests.test_noticias tests.test_radar tests.test_marca tests.test_voz -v
+      - name: Voz y video
+        env:
+          EPISODIO: ${{ github.event.inputs.episodio }}
+        run: |
+          case "$EPISODIO" in episodios/*) ;; *) echo "Ruta inválida"; exit 1 ;; esac
+          test -f "$EPISODIO/episodio.py"
+          python "$EPISODIO/episodio.py" --voz
+      - name: Subir resultado
+        uses: actions/upload-artifact@v4
+        with:
+          name: episodio-${{ github.run_number }}
+          retention-days: 7
+          path: |
+            ${{ github.event.inputs.episodio }}/salida/*_con_voz.mp4
+            ${{ github.event.inputs.episodio }}/salida/voz_completa.wav
+            ${{ github.event.inputs.episodio }}/salida/subtitulos.srt
+            ${{ github.event.inputs.episodio }}/salida/narracion.txt
+            ${{ github.event.inputs.episodio }}/salida/miniatura.png

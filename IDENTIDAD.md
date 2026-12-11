@@ -93,3 +93,12 @@ Para correrlo a mano: `python src/radar.py --dry-run`.
 Cada episodio vive en `episodios/<fecha>-<formato>-<tema>/` con su `guion.md` y un `episodio.py` que genera el video y la miniatura con el motor `src/video.py`.
 
 - **Piloto:** [`episodios/2026-12-encaja-richarlison/`](episodios/2026-12-encaja-richarlison/), "¿Encaja o no encaja?" sobre Richarlison y el Manchester United.
+
+## Voz
+
+Cada episodio tiene una frase por escena (`NARRACION` en su `episodio.py`). Hay dos formas de ponerle voz:
+
+1. **Voz sintética (gratis):** en GitHub ve a **Actions → "Once Ideal · Episodio con voz" → Run workflow**. Genera la narración con Piper (voz mexicana `es_MX-claude-high`), alarga cada escena si la frase no cabe para que la voz nunca se corte ni se acelere, y deja en **Artifacts** el MP4 con voz, la pista `.wav`, los subtítulos `.srt` y la miniatura.
+2. **Tu propia voz:** graba cada frase como `salida/voz/00_intro.wav`, `01_titular.wav`… (la lista está en el guion) y corre `python <episodio>/episodio.py --voz-grabada`. El video se ajusta igual a tus tiempos.
+
+Para la descripción en YouTube con voz sintética, agrega: "Voz sintética: Piper es_MX-claude-high (dataset Apache-2.0)".

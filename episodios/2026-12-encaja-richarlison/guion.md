@@ -88,16 +88,22 @@ Pero como apuesta para el proyecto, no. Por edad, por las lesiones y por todo el
 
 ---
 
-## Versión corta para el animatic (75 s, una frase por escena)
+## Versión corta con voz (≈80 s, una frase por escena)
 
-1. **Intro (4 s):** "¿Encaja o no encaja? Esto es Once Ideal."
-2. **Titular (6,5 s):** "Richarlison al Manchester United. Ojo: lo reporta talkSPORT y varios lo repiten, pero no hay nada oficial."
-3. **Contexto (9,5 s):** "Sesko está lesionado hasta enero o febrero, Richarlison no juega desde agosto y Pochettino quiere un 9."
-4. **Sin 9 (16,5 s):** "El United de Pochettino juega 4-2-3-1. Los laterales dan amplitud y los extremos se meten por dentro. Pero arriba, sin Sesko, nadie fija a los centrales."
-5. **Con Richarlison (18,5 s):** "Richarlison te da tres cosas: ataca la espalda de los centrales, va al primer palo en los centros y es el primero en presionar la salida."
-6. **Riesgo (7,5 s):** "El riesgo: casi cuatro meses sin jugar y un contrato que se acaba en el verano."
-7. **Veredicto (8 s):** "Para mí, encaja con matices: como solución mientras vuelve Sesko, sí. Como apuesta para el proyecto, no."
-8. **Cierre (5 s):** "¿Tú qué dices? Te leo en los comentarios."
+Las frases exactas están en `episodio.py` (`NARRACION`) y se escriben como se dicen. La voz se genera con el workflow **"Once Ideal · Episodio con voz"**. Si prefieres grabarla tú, guarda cada frase como `salida/voz/NN_escena.wav` y corre `episodio.py --voz-grabada`.
+
+| # | Escena | Frase |
+|---|---|---|
+| 00 | intro | ¿Encaja o no encaja? Esto es Once Ideal. |
+| 01 | titular | Richarlison al Manchester United. Ojo: esto lo reportó talkSPORT y varios medios lo repiten, pero todavía no hay nada oficial. |
+| 02 | contexto | Fíjate en el contexto. Sesko está lesionado hasta enero o febrero. Richarlison no juega con Tottenham desde agosto. Y Pochettino quiere un nueve para enero. |
+| 03 | sin_nueve | El United de Pochettino juega cuatro, dos, tres, uno. Los laterales dan amplitud y los de arriba se meten por dentro. Pero sin Sesko, el más adelantado baja a recibir, y arriba nadie fija a los centrales. |
+| 04 | espalda | Ahí es donde Richarlison te da tres cosas. Uno: ataca la espalda de los centrales. |
+| 05 | primer_palo | Dos: va al primer palo cuando le mandan el centro. |
+| 06 | presion | Y tres: cuando el rival sale jugando, es el primero en ir a presionar. |
+| 07 | riesgo | Ahora, el riesgo. Lleva casi cuatro meses sin jugar con el primer equipo, y su contrato se termina en el verano. |
+| 08 | veredicto | Para mí, encaja con matices. Como solución mientras vuelve Sesko, sí. Como apuesta para el proyecto, no. |
+| 09 | cierre | ¿Tú qué dices? ¿Encaja o no encaja? Te leo en los comentarios. |
 
 ---
 

@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Piloto · ¿Encaja o no encaja? Richarlison al Manchester United de Pochettino.
 
-Animatic resumido (≈72 s, 1920x1080, sin voz) + miniatura.
+Versión resumida (≈75 s, 1920x1080) + miniatura, con o sin voz.
 
-    python episodios/2026-12-encaja-richarlison/episodio.py            # video + miniatura
-    python episodios/2026-12-encaja-richarlison/episodio.py --revisar  # solo cuadros de muestra
+    python episodios/2026-12-encaja-richarlison/episodio.py                 # sin voz
+    python episodios/2026-12-encaja-richarlison/episodio.py --voz           # voz Piper es_MX
+    python episodios/2026-12-encaja-richarlison/episodio.py --voz-grabada   # tu propia voz
+    python episodios/2026-12-encaja-richarlison/episodio.py --simular-voz   # prueba de sincronía
+    python episodios/2026-12-encaja-richarlison/episodio.py --revisar       # cuadros de muestra
 """
 from __future__ import annotations
 
@@ -247,11 +250,36 @@ ESCENAS = [
     v.Escena("titular", 6.5, titular),
     v.Escena("contexto", 9.5, contexto),
     v.Escena("sin_nueve", 16.5, sin_nueve),
-    v.Escena("con_richarlison", 18.5, con_richarlison),
+    # Las tres ideas de Richarlison van en escenas separadas para que cada una
+    # espere a su frase; si la voz tarda más, la imagen se queda en el final del tramo.
+    v.Escena("espalda", 6.0, lambda t: con_richarlison(min(t, 5.95))),
+    v.Escena("primer_palo", 6.2, lambda t: con_richarlison(6.0 + min(t, 6.15))),
+    v.Escena("presion", 6.3, lambda t: con_richarlison(12.2 + min(t, 6.3))),
     v.Escena("riesgo", 7.5, riesgo),
     v.Escena("veredicto", 8.0, veredicto),
     v.Escena("cierre", 5.0, cierre),
 ]
+
+
+# Una frase por escena, escrita como se dice (la voz sintética lee números tal cual).
+NARRACION = {
+    "intro": "¿Encaja o no encaja? Esto es Once Ideal.",
+    "titular": "Richarlison al Manchester United. Ojo: esto lo reportó talkSPORT y varios medios lo repiten, "
+               "pero todavía no hay nada oficial.",
+    "contexto": "Fíjate en el contexto. Sesko está lesionado hasta enero o febrero. Richarlison no juega con "
+                "Tottenham desde agosto. Y Pochettino quiere un nueve para enero.",
+    "sin_nueve": "El United de Pochettino juega cuatro, dos, tres, uno. Los laterales dan amplitud y los de "
+                 "arriba se meten por dentro. Pero sin Sesko, el más adelantado baja a recibir, y arriba nadie "
+                 "fija a los centrales.",
+    "espalda": "Ahí es donde Richarlison te da tres cosas. Uno: ataca la espalda de los centrales.",
+    "primer_palo": "Dos: va al primer palo cuando le mandan el centro.",
+    "presion": "Y tres: cuando el rival sale jugando, es el primero en ir a presionar.",
+    "riesgo": "Ahora, el riesgo. Lleva casi cuatro meses sin jugar con el primer equipo, y su contrato se "
+              "termina en el verano.",
+    "veredicto": "Para mí, encaja con matices. Como solución mientras vuelve Sesko, sí. Como apuesta para "
+                 "el proyecto, no.",
+    "cierre": "¿Tú qué dices? ¿Encaja o no encaja? Te leo en los comentarios.",
+}
 
 
 # ------------------------------------------------------------- miniatura
@@ -282,9 +310,38 @@ def miniatura() -> str:
     return m.svg(MW, MH, "".join(cuerpo))
 
 
+def con_voz(salida_dir: Path, simular: bool, grabada: bool = False) -> Path:
+    import voz
+    clips_dir = salida_dir / "voz"
+    textos = [NARRACION[e.nombre] for e in ESCENAS]
+    clips = [clips_dir / f"{i:02d}_{e.nombre}.wav" for i, e in enumerate(ESCENAS)]
+    if grabada:  # Zek grabó cada frase: salida/voz/00_intro.wav, 01_titular.wav, ...
+        faltan = [c.name for c in clips if not c.exists()]
+        if faltan:
+            raise SystemExit("Faltan grabaciones en salida/voz/: " + ", ".join(faltan))
+        dur_voz = [voz.duracion(c) for c in clips]
+    else:
+        dur_voz = [voz.sintetizar(t, c, simular) for t, c in zip(textos, clips)]
+    dur = voz.duraciones_finales([e.duracion for e in ESCENAS], dur_voz)
+    escenas = [v.Escena(e.nombre, d, e.dibujar) for e, d in zip(ESCENAS, dur)]
+    for e, dv, d in zip(ESCENAS, dur_voz, dur):
+        print(f"  {e.nombre:<16} voz {dv:5.1f} s · escena {e.duracion:5.1f} -> {d:5.1f} s")
+    mudo = v.render(escenas, salida_dir / "_video_mudo.mp4")
+    pista = voz.armar_pista(clips, dur, salida_dir / "voz_completa.wav")
+    final = voz.unir(mudo, pista, salida_dir / "richarlison_con_voz.mp4")
+    voz.subtitulos(textos, dur_voz, dur, salida_dir / "subtitulos.srt")
+    (salida_dir / "narracion.txt").write_text("\n\n".join(textos) + "\n", encoding="utf-8")
+    mudo.unlink(missing_ok=True)
+    return final
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--revisar", action="store_true", help="Solo cuadros de muestra")
+    ap.add_argument("--voz", action="store_true", help="Narración con Piper (descarga la voz)")
+    ap.add_argument("--simular-voz", action="store_true", help="Silencios con duración estimada")
+    ap.add_argument("--voz-grabada", action="store_true",
+                    help="Usa tus grabaciones en salida/voz/NN_escena.wav (ver narracion.txt)")
     args = ap.parse_args()
     salida_dir = AQUI / "salida"
     salida_dir.mkdir(exist_ok=True)
@@ -296,6 +353,10 @@ def main() -> int:
             acum += e.duracion
         v.render(ESCENAS, salida_dir / "x.mp4", solo_cuadros=muestras, carpeta_cuadros=salida_dir / "revision")
         print("Cuadros en", salida_dir / "revision")
+        return 0
+    if args.voz or args.simular_voz or args.voz_grabada:
+        final = con_voz(salida_dir, simular=args.simular_voz, grabada=args.voz_grabada)
+        print("Video con voz:", final)
         return 0
     v.render(ESCENAS, salida_dir / "animatic_richarlison.mp4")
     print("Video:", salida_dir / "animatic_richarlison.mp4")
