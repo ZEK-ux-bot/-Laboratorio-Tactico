@@ -130,7 +130,7 @@ def collect_news(now: dt.datetime | None = None) -> list[dict]:
     results = []
     seen = set()
     session = requests.Session()
-    session.headers.update({"User-Agent": "LaboratorioTactico/1.0 (+editorial educational bot)"})
+    session.headers.update({"User-Agent": "OnceIdeal/1.0 (+editorial educational bot)"})
     for query in FEED_QUERIES:
         try:
             resp = session.get(make_feed_url(query), timeout=17)
@@ -195,7 +195,7 @@ def local_explanation(topic: str, ollama_url: str = "") -> tuple[str, str]:
 
 def make_script(item: dict, explanation: str) -> str:
     if item["kind"] == "atemporal":
-        lead = ("Hoy en Laboratorio Táctico vamos con una idea sencilla que cambia cómo vemos "
+        lead = ("Hoy en Once Ideal vamos con una idea sencilla que cambia cómo vemos "
                 "el fútbol: " + item["title"].lower().rstrip(".") + ". ")
     else:
         title = item["title"].split(" - ")[0][:115].rstrip(" .")

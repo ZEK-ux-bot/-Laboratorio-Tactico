@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "notas": [
+    {
+      "id": "N0001",
+      "titulo": "El Manchester United considera fichar a Richarlison en enero",
+      "competicion": "Premier League",
+      "equipos": [
+        "Manchester United",
+        "Tottenham"
+      ],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "talkSPORT (vía ReadManUtd)",
+          "url": "https://readmanutd.com/2026/11/30/richarlison-manchester-united-transfer-january/",
+          "fecha": "2026-11-30",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-11"
+        },
+        {
+          "medio": "Flashscore (Dean Jones)",
+          "url": "https://www.flashscore.co.uk/news/flashscore-sources-richarlison-keen-on-man-utd-move-but-transfer-carries-risk/nBZp9D1D/",
+          "fecha": "2026-12-11",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-11"
+        },
+        {
+          "medio": "Fabrizio Romano (vía LiveScore)",
+          "url": "https://www.livescore.com/en/news/football/premier-league/richarlison-ready-make-shock-man-utd-switch-january/",
+          "fecha": "2026-12-11",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-11"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-11",
+      "actualizada": "2026-12-11",
+      "notas_editor": "Piloto ¿Encaja o no encaja?. Se mantiene en 'reportado' a propósito: casi todo sale del reporte de talkSPORT. Flashscore y LiveScore no muestran fecha: se registra la fecha de consulta.",
+      "aprobada_para_publicar": false
+    }
+  ]
+}

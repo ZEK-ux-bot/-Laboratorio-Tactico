@@ -1,4 +1,6 @@
-# LABORATORIO TÁCTICO — Manual de estilo y producción v2
+# ONCE IDEAL (antes Laboratorio Táctico) — Manual de estilo y producción v2
+
+> **Nota (11 dic 2026):** el canal ahora se llama **Once Ideal**. La identidad, los formatos, el tono ("el compa que sabe") y las reglas vigentes están en [`IDENTIDAD.md`](IDENTIDAD.md); si algo de este manual choca con ese documento, manda `IDENTIDAD.md`. Este manual se conserva por su análisis de referencias y sus criterios de verificación.
 
 **Fecha de análisis:** 4 de noviembre de 2026  
 **Referencias del usuario:** `1000230926.mp4` y `1000230924.mp4`  
