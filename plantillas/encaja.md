@@ -6,8 +6,19 @@
 
 ---
 
-## 0:00 · Gancho (10–20 s)
-"{TITULAR}. Todo mundo ya está opinando, pero la pregunta de verdad es otra: ¿encaja o no encaja?"
+## Antes de escribir (ver MANUAL_GUIONES.md)
+- **Título elegido** (de 10 opciones):
+- **Final en una frase** (escríbelo primero):
+- **3 ganchos** (elige uno):
+  1.
+  2.
+  3.
+- **Esqueleto** (une los bloques solo con "pero" o "por lo tanto"):
+
+---
+
+## 0:00 · Gancho (≤15 s) · sin saludo
+Contexto + "pero" + giro. Ej.: "{TITULAR}. Todo mundo ya está opinando… pero la pregunta de verdad es otra: ¿encaja o no encaja?"
 
 ## 1 · La noticia y su estado (45–60 s)
 - Qué se sabe: [hechos, sin rellenar]
@@ -24,7 +35,8 @@
 - Qué le falta hoy al equipo:
 - Pizarra: [rotular "Ilustración táctica · posiciones no exactas" si no hay datos reales]
 
-## 4 · El choque: ¿dónde lo pones? (2–3 min)
+## 4 · Re-gancho + el choque: ¿dónde lo pones? (2–3 min)
+"Y aquí es donde todo cambia…"
 - Opción A: [posición / rol] → qué gana el equipo, qué pierde
 - Opción B: [posición / rol] → qué gana el equipo, qué pierde
 - ¿A quién le quita el puesto?
@@ -32,8 +44,8 @@
 ## 5 · Veredicto (30–45 s)
 "Para mí [encaja / encaja con matices / no encaja], y te digo por qué: [1–2 razones]. Pero ojo, esto depende de [condición]."
 
-## Cierre
-"¿Tú qué dices, encaja o no encaja? Te leo en los comentarios."
+## Cierre (≤15 s, sin resumen)
+"¿Tú qué dices, encaja o no encaja? Te leo en los comentarios. Esto es Once Ideal. Nos vemos en el siguiente detalle."
 
 ---
 
@@ -41,6 +53,8 @@
 {FUENTES}
 
 ## Checklist antes de aprobar
+- [ ] Pasa el checklist de MANUAL_GUIONES.md (sección 9)
+- [ ] Lo mejor está adelante; hay re-gancho a la mitad
 - [ ] El estado de la noticia se dice en voz alta al inicio
 - [ ] El veredicto se presenta como opinión, no como hecho
 - [ ] Cifras con fuente; pizarras sin datos rotuladas como ilustración

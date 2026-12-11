@@ -226,18 +226,20 @@ ESCENAS = [
 
 # Frases como se dicen: cortas, de plática, con la firma de Once Ideal.
 NARRACION = {
-    "gancho": "¿Richarlison al Manchester United? Suena a locura… pero aquí está el detalle.",
-    "estado": "Primero lo primero: no es oficial. Lo reportó talkSPORT, y nadie lo ha confirmado.",
-    "problema": "Mira el problema del United. Sin Sesko, el que juega más adelante baja a recibir… "
-                "y el área se queda vacía. Nadie se pelea con los centrales.",
-    "razon1": "Uno: Richarlison ataca la espalda de los centrales.",
+    # v2 (MANUAL_GUIONES.md): gancho que suma un dato, fuente primero, "por lo tanto" / "pero".
+    "gancho": "Un delantero que no juega desde agosto… ¿al Manchester United? Suena a locura. "
+              "Pero aquí está el detalle.",
+    "estado": "Según talkSPORT, el United lo tiene en su lista. Ojo: no es oficial, y nadie lo ha confirmado.",
+    "problema": "¿Por qué lo querrían? Mira: sin Sesko, el que juega más adelante baja a recibir. "
+                "Por lo tanto, el área se queda vacía… y nadie se pelea con los centrales.",
+    "razon1": "Y Richarlison hace justo lo contrario. Uno: ataca la espalda de los centrales.",
     "razon2": "Dos: llega al primer palo en cada centro.",
-    "razon3": "Y tres: es el primero en presionar cuando el rival sale jugando.",
+    "razon3": "Y tres: cuando el rival sale jugando, es el primero en presionar.",
     "riesgo": "Pero ojo: lleva casi cuatro meses sin jugar. Y eso pesa.",
-    "veredicto": "Para mí, encaja… pero como parche, mientras vuelve Sesko.",
+    "veredicto": "Por eso, para mí, encaja… pero solo como parche, mientras vuelve Sesko.",
     "cierre": "¿Tú lo firmas o no? Esto es Once Ideal. Nos vemos en el siguiente detalle.",
 }
-CLAVE = {"richarlison", "united", "sesko", "oficial", "talksport", "vacía", "uno", "dos", "tres",
+CLAVE = {"richarlison", "united", "sesko", "agosto", "locura", "lista", "oficial", "talksport", "vacía", "uno", "dos", "tres",
          "espalda", "primer", "palo", "presionar", "cuatro", "meses", "encaja", "parche", "firmas",
          "detalle", "once", "ideal"}
 

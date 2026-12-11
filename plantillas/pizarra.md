@@ -6,6 +6,17 @@
 
 ---
 
+## Antes de escribir (ver MANUAL_GUIONES.md)
+- **Título elegido** (de 10 opciones):
+- **Final en una frase** (escríbelo primero):
+- **3 ganchos** (elige uno):
+  1.
+  2.
+  3.
+- **Esqueleto** (une los bloques solo con "pero" o "por lo tanto"):
+
+---
+
 ## 0:00 · La pregunta (15–20 s)
 UNA sola pregunta por video. Ej.: "¿Por qué [equipo] está ganando todo presionando tan arriba?"
 Contexto: {TITULAR}
@@ -38,6 +49,8 @@ Estado del contexto (si es noticia): "{ETIQUETA_ESTADO}"
 {FUENTES}
 
 ## Checklist antes de aprobar
+- [ ] Pasa el checklist de MANUAL_GUIONES.md (sección 9)
+- [ ] Lo mejor está adelante; hay re-gancho a la mitad
 - [ ] Una sola pregunta, respondida
 - [ ] Conceptos definidos en palabras simples
 - [ ] Ninguna jugada inventada presentada como real

@@ -105,6 +105,7 @@ class TestGuion(unittest.TestCase):
         for formato in g.FORMATOS:
             texto = g.armar(formato, self.nota, fecha=dt.date(2026, 12, 11))
             self.assertNotIn("{", texto.split("## Checklist")[0])
+            self.assertNotIn("¿Qué onda?", texto)  # nunca saludo antes del gancho
             self.assertIn("BORRADOR", texto)
             self.assertIn("Marca", texto)
 
