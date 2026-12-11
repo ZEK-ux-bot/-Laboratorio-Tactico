@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
 """Once Ideal · Voz por escena y sincronía con el video.
 
-Cada escena tiene su frase. Se sintetiza con Piper (voz es_MX, local y gratis),
+Motores de voz (todos gratis y con licencia comercial):
+- "chatterbox" (por defecto): Chatterbox de Resemble AI, licencia MIT. Usa el paquete
+  de español de México/LATAM si carga; si no, el multilingüe v3. Si existe
+  marca/voz_referencia.wav, clona esa voz (p. ej. la de Zek). Necesita torch.
+- "piper": voz es_MX-claude-high (Apache-2.0). Ligera pero robótica.
+
+Cada escena tiene su frase. Se sintetiza,
 se mide y la escena se alarga si la frase no cabe: así la voz nunca se corta ni
 se acelera. Luego se arma una sola pista con cada frase en el arranque de su
 escena y se generan subtítulos .srt con esos tiempos.
@@ -11,6 +17,8 @@ estimada) para probar la sincronía sin descargar nada.
 """
 from __future__ import annotations
 
+import os
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -27,13 +35,86 @@ def duracion(archivo: Path) -> float:
     return float(salida.strip())
 
 
-def sintetizar(texto: str, salida: Path, simular: bool = False) -> float:
+# ------------------------------------------------------------------ Chatterbox
+CB_BASE = "ResembleAI/chatterbox"
+CB_ESMX = "ResembleAI/Chatterbox-Multilingual-es-mx-latam"
+REFERENCIA = ROOT / "marca" / "voz_referencia.wav"
+# Ajustes de estilo: tranquilo y natural ("compa que sabe").
+CB_AJUSTES = {"exaggeration": 0.45, "cfg_weight": 0.35, "temperature": 0.7}
+_CB = None
+
+
+def _chatterbox():
+    """Carga Chatterbox una sola vez. Devuelve (modelo, nombre_de_la_variante)."""
+    global _CB
+    if _CB is not None:
+        return _CB
+    import torch
+    from huggingface_hub import hf_hub_download
+    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+
+    torch.manual_seed(11)
+    carpeta = ROOT / ".cache" / "chatterbox"
+    carpeta.mkdir(parents=True, exist_ok=True)
+
+    def bajar(repo: str, nombre: str, como: str | None = None) -> Path:
+        destino = carpeta / (como or nombre)
+        if not destino.exists():
+            shutil.copy(hf_hub_download(repo_id=repo, filename=nombre, token=os.getenv("HF_TOKEN")), destino)
+        return destino
+
+    for nombre in ("ve.pt", "s3gen.pt", "grapheme_mtl_merged_expanded_v1.json", "conds.pt"):
+        bajar(CB_BASE, nombre)
+    intentos = []
+    # 1) Paquete mexicano/LATAM con su decodificador v3
+    try:
+        bajar(CB_ESMX, "t3_es_mx_latam.safetensors")
+        bajar(CB_ESMX, "s3gen_v3.pt", "s3gen_esmx.pt")
+        dir_esmx = carpeta / "esmx"
+        dir_esmx.mkdir(exist_ok=True)
+        for nombre in ("ve.pt", "grapheme_mtl_merged_expanded_v1.json", "conds.pt", "t3_es_mx_latam.safetensors"):
+            if not (dir_esmx / nombre).exists():
+                shutil.copy(carpeta / nombre, dir_esmx / nombre)
+        if not (dir_esmx / "s3gen.pt").exists():
+            shutil.copy(carpeta / "s3gen_esmx.pt", dir_esmx / "s3gen.pt")
+        intentos.append(("es-MX/LATAM (decodificador v3)", dir_esmx, "t3_es_mx_latam.safetensors"))
+        intentos.append(("es-MX/LATAM", carpeta, "t3_es_mx_latam.safetensors"))
+    except Exception as exc:  # noqa: BLE001 - si el paquete no baja, seguimos con v3
+        print("Aviso: paquete es-MX no disponible:", exc, file=sys.stderr)
+    # 2) Multilingüe v3
+    bajar(CB_BASE, "t3_mtl23ls_v3.safetensors")
+    intentos.append(("multilingüe v3", carpeta, "t3_mtl23ls_v3.safetensors"))
+    for nombre, directorio, t3 in intentos:
+        try:
+            modelo = ChatterboxMultilingualTTS.from_local(directorio, "cpu", t3_model=t3)
+            print(f"Chatterbox cargado: {nombre}")
+            _CB = (modelo, nombre)
+            return _CB
+        except Exception as exc:  # noqa: BLE001
+            print(f"Aviso: no cargó {nombre}: {exc}", file=sys.stderr)
+    raise RuntimeError("No se pudo cargar ninguna variante de Chatterbox")
+
+
+def _sintetizar_chatterbox(texto: str, salida: Path) -> None:
+    import torchaudio
+    modelo, _ = _chatterbox()
+    ref = str(REFERENCIA) if REFERENCIA.exists() else None
+    wav = modelo.generate(texto, language_id="es", audio_prompt_path=ref, **CB_AJUSTES)
+    torchaudio.save(str(salida), wav, modelo.sr)
+
+
+def sintetizar(texto: str, salida: Path, simular: bool = False, motor: str = "chatterbox") -> float:
     salida.parent.mkdir(parents=True, exist_ok=True)
     if simular:
         seg = max(1.0, len(texto) / CPS_ESTIMADO)
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
                         "anullsrc=r=22050:cl=mono", "-t", f"{seg:.2f}", str(salida)], check=True)
         return duracion(salida)
+    if motor == "chatterbox":
+        _sintetizar_chatterbox(texto, salida)
+        return duracion(salida)
+    if motor != "piper":
+        raise ValueError(f"Motor de voz desconocido: {motor}")
     sys.path.insert(0, str(ROOT / "src"))
     import free_pipeline  # descarga la voz Piper es_MX-claude-high (gratis, Apache-2.0)
     modelo, _ = free_pipeline.voice_files(ROOT / ".cache" / "piper")

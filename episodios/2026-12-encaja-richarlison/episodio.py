@@ -4,7 +4,8 @@
 Versión resumida (≈75 s, 1920x1080) + miniatura, con o sin voz.
 
     python episodios/2026-12-encaja-richarlison/episodio.py                 # sin voz
-    python episodios/2026-12-encaja-richarlison/episodio.py --voz           # voz Piper es_MX
+    python episodios/2026-12-encaja-richarlison/episodio.py --voz           # voz Chatterbox (es-MX)
+    python episodios/2026-12-encaja-richarlison/episodio.py --voz --motor piper
     python episodios/2026-12-encaja-richarlison/episodio.py --voz-grabada   # tu propia voz
     python episodios/2026-12-encaja-richarlison/episodio.py --simular-voz   # prueba de sincronía
     python episodios/2026-12-encaja-richarlison/episodio.py --revisar       # cuadros de muestra
@@ -310,7 +311,7 @@ def miniatura() -> str:
     return m.svg(MW, MH, "".join(cuerpo))
 
 
-def con_voz(salida_dir: Path, simular: bool, grabada: bool = False) -> Path:
+def con_voz(salida_dir: Path, simular: bool, grabada: bool = False, motor: str = "chatterbox") -> Path:
     import voz
     clips_dir = salida_dir / "voz"
     textos = [NARRACION[e.nombre] for e in ESCENAS]
@@ -321,7 +322,7 @@ def con_voz(salida_dir: Path, simular: bool, grabada: bool = False) -> Path:
             raise SystemExit("Faltan grabaciones en salida/voz/: " + ", ".join(faltan))
         dur_voz = [voz.duracion(c) for c in clips]
     else:
-        dur_voz = [voz.sintetizar(t, c, simular) for t, c in zip(textos, clips)]
+        dur_voz = [voz.sintetizar(t, c, simular, motor) for t, c in zip(textos, clips)]
     dur = voz.duraciones_finales([e.duracion for e in ESCENAS], dur_voz)
     escenas = [v.Escena(e.nombre, d, e.dibujar) for e, d in zip(ESCENAS, dur)]
     for e, dv, d in zip(ESCENAS, dur_voz, dur):
@@ -338,7 +339,9 @@ def con_voz(salida_dir: Path, simular: bool, grabada: bool = False) -> Path:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--revisar", action="store_true", help="Solo cuadros de muestra")
-    ap.add_argument("--voz", action="store_true", help="Narración con Piper (descarga la voz)")
+    ap.add_argument("--voz", action="store_true", help="Narración con voz sintética (ver --motor)")
+    ap.add_argument("--motor", choices=["chatterbox", "piper"], default="chatterbox",
+                    help="Motor de voz: chatterbox (natural, por defecto) o piper (ligero)")
     ap.add_argument("--simular-voz", action="store_true", help="Silencios con duración estimada")
     ap.add_argument("--voz-grabada", action="store_true",
                     help="Usa tus grabaciones en salida/voz/NN_escena.wav (ver narracion.txt)")
@@ -355,7 +358,7 @@ def main() -> int:
         print("Cuadros en", salida_dir / "revision")
         return 0
     if args.voz or args.simular_voz or args.voz_grabada:
-        final = con_voz(salida_dir, simular=args.simular_voz, grabada=args.voz_grabada)
+        final = con_voz(salida_dir, simular=args.simular_voz, grabada=args.voz_grabada, motor=args.motor)
         print("Video con voz:", final)
         return 0
     v.render(ESCENAS, salida_dir / "animatic_richarlison.mp4")
