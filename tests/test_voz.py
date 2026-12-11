@@ -24,3 +24,24 @@ class TestVoz(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestAzure(unittest.TestCase):
+    def test_ssml_valido_y_escapado(self):
+        import xml.etree.ElementTree as ET
+        s = voz.ssml_azure("¿Richarlison & el United <ya>?", "es-MX-JorgeNeural", "+4%")
+        raiz = ET.fromstring(s)
+        self.assertEqual(raiz.attrib["{http://www.w3.org/XML/1998/namespace}lang"], "es-MX")
+        self.assertIn("Richarlison & el United <ya>", "".join(raiz.itertext()))
+
+    def test_sin_secretos_avisa_claro(self):
+        import os
+        viejo = {k: os.environ.pop(k, None) for k in ("AZURE_SPEECH_KEY", "AZURE_SPEECH_REGION")}
+        try:
+            with tempfile.TemporaryDirectory() as tmp, self.assertRaises(RuntimeError) as ctx:
+                voz._sintetizar_azure("hola", Path(tmp) / "x.wav")
+            self.assertIn("AZURE_SPEECH_KEY", str(ctx.exception))
+        finally:
+            for k, v in viejo.items():
+                if v is not None:
+                    os.environ[k] = v

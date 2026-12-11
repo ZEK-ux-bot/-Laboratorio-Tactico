@@ -5,6 +5,9 @@ Motores de voz (todos gratis y con licencia comercial):
 - "chatterbox" (por defecto): Chatterbox de Resemble AI, licencia MIT. Usa el paquete
   de español de México/LATAM si carga; si no, el multilingüe v3. Si existe
   marca/voz_referencia.wav, clona esa voz (p. ej. la de Zek). Necesita torch.
+- "azure": voces neuronales de Microsoft Azure (es-MX). Muy naturales; gratis hasta
+  500 mil caracteres al mes en el plan F0. Necesita AZURE_SPEECH_KEY y
+  AZURE_SPEECH_REGION (secretos de GitHub). Voz: AZURE_VOZ (por defecto es-MX-JorgeNeural).
 - "piper": voz es_MX-claude-high (Apache-2.0). Ligera pero robótica.
 
 Cada escena tiene su frase. Se sintetiza,
@@ -24,6 +27,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# Nombres que nunca se parten entre dos subtítulos (se unen con espacio duro).
+NO_PARTIR = ("Once Ideal", "Manchester United", "talkSPORT")
 ENTRADA = 0.35      # segundos de aire antes de que empiece a hablar en cada escena
 COLA = 0.6          # aire mínimo después de la frase
 CPS_ESTIMADO = 14.5  # caracteres por segundo aproximados de Piper es_MX
@@ -103,6 +108,54 @@ def _sintetizar_chatterbox(texto: str, salida: Path, ajustes: dict | None = None
     torchaudio.save(str(salida), wav, modelo.sr)
 
 
+# ------------------------------------------------------------------ Azure
+AZURE_VOZ = "es-MX-JorgeNeural"
+AZURE_VELOCIDAD = "+4%"   # un poco más ágil que lo normal, sin sonar acelerado
+
+
+def ssml_azure(texto: str, voz: str = AZURE_VOZ, velocidad: str = AZURE_VELOCIDAD) -> str:
+    from xml.sax.saxutils import escape, quoteattr
+    idioma = "-".join(voz.split("-")[:2]) if voz.count("-") >= 2 else "es-MX"
+    return (f"<speak version='1.0' xmlns='http://www.w3.org/2001/10/synthesis' xml:lang='{idioma}'>"
+            f"<voice name={quoteattr(voz)}><prosody rate={quoteattr(velocidad)}>{escape(texto)}</prosody>"
+            f"</voice></speak>")
+
+
+def _sintetizar_azure(texto: str, salida: Path) -> None:
+    import time
+    import requests
+    clave = os.getenv("AZURE_SPEECH_KEY", "").strip()
+    region = os.getenv("AZURE_SPEECH_REGION", "").strip()
+    if not clave or not region:
+        raise RuntimeError("Faltan los secretos AZURE_SPEECH_KEY y AZURE_SPEECH_REGION")
+    voz = os.getenv("AZURE_VOZ", "").strip() or AZURE_VOZ
+    velocidad = os.getenv("AZURE_VELOCIDAD", "").strip() or AZURE_VELOCIDAD
+    url = f"https://{region}.tts.speech.microsoft.com/cognitiveservices/v1"
+    cabeceras = {"Ocp-Apim-Subscription-Key": clave, "Content-Type": "application/ssml+xml",
+                 "X-Microsoft-OutputFormat": "riff-24khz-16bit-mono-pcm", "User-Agent": "OnceIdeal"}
+    cuerpo = ssml_azure(texto, voz, velocidad).encode("utf-8")
+    for intento in range(4):
+        r = requests.post(url, headers=cabeceras, data=cuerpo, timeout=60)
+        if r.status_code == 200 and r.content[:4] == b"RIFF":
+            salida.write_bytes(r.content)
+            return
+        if r.status_code in (429, 500, 502, 503) and intento < 3:
+            time.sleep(2 ** intento * 2)
+            continue
+        raise RuntimeError(f"Azure respondió {r.status_code}: {r.text[:200]}")
+
+
+def voces_azure(prefijo: str = "es-MX") -> list[str]:
+    """Lista las voces disponibles de un idioma (para elegir AZURE_VOZ)."""
+    import requests
+    region = os.environ["AZURE_SPEECH_REGION"].strip()
+    r = requests.get(f"https://{region}.tts.speech.microsoft.com/cognitiveservices/voices/list",
+                     headers={"Ocp-Apim-Subscription-Key": os.environ["AZURE_SPEECH_KEY"].strip()}, timeout=30)
+    r.raise_for_status()
+    return [f"{v['ShortName']} · {v.get('Gender', '')} · {v.get('VoiceType', '')}"
+            for v in r.json() if v.get("Locale", "").startswith(prefijo)]
+
+
 def sintetizar(texto: str, salida: Path, simular: bool = False, motor: str = "chatterbox",
                ajustes: dict | None = None) -> float:
     """`ajustes` cambia el estilo de Chatterbox (p. ej. más energía para Shorts)."""
@@ -114,6 +167,9 @@ def sintetizar(texto: str, salida: Path, simular: bool = False, motor: str = "ch
         return duracion(salida)
     if motor == "chatterbox":
         _sintetizar_chatterbox(texto, salida, ajustes)
+        return duracion(salida)
+    if motor == "azure":
+        _sintetizar_azure(texto, salida)
         return duracion(salida)
     if motor != "piper":
         raise ValueError(f"Motor de voz desconocido: {motor}")
@@ -154,12 +210,18 @@ def _tc(seg: float) -> str:
     return f"{h:02d}:{mi:02d}:{s:02d},{ms:03d}"
 
 
+def _palabras(texto: str) -> list[str]:
+    for nombre in NO_PARTIR:
+        texto = texto.replace(nombre, nombre.replace(" ", "\u00a0"))
+    return [w for w in texto.split(" ") if w]
+
+
 def bloques(textos: list[str], voz: list[float], duraciones: list[float],
             palabras_por_bloque: int = 7) -> list[tuple[float, float, str]]:
     """(inicio, fin, texto) de cada bloque de subtítulo, en tiempo global del video."""
     out, inicio_escena = [], 0.0
     for texto, v, d in zip(textos, voz, duraciones):
-        palabras = texto.split()
+        palabras = _palabras(texto)
         nb = max(1, -(-len(palabras) // palabras_por_bloque))
         tam = -(-len(palabras) // nb)
         grupos = [palabras[i:i + tam] for i in range(0, len(palabras), tam)]
@@ -178,7 +240,7 @@ def subtitulos(textos: list[str], voz: list[float], duraciones: list[float], sal
     """SRT: cada frase dentro del tramo real de su escena, repartida por bloques de palabras."""
     lineas, n, inicio_escena = [], 1, 0.0
     for texto, v, d in zip(textos, voz, duraciones):
-        palabras = texto.split()
+        palabras = _palabras(texto)
         # Bloques parejos: nunca una palabra suelta al final.
         nb = max(1, -(-len(palabras) // palabras_por_bloque))
         tam = -(-len(palabras) // nb)
@@ -200,3 +262,9 @@ def unir(video: Path, audio: Path, salida: Path) -> Path:
                     "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
                     "-shortest", "-movflags", "+faststart", str(salida)], check=True)
     return salida
+
+
+if __name__ == "__main__":  # python src/voz.py voces  -> voces es-MX de Azure
+    if sys.argv[1:] == ["voces"]:
+        for linea in voces_azure():
+            print(linea)

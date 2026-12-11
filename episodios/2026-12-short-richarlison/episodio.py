@@ -248,7 +248,7 @@ def capa_subtitulos(bloques):
         for ini, fin, texto in bloques:
             if ini <= seg < fin:
                 k = salida((seg - ini) / 0.12)
-                palabras = texto.split()
+                palabras = texto.split(" ")
                 fs = 66
                 total = sum(m.ancho_texto(p + " ", fs, 900) for p in palabras)
                 while total > W - 100:
@@ -259,7 +259,7 @@ def capa_subtitulos(bloques):
                 partes = []
                 for p in palabras:
                     limpio = p.strip("¿?¡!.,…:;").lower()
-                    color = NAR if limpio in CLAVE else m.GIS
+                    color = NAR if limpio in CLAVE or any(w in CLAVE for w in limpio.split("\u00a0")) else m.GIS
                     partes.append(
                         f'<text x="{x:.1f}" y="{y:.1f}" font-family="{m.TITULO}" font-weight="900" font-size="{fs}" '
                         f'fill="{color}" stroke="{m.NOCHE}" stroke-width="10" paint-order="stroke" '
@@ -306,7 +306,7 @@ def main() -> int:
     ap.add_argument("--revisar", action="store_true")
     ap.add_argument("--voz", action="store_true")
     ap.add_argument("--simular-voz", action="store_true")
-    ap.add_argument("--motor", choices=["chatterbox", "piper"], default="chatterbox")
+    ap.add_argument("--motor", choices=["chatterbox", "azure", "piper"], default="chatterbox")
     args = ap.parse_args()
     out = AQUI / "salida"
     out.mkdir(exist_ok=True)

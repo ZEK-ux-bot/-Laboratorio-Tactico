@@ -109,7 +109,8 @@ Cada episodio vive en `episodios/<fecha>-<formato>-<tema>/` con su `guion.md` y 
 
 Cada episodio tiene una frase por escena (`NARRACION` en su `episodio.py`). Hay dos formas de ponerle voz:
 
-1. **Voz sintética (gratis):** en GitHub ve a **Actions → "Once Ideal · Episodio con voz" → Run workflow**. Genera la narración con Piper (voz mexicana `es_MX-claude-high`), alarga cada escena si la frase no cabe para que la voz nunca se corte ni se acelere, y deja en **Artifacts** el MP4 con voz, la pista `.wav`, los subtítulos `.srt` y la miniatura.
+0. **Voz de Azure (la elegida, dic 2026):** voces neuronales mexicanas de Microsoft, gratis hasta 500 mil caracteres al mes (plan F0). Requiere los secretos `AZURE_SPEECH_KEY` y `AZURE_SPEECH_REGION` en GitHub. La voz se cambia con la variable `AZURE_VOZ` (por defecto `es-MX-JorgeNeural`); el workflow imprime la lista de voces mexicanas disponibles.
+1. **Otras voces sintéticas (gratis):** en GitHub ve a **Actions → "Once Ideal · Episodio con voz" → Run workflow** y elige el motor. Genera la narración con Piper (voz mexicana `es_MX-claude-high`), alarga cada escena si la frase no cabe para que la voz nunca se corte ni se acelere, y deja en **Artifacts** el MP4 con voz, la pista `.wav`, los subtítulos `.srt` y la miniatura.
 2. **Tu propia voz:** graba cada frase como `salida/voz/00_intro.wav`, `01_titular.wav`… (la lista está en el guion) y corre `python <episodio>/episodio.py --voz-grabada`. El video se ajusta igual a tus tiempos.
 
 Para la descripción en YouTube con voz sintética, agrega: "Voz sintética: Piper es_MX-claude-high (dataset Apache-2.0)".
