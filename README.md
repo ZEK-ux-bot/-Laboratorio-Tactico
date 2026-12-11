@@ -9,7 +9,8 @@ YouTube y TikTok: **@onceidealfc** · Instagram: **@onceideal.fc**
 - Plantillas de guion (Noticiero, ¿Encaja o no encaja?, La Pizarra, Historias): [`plantillas/`](plantillas/) y `src/guion.py`
 - Identidad visual (logo, paleta, semáforo de la verdad, pizarra): [`marca/MARCA.md`](marca/MARCA.md) y `src/marca.py`
 - Radar diario de titulares hacia el registro: `src/radar.py` y `.github/workflows/radar.yml`
-- Motor de pizarras animadas: `src/video.py` · Piloto: [`episodios/2026-12-encaja-richarlison/`](episodios/2026-12-encaja-richarlison/)
+- Motor de pizarras animadas: `src/video.py` · Piloto: [`episodios/2026-12-encaja-richarlison/`](episodios/2026-12-encaja-richarlison/) · Short vertical: [`episodios/2026-12-short-richarlison/`](episodios/2026-12-short-richarlison/)
+- Estudio de referentes (Charlie Carrillo, Leoncito del Fútbol, Cracks): [`ESTUDIO_REFERENTES.md`](ESTUDIO_REFERENTES.md)
 
 ---
 

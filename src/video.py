@@ -203,8 +203,12 @@ class Escena:
 
 
 def render(escenas: list[Escena], salida_mp4: Path, fps: int = 30, crf: int = 20,
-           solo_cuadros: list[float] | None = None, carpeta_cuadros: Path | None = None) -> Path:
-    """Renderiza las escenas. Con `solo_cuadros` exporta PNGs de esos segundos (revisión)."""
+           solo_cuadros: list[float] | None = None, carpeta_cuadros: Path | None = None,
+           ancho: int = W, alto: int = H, capa: Callable[[float], str] | None = None) -> Path:
+    """Renderiza las escenas (horizontal 1920x1080 por defecto; vertical con ancho=1080, alto=1920).
+
+    `capa(seg)` dibuja encima de todo usando el tiempo global (p. ej. subtítulos).
+    Con `solo_cuadros` exporta PNGs de esos segundos (revisión)."""
     salida_mp4 = Path(salida_mp4)
     tmp = Path(tempfile.mkdtemp(prefix="onceideal_"))
     try:
@@ -212,7 +216,8 @@ def render(escenas: list[Escena], salida_mp4: Path, fps: int = 30, crf: int = 20
             acum = 0.0
             for e in escenas:
                 if seg < acum + e.duracion or e is escenas[-1]:
-                    return m.svg(W, H, e.dibujar(min(seg - acum, e.duracion)))
+                    extra = capa(seg) if capa else ""
+                    return m.svg(ancho, alto, e.dibujar(min(seg - acum, e.duracion)) + extra)
                 acum += e.duracion
             raise ValueError
         if solo_cuadros is not None:

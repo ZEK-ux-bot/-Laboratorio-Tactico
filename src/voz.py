@@ -95,15 +95,17 @@ def _chatterbox():
     raise RuntimeError("No se pudo cargar ninguna variante de Chatterbox")
 
 
-def _sintetizar_chatterbox(texto: str, salida: Path) -> None:
+def _sintetizar_chatterbox(texto: str, salida: Path, ajustes: dict | None = None) -> None:
     import torchaudio
     modelo, _ = _chatterbox()
     ref = str(REFERENCIA) if REFERENCIA.exists() else None
-    wav = modelo.generate(texto, language_id="es", audio_prompt_path=ref, **CB_AJUSTES)
+    wav = modelo.generate(texto, language_id="es", audio_prompt_path=ref, **{**CB_AJUSTES, **(ajustes or {})})
     torchaudio.save(str(salida), wav, modelo.sr)
 
 
-def sintetizar(texto: str, salida: Path, simular: bool = False, motor: str = "chatterbox") -> float:
+def sintetizar(texto: str, salida: Path, simular: bool = False, motor: str = "chatterbox",
+               ajustes: dict | None = None) -> float:
+    """`ajustes` cambia el estilo de Chatterbox (p. ej. más energía para Shorts)."""
     salida.parent.mkdir(parents=True, exist_ok=True)
     if simular:
         seg = max(1.0, len(texto) / CPS_ESTIMADO)
@@ -111,7 +113,7 @@ def sintetizar(texto: str, salida: Path, simular: bool = False, motor: str = "ch
                         "anullsrc=r=22050:cl=mono", "-t", f"{seg:.2f}", str(salida)], check=True)
         return duracion(salida)
     if motor == "chatterbox":
-        _sintetizar_chatterbox(texto, salida)
+        _sintetizar_chatterbox(texto, salida, ajustes)
         return duracion(salida)
     if motor != "piper":
         raise ValueError(f"Motor de voz desconocido: {motor}")
@@ -150,6 +152,25 @@ def _tc(seg: float) -> str:
     mi, ms = divmod(ms, 60000)
     s, ms = divmod(ms, 1000)
     return f"{h:02d}:{mi:02d}:{s:02d},{ms:03d}"
+
+
+def bloques(textos: list[str], voz: list[float], duraciones: list[float],
+            palabras_por_bloque: int = 7) -> list[tuple[float, float, str]]:
+    """(inicio, fin, texto) de cada bloque de subtítulo, en tiempo global del video."""
+    out, inicio_escena = [], 0.0
+    for texto, v, d in zip(textos, voz, duraciones):
+        palabras = texto.split()
+        nb = max(1, -(-len(palabras) // palabras_por_bloque))
+        tam = -(-len(palabras) // nb)
+        grupos = [palabras[i:i + tam] for i in range(0, len(palabras), tam)]
+        pesos = [sum(len(w) for w in b) for b in grupos]
+        t = inicio_escena + ENTRADA
+        for b, p in zip(grupos, pesos):
+            fin = t + v * p / max(sum(pesos), 1)
+            out.append((t, fin, " ".join(b)))
+            t = fin
+        inicio_escena += d
+    return out
 
 
 def subtitulos(textos: list[str], voz: list[float], duraciones: list[float], salida: Path,

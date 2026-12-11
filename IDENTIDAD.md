@@ -38,6 +38,17 @@ Natural, mexicano y tranquilo, como un amigo que te explica el fútbol en la sob
 
 Ejemplo: *"A ver, ¿por qué el Barça no puede salir jugando? Fíjate en esto…"*
 
+### Tono v2 (después del estudio de referentes, dic 2026)
+
+Lo que aprendimos de Charlie Carrillo, el Leoncito del Fútbol y Cracks (detalle en [`ESTUDIO_REFERENTES.md`](ESTUDIO_REFERENTES.md)):
+
+- **El gancho va primero.** La primera frase es el título dicho en voz alta: una opinión clara, un dato que pega o un "pero no por lo que tú piensas". Nada de "hola, bienvenidos" antes.
+- **Firma propia.** Momento táctico: **"aquí está el detalle"**. Cierre: **"Esto es Once Ideal. Nos vemos en el siguiente detalle."**
+- **Listas numeradas** ("uno, dos y tres") para ordenar la explicación.
+- **Lo vertical primero:** cada tema sale como Short o Reel de 30 a 60 segundos, con subtítulos grandes en pantalla y la palabra clave en naranja. Si pega, se hace la versión larga.
+- **Opinión con seguridad**, siempre con el estado de la noticia dicho en voz alta.
+- **Una voz con identidad.** La mejor opción es la voz de Zek, grabada o clonada con su permiso (`marca/voz_referencia.wav`).
+
 ## Cobertura
 
 Arrancamos con las cinco grandes ligas y la Champions League. El sistema ya contempla las segundas divisiones de esas ligas, la Europa League y la Conference League, para crecer sin rehacer nada.
