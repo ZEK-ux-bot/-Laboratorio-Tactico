@@ -81,7 +81,7 @@
       "titulo": "«Demasiado mayor, demasiado caro»: McClaren revela que los Glazer frenaron los fichajes de Kane y Rice por el Manchester United y que el capitán de Inglaterra era «la pieza que faltaba» para ganar la",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Yahoo",
@@ -97,6 +97,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -137,7 +142,7 @@
       "titulo": "Noticias sobre fichajes 11/12: El Manchester United cierra el fichaje de Osimhen, el PSG compite por Haaland.",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "شبكة تواصل الإخبارية",
@@ -153,6 +158,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -165,7 +175,7 @@
       "titulo": "El ridículo histórico de la Premier League da la vuelta a Europa",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -181,6 +191,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -193,7 +208,7 @@
       "titulo": "Plantel de Chelsea FC Reserves 2026/27: jugadores y estadísticas de la Premier League 2 de Inglaterra",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "懂球帝",
@@ -209,6 +224,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -221,7 +241,7 @@
       "titulo": "El Manchester United se está apresurando a realizar fichajes en enero debido a la lesión de Yoro.",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Vietnam.vn",
@@ -237,6 +257,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -249,7 +274,7 @@
       "titulo": "Uno por uno y notas de los jugadores del Real Madrid contra el Arsenal: Mbappé es imparable",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "El Desmarque",
@@ -265,6 +290,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -277,7 +307,7 @@
       "titulo": "Valores de mercado de la Premier League 2 de Inglaterra: jugadores y planteles más valiosos | All Football",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "懂球帝",
@@ -293,6 +323,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -333,7 +368,7 @@
       "titulo": "¡Peligro para FC Barcelona y Atlético de Madrid con Lisandro Martínez! Ha sido ofrecido a más clubes",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -349,6 +384,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -361,7 +401,7 @@
       "titulo": "Arsenal descarta fichar a Vinícius Júnior en enero",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "KarloBag.eu",
@@ -377,6 +417,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -389,7 +434,7 @@
       "titulo": "Últimas noticias de fichajes del Real Madrid: Vinicius Jr, Rodrygo, Joan Martínez y más",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Sports Illustrated",
@@ -405,6 +450,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -417,7 +467,7 @@
       "titulo": "Noticias de fichajes 10/12: El Manchester United compra a Rayan, el Arsenal ficha a Nico Paz.",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "شبكة تواصل الإخبارية",
@@ -433,6 +483,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -445,7 +500,7 @@
       "titulo": "Las alineaciones titulares del partido entre el Arsenal y el Real Madrid",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Sports Illustrated",
@@ -461,6 +516,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -473,7 +533,7 @@
       "titulo": "Arteta pide aumentar el nivel del Arsenal para ganar la Champions con dos fichajes de 180 millones",
       "competicion": "Champions League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "El Nacional.cat",
@@ -489,6 +549,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -501,7 +566,7 @@
       "titulo": "Crisis sin precedentes en el Arsenal: Mikel Arteta señala el desastre tras caer ante el Real Madrid",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -517,6 +582,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -557,7 +627,7 @@
       "titulo": "Dos obstáculos para el Manchester United por Destiny Udogie",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -573,6 +643,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -585,7 +660,7 @@
       "titulo": "Xabi Alonso arrebata un fichaje al Real Madrid: costará 120 millones",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -601,6 +676,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -613,7 +693,7 @@
       "titulo": "¡Sorpresa con Vinícius! Los onces del Arsenal - Real Madrid",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -629,6 +709,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -641,7 +726,7 @@
       "titulo": "Lesionados y bajas Arsenal Dzerzhinsk: quién está fuera y fechas de regreso | All Football",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "懂球帝",
@@ -657,6 +742,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -669,7 +759,7 @@
       "titulo": "Atlético de Madrid | Rival en la Premier League por Germán Valera",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -685,6 +775,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -725,7 +820,7 @@
       "titulo": "El Arsenal intensifica la búsqueda del extremo del RB Leipzig Antonio Nusa de cara a enero",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -741,6 +836,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -809,7 +909,7 @@
       "titulo": "Pochettino presiona al Manchester United para reunirse de nuevo con Paul Mitchell",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -825,6 +925,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -837,7 +942,7 @@
       "titulo": "Odegaard admite frustración tras ser sustituido ante el Real Madrid en Champions League",
       "competicion": "Champions League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -853,6 +958,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -865,7 +975,7 @@
       "titulo": "Kylian Mbappé entra en el top-5: Se revelan los futbolistas con más goles anotados contra clubes ingleses en la historia de la UEFA Champions League",
       "competicion": "Champions League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -881,6 +991,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -893,7 +1008,7 @@
       "titulo": "La superestrella de la NBA Donovan Mitchell sorprende a los aficionados del Liverpool al lucir con orgullo la camiseta de Alexander Isak",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -909,6 +1024,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -977,7 +1097,7 @@
       "titulo": "Vinicius Jr. deja soñando a los aficionados del Arsenal tras un hermoso gesto después de quedarse en el banquillo del Real Madrid",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -993,6 +1113,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1005,7 +1130,7 @@
       "titulo": "Liverpool invite Hungarian wonderkid Richard Pisont for trial at Anfield",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -1021,6 +1146,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1033,7 +1163,7 @@
       "titulo": "El Arsenal se enfrenta al Barcelona por el defensor del Sporting Iván Fresneda",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -1049,6 +1179,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1061,7 +1196,7 @@
       "titulo": "Tottenham, Man City y Chelsea siguen al hermano adolescente de Khvicha Kvaratskhelia – informes",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -1077,6 +1212,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1089,7 +1229,7 @@
       "titulo": "El Manchester United acelera por Balde",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.net",
@@ -1105,6 +1245,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1117,7 +1262,7 @@
       "titulo": "Vinicius está listo para convertirse en soldado de Mourinho pese a la suplencia ante el Arsenal – informes",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -1133,6 +1278,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1173,7 +1323,7 @@
       "titulo": "La joven estrella del Arsenal, Luis Muñoz, se pierde la remontada ante el Real Madrid por lesión",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -1189,6 +1339,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1201,7 +1356,7 @@
       "titulo": "Manchester City Fichajes 2025 - Invierno",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -1217,6 +1372,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1229,7 +1389,7 @@
       "titulo": "Portazo del Arsenal a Vinicius: el conjunto de Mikel Arteta tantea otras alternativas para el extremo",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.net",
@@ -1245,6 +1405,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1257,7 +1422,7 @@
       "titulo": "Pochettino pone nombre a la primera salida del Manchester United",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.net",
@@ -1273,6 +1438,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1285,7 +1455,7 @@
       "titulo": "¡El Real Madrid ya no quiere a Vinicius! Mourinho lo deja en el banquillo y su ciclo se agota",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -1301,6 +1471,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1313,7 +1488,7 @@
       "titulo": "Erling Haaland deja una respuesta pícara en Instagram a la burla de Bernardo Silva a los aficionados del Arsenal en el Emirates",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -1329,6 +1504,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1341,7 +1521,7 @@
       "titulo": "Tottenham y Manchester United se pelean por un fichaje",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.net",
@@ -1357,6 +1537,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1369,7 +1554,7 @@
       "titulo": "Ni Endrick ni Saliba: Madrid y Arsenal no hablaron sobre traspaso de jugadores aprovechando su partido de Champions",
       "competicion": "Champions League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Defensa Central",
@@ -1385,6 +1570,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1397,7 +1587,7 @@
       "titulo": "José Mourinho sentencia a Vinícius Jr ante el Arsenal y el Real Madrid abre la puerta a venderlo en enero",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.net",
@@ -1413,6 +1603,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1425,7 +1620,7 @@
       "titulo": "Juni Calafat evitó el fichaje de Valverde por el Arsenal",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.net",
@@ -1441,6 +1636,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1481,7 +1681,7 @@
       "titulo": "Nicolás Tagliafico, opción barata de la Juventus en enero",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -1497,6 +1697,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1509,7 +1714,7 @@
       "titulo": "Real Madrid | Rùben Amorim habla sobre Endrick",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -1525,6 +1730,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1565,7 +1775,7 @@
       "titulo": "Atlético FC anuncia el fichaje de Alejandro Cabeza para su estreno en Serie A",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Vistazo",
@@ -1581,6 +1791,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1593,7 +1808,7 @@
       "titulo": "Napoli evalúa el fichaje del portero del Liverpool Giorgi Mamardashvili",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "懂球帝",
@@ -1609,6 +1824,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1621,7 +1841,7 @@
       "titulo": "De Bruyne quiere salir del Napoli en enero; el PSV ofrece 2 millones",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -1637,6 +1857,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1649,7 +1874,7 @@
       "titulo": "Resultados Beer Sheva - Juventus (1-5) 6ª jornada de UEFA Europa League 2026/2027 10/12 - Resumen, Goles",
       "competicion": "Europa League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -1665,6 +1890,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1677,7 +1907,7 @@
       "titulo": "Estupiñán busca salida del Milan en enero: la Premier acecha",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -1693,6 +1923,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1705,7 +1940,7 @@
       "titulo": "Meret, sin renovación y con la Juve atenta: el Napoli busca relevo",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -1721,6 +1956,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1733,7 +1973,7 @@
       "titulo": "Dodo puede salir casi gratis en enero: Napoli y Roma le siguen",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -1749,6 +1989,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1761,7 +2006,7 @@
       "titulo": "La Juventus quiere a Mahamadou Nagida, solo en cesión",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -1777,6 +2022,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1789,7 +2039,7 @@
       "titulo": "Juventus busca italianos: Udogie, Leoni y Raimondo en la lista",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -1805,6 +2055,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1817,7 +2072,7 @@
       "titulo": "Allegri, en el aire en el Napoli: Tudor se ofrece de relevo",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -1833,6 +2088,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1845,7 +2105,7 @@
       "titulo": "La Juventus sigue de cerca a Benjamin Sesko como refuerzo",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -1861,6 +2121,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1873,7 +2138,7 @@
       "titulo": "Marotta sobre el mercado: el Inter cogerá oportunidades si surgen",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -1889,6 +2154,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1901,7 +2171,7 @@
       "titulo": "Partido Getafe - Inter Escaldes en directo",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -1917,6 +2187,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -1929,7 +2204,7 @@
       "titulo": "¡Alineaciones confirmadas del Getafe-Inter Club D’Escaldes!",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -1945,6 +2220,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2013,7 +2293,7 @@
       "titulo": "Milan abre ante Sunderland su serie de tres partidos antes de Navidad en la Europa League",
       "competicion": "Europa League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "懂球帝",
@@ -2029,6 +2309,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2069,7 +2354,7 @@
       "titulo": "Napoli, a juicio por presunto falso en el balance: audiencia el 15 de abril en Roma",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "懂球帝",
@@ -2085,6 +2370,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2097,7 +2387,7 @@
       "titulo": "Europa League | La Juventus tritura al Hapoel, el Crystal Palace no pasa del empate",
       "competicion": "Europa League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -2113,6 +2403,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2125,7 +2420,7 @@
       "titulo": "Europa League | Benfica y AC Milan golean a placer",
       "competicion": "Europa League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -2141,6 +2436,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2153,7 +2453,7 @@
       "titulo": "Raffaele Auriemma critica a De Laurentiis por el fichaje de Allegri en Napoli",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "懂球帝",
@@ -2169,6 +2469,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2181,7 +2486,7 @@
       "titulo": "ReportCalcio: la Serie A ingresa 24.9 euros por asiento y la Premier League 54.9",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "懂球帝",
@@ -2197,6 +2502,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2209,7 +2519,7 @@
       "titulo": "Liga de Campeones | El Oporto asalta Anfield, remontada del BVB ante el Inter",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -2225,6 +2535,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2237,7 +2552,7 @@
       "titulo": "Lucca por Varela: el Monza dijo no a la propuesta del Napoli",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -2253,6 +2568,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2265,7 +2585,7 @@
       "titulo": "Alejandro Cabeza se incorpora a Atlético FC para su debut en la Serie A de LigaPro",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "El Diario Ecuador",
@@ -2281,6 +2601,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2349,7 +2674,7 @@
       "titulo": "\"No hablo de jugadores\": Amorim niega conversaciones por Endrick durante la reunión con el Milan",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -2365,6 +2690,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2377,7 +2707,7 @@
       "titulo": "Joan Laporta da por cerrado el capítulo del fichaje de Julián Álvarez por el Barcelona: \"Pasó lo que pasó\"",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -2393,6 +2723,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2405,7 +2740,7 @@
       "titulo": "\"Tenemos la calidad\": Hansi Flick descarta fichajes en enero para el Barcelona",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -2421,6 +2756,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2461,7 +2801,7 @@
       "titulo": "El Bayern de Múnich revisa sus planes: tres talentos en la agenda de fichajes de invierno",
       "competicion": "Bundesliga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Yahoo",
@@ -2477,6 +2817,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2517,7 +2862,7 @@
       "titulo": "Sacudón en el Bayern Múnich de Luis Díaz: se viene una reconstrucción con 4 o 5 fichajes",
       "competicion": "Bundesliga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "DSports",
@@ -2533,6 +2878,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2545,7 +2895,7 @@
       "titulo": "Eberl descarta el regreso de Lewandowski al Bayern Múnich",
       "competicion": "Bundesliga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -2561,6 +2911,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2573,7 +2928,7 @@
       "titulo": "Michael Olise rompe todas las relaciones con el Bayern para iniciar su traslado al Real Madrid",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "El Nacional.cat",
@@ -2589,6 +2944,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2601,7 +2961,7 @@
       "titulo": "Frank Castañeda firmó como fichaje de equipo campeón del FPC",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Win Sports",
@@ -2617,6 +2977,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2657,7 +3022,7 @@
       "titulo": "Kahn acusa a las estrellas del Bayern de complacencia tras el 3-5",
       "competicion": "Bundesliga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -2673,6 +3038,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2685,7 +3055,7 @@
       "titulo": "Sacha Boey podrá salir del Bayern en invierno si aparece oferta",
       "competicion": "Bundesliga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -2701,6 +3071,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2713,7 +3088,7 @@
       "titulo": "El Bayern Múnich medita fichar en el Sevilla",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -2729,6 +3104,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2741,7 +3121,7 @@
       "titulo": "Bayern busca alternativa a Luis Díaz en la izquierda",
       "competicion": "Bundesliga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -2757,6 +3137,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2769,7 +3154,7 @@
       "titulo": "Malestar en el vestuario del Bayern de Múnich con Michael Olise",
       "competicion": "Bundesliga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -2785,6 +3170,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2825,7 +3215,7 @@
       "titulo": "Olise: el PSG supera al Real como amenaza para el Bayern",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -2841,6 +3231,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2853,7 +3248,7 @@
       "titulo": "Malas noticias para el Real Madrid por Michael Olise",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -2869,6 +3264,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -2909,7 +3309,7 @@
       "titulo": "Finn Dahmen, favorito del Bayern para relevar a Neuer",
       "competicion": "Bundesliga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -2925,6 +3325,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3049,7 +3454,7 @@
       "titulo": "Bayern Múnich cae 3-5 ante el Slavia en el Allianz Arena",
       "competicion": "Bundesliga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -3065,6 +3470,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3077,7 +3487,7 @@
       "titulo": "Rio Ngumoha, cerca de renovar con el Liverpool; el Bayern se complica",
       "competicion": "Premier League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tu Futbolero",
@@ -3093,6 +3503,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3133,7 +3548,7 @@
       "titulo": "El FC Barcelona dice adiós a dos objetivos",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.com",
@@ -3149,6 +3564,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3161,7 +3581,7 @@
       "titulo": "Bayern no tiene intención de incluir a Robert Lewandowski en su plantilla",
       "competicion": "Bundesliga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fútbol Centroamérica",
@@ -3177,6 +3597,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3189,7 +3614,7 @@
       "titulo": "El Bayern prepara 50 millones por el delantero de moda en Europa",
       "competicion": "Bundesliga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.net",
@@ -3205,6 +3630,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3217,7 +3647,7 @@
       "titulo": "El Bayern planea alinear a Tresoldi, su objetivo de mercado, junto a Harry Kane en el mismo once – informes",
       "competicion": "Bundesliga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -3233,6 +3663,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3273,7 +3708,7 @@
       "titulo": "\"Priorizar la estructura salarial sobre fichajes galácticos\": Los fans reaccionan a la decisión del Barcelona sobre Haaland",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -3289,6 +3724,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3301,7 +3741,7 @@
       "titulo": "El PSG amenaza con pescar en LaLiga: Luis Campos prepara un fichaje de urgencia para Luis Enrique",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "TODOmercadoWEB.es",
@@ -3317,6 +3757,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3329,7 +3774,7 @@
       "titulo": "Trueque de extremos entre Barcelona y PSG",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.net",
@@ -3345,6 +3790,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3357,7 +3807,7 @@
       "titulo": "El Atlético puja por el delantero revelación de la Bundesliga",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Fichajes.net",
@@ -3373,6 +3823,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3385,7 +3840,7 @@
       "titulo": "La AS Roma busca la cesión de Álvaro Carreras en enero, pero José Mourinho frena su salida del Real Madrid",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -3401,6 +3856,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3441,7 +3901,7 @@
       "titulo": "\"No ficharemos un central en invierno\": el presidente del Barcelona, Joan Laporta",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -3457,6 +3917,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3469,7 +3934,7 @@
       "titulo": "El Barcelona descarta los fichajes de Lisandro Martínez y Nico Schlotterbeck en enero – informes",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -3485,6 +3950,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3497,7 +3967,7 @@
       "titulo": "Atlético Madrid Fichajes 2026 - Invierno",
       "competicion": "LaLiga",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Tribuna.com",
@@ -3513,6 +3983,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3581,7 +4056,7 @@
       "titulo": "UEFA Europa League: Partidos, Goles y Highlights",
       "competicion": "Europa League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Telemundo",
@@ -3597,6 +4072,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -3889,7 +4369,7 @@
       "titulo": "Premier League se queda sin victorias en Champions tras 10 años",
       "competicion": "Champions League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "El Horizonte",
@@ -3905,6 +4385,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4085,7 +4570,7 @@
       "titulo": "AZ Alkmaar gana y Olympiacos empata en la UEFA Europa League",
       "competicion": "Europa League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Maya Comunicación",
@@ -4101,6 +4586,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4309,7 +4799,7 @@
       "titulo": "Tabla de posiciones Europa League y Conference League 2026-27: así van los líderes hoy 11 de diciembre",
       "competicion": "Europa League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "El Tiempo",
@@ -4325,6 +4815,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4337,7 +4832,7 @@
       "titulo": "Mateo Chávez y el AZ consiguen importante triunfo en la Europa League",
       "competicion": "Europa League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "www.xeudeportes.mx",
@@ -4353,6 +4848,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4393,7 +4893,7 @@
       "titulo": "Milan golea al Sunderland y recupera terreno en la UEFA Europa League",
       "competicion": "Europa League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Claro Sports",
@@ -4409,6 +4909,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4449,7 +4954,7 @@
       "titulo": "Rodrigo Huescas y Copenhague suman en la Conference League",
       "competicion": "Conference League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "www.xeudeportes.mx",
@@ -4465,6 +4970,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4477,7 +4987,7 @@
       "titulo": "El fútbol español mejora sus resultados en Europa y se mantiene en la lucha por la plaza extra de Champions",
       "competicion": "Champions League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "El Debate",
@@ -4493,6 +5003,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4505,7 +5020,7 @@
       "titulo": "Bayer Leverkusen golea al Besiktas y se pone sublíder de la Europa League",
       "competicion": "Europa League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Claro Sports",
@@ -4521,6 +5036,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4561,7 +5081,7 @@
       "titulo": "Champions League: Así quedó el top 8 tras la jornada 6",
       "competicion": "Champions League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "UNANIMO Deportes",
@@ -4577,6 +5097,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4589,7 +5114,7 @@
       "titulo": "Los favoritos para ganar la UEFA Champions League tras la jornada 6, según la Inteligencia Artificial - rankeados",
       "competicion": "Champions League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Sports Illustrated",
@@ -4605,6 +5130,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4617,7 +5147,7 @@
       "titulo": "El doblete exprés de Edan Diop mantiene al Monaco como líder de la Conference",
       "competicion": "Serie A",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Claro Sports",
@@ -4633,6 +5163,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4645,7 +5180,7 @@
       "titulo": "Ajax cae ante el Sint-Truidense y se complica el pase directo a octavos de la Conference League",
       "competicion": "Conference League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Claro Sports",
@@ -4661,6 +5196,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4701,7 +5241,7 @@
       "titulo": "Mateo Chávez reaparece en Europa League y AZ Alkmaar gana con 10 hombres",
       "competicion": "Europa League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Claro Sports",
@@ -4717,6 +5257,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4729,7 +5274,7 @@
       "titulo": "Mbappé supera a Messi y firma un récord histórico en la UEFA Champions League",
       "competicion": "Champions League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Sports Illustrated",
@@ -4745,6 +5290,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4757,7 +5307,7 @@
       "titulo": "Champions League: Así marcha la tabla de posiciones después de seis jornadas; Real Madrid sigue líder",
       "competicion": "Champions League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "El Universal",
@@ -4773,6 +5323,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -4813,7 +5368,7 @@
       "titulo": "Celta de Vigo deja escapar la victoria y empata con el Olympique de Marsella en la Europa League",
       "competicion": "Europa League",
       "equipos": [],
-      "estado": "reportado",
+      "estado": "rumor",
       "fuentes": [
         {
           "medio": "Claro Sports",
@@ -4829,6 +5384,11 @@
           "fecha": "2026-12-11",
           "estado": "reportado",
           "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "rumor",
+          "motivo": "reclasificada: el medio no tiene historial (MANUAL_GUIONES.md §19)"
         }
       ],
       "creada": "2026-12-11",
@@ -5142,6 +5702,58 @@
       "creada": "2026-12-11",
       "actualizada": "2026-12-11",
       "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N0184",
+      "titulo": "Barcelona 2-1 Manchester City en la fase liga de la Champions",
+      "competicion": "Champions League",
+      "equipos": [
+        "Barcelona",
+        "Manchester City"
+      ],
+      "estado": "confirmado",
+      "fuentes": [
+        {
+          "medio": "Opta Analyst",
+          "url": "https://theanalyst.com/articles/barcelona-vs-man-city-stats-champions-league-12-2026",
+          "fecha": "2026-12-08",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-11"
+        },
+        {
+          "medio": "UEFA (acta oficial)",
+          "url": "https://www.uefa.com/newsfiles/UCL/2027/2049644_FR.pdf",
+          "fecha": "2026-12-08",
+          "oficial": true,
+          "desmiente": false,
+          "registrada": "2026-12-11"
+        },
+        {
+          "medio": "Reuters, vía TimesLIVE",
+          "url": "https://www.timeslive.co.za/sport/soccer/2026-12-09-barcelona-add-control-to-attacking-ambition-under-flick/",
+          "fecha": "2026-12-09",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-11"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "estado": "reportado",
+          "motivo": "alta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "confirmado",
+          "motivo": "acta oficial de la UEFA"
+        }
+      ],
+      "creada": "2026-12-11",
+      "actualizada": "2026-12-11",
+      "notas_editor": "",
       "aprobada_para_publicar": false
     }
   ]

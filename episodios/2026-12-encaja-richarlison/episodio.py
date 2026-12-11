@@ -264,8 +264,8 @@ ESCENAS = [
 
 # Una frase por escena, escrita como se dice (la voz sintética lee números tal cual).
 NARRACION = {
-    "intro": "¿Encaja o no encaja? Esto es Once Ideal.",
-    "titular": "Richarlison al Manchester United. Ojo: esto lo reportó talkSPORT y varios medios lo repiten, "
+    "intro": "¿Encaja o no encaja? Un delantero que no juega desde agosto… al Manchester United.",
+    "titular": "Según talkSPORT, el United tiene a Richarlison en su lista. Ojo: varios medios lo repiten, "
                "pero todavía no hay nada oficial.",
     "contexto": "Fíjate en el contexto. Sesko está lesionado hasta enero o febrero. Richarlison no juega con "
                 "Tottenham desde agosto. Y Pochettino quiere un nueve para enero.",
@@ -279,7 +279,7 @@ NARRACION = {
               "termina en el verano.",
     "veredicto": "Para mí, encaja con matices. Como solución mientras vuelve Sesko, sí. Como apuesta para "
                  "el proyecto, no.",
-    "cierre": "¿Tú qué dices? ¿Encaja o no encaja? Te leo en los comentarios.",
+    "cierre": "¿Tú lo firmas o no? Esto es Once Ideal. Nos vemos en el siguiente detalle.",
 }
 
 
