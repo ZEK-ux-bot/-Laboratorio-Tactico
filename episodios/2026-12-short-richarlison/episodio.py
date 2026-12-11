@@ -306,11 +306,18 @@ def main() -> int:
     ap.add_argument("--revisar", action="store_true")
     ap.add_argument("--voz", action="store_true")
     ap.add_argument("--simular-voz", action="store_true")
-    ap.add_argument("--motor", choices=["chatterbox", "heygen", "azure", "piper"], default="chatterbox")
+    ap.add_argument("--muestra", action="store_true",
+                    help="Solo audio: toda la narración en una llamada (para comparar voces gratis)")
+    ap.add_argument("--motor", choices=["chatterbox", "heygen", "elevenlabs", "azure", "piper"], default="chatterbox")
     args = ap.parse_args()
     out = AQUI / "salida"
     out.mkdir(exist_ok=True)
     m.a_png(miniatura(), out / "miniatura.png")
+    if args.muestra:
+        import voz
+        destino = voz.muestra([NARRACION[e.nombre] for e in ESCENAS], out / f"muestra_{args.motor}.wav", args.motor)
+        print("Muestra:", destino, f"({voz.duracion(destino):.1f} s)")
+        return 0
     if args.revisar:
         import voz
         textos = [NARRACION[e.nombre] for e in ESCENAS]

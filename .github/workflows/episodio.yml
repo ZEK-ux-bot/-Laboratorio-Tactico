@@ -14,8 +14,12 @@ on:
       motor:
         description: "Motor de voz"
         type: choice
-        options: [heygen, azure, chatterbox, piper]
+        options: [heygen, elevenlabs, azure, chatterbox, piper]
         default: heygen
+      muestra:
+        description: "Solo una muestra de voz (una llamada, para comparar gratis)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -57,6 +61,11 @@ jobs:
         env:
           HEYGEN_API_KEY: ${{ secrets.HEYGEN_API_KEY }}
         run: python src/voz.py voces-heygen || echo "No se pudo listar (revisa el secreto HEYGEN_API_KEY)"
+      - name: Voces en español disponibles en ElevenLabs
+        if: ${{ github.event.inputs.motor == 'elevenlabs' }}
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python src/voz.py voces-elevenlabs || echo "No se pudo listar (revisa el secreto ELEVENLABS_API_KEY)"
       - name: Voces mexicanas disponibles en Azure
         if: ${{ github.event.inputs.motor == 'azure' }}
         env:
@@ -71,19 +80,30 @@ jobs:
           HEYGEN_API_KEY: ${{ secrets.HEYGEN_API_KEY }}
           HEYGEN_VOZ: ${{ vars.HEYGEN_VOZ }}
           HEYGEN_VELOCIDAD: ${{ vars.HEYGEN_VELOCIDAD }}
+          HEYGEN_MODELO: ${{ github.event.inputs.muestra == 'true' && 'heygen-voice-1-turbo-free' || vars.HEYGEN_MODELO }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOZ: ${{ vars.ELEVENLABS_VOZ }}
+          ELEVENLABS_MODELO: ${{ vars.ELEVENLABS_MODELO }}
+          MUESTRA: ${{ github.event.inputs.muestra }}
           EPISODIO: ${{ github.event.inputs.episodio }}
           MOTOR: ${{ github.event.inputs.motor }}
         run: |
           case "$EPISODIO" in episodios/*) ;; *) echo "Ruta inválida"; exit 1 ;; esac
-          case "$MOTOR" in heygen|azure|chatterbox|piper) ;; *) MOTOR=heygen ;; esac
+          case "$MOTOR" in heygen|elevenlabs|azure|chatterbox|piper) ;; *) MOTOR=heygen ;; esac
           test -f "$EPISODIO/episodio.py"
-          python "$EPISODIO/episodio.py" --voz --motor "$MOTOR"
+          if [ "$MUESTRA" = "true" ]; then
+            python "$EPISODIO/episodio.py" --muestra --motor "$MOTOR"
+          else
+            python "$EPISODIO/episodio.py" --voz --motor "$MOTOR"
+          fi
       - name: Subir resultado
         uses: actions/upload-artifact@v4
         with:
           name: episodio-${{ github.run_number }}-${{ github.event.inputs.motor }}
           retention-days: 7
+          if-no-files-found: warn
           path: |
+            ${{ github.event.inputs.episodio }}/salida/muestra_*.wav
             ${{ github.event.inputs.episodio }}/salida/*_con_voz.mp4
             ${{ github.event.inputs.episodio }}/salida/voz_completa.wav
             ${{ github.event.inputs.episodio }}/salida/subtitulos.srt

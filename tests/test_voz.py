@@ -65,3 +65,14 @@ class TestHeyGen(unittest.TestCase):
         finally:
             if viejo is not None:
                 os.environ["HEYGEN_VOZ"] = viejo
+
+
+class TestEleccionAutomatica(unittest.TestCase):
+    def test_prefiere_mexicana_masculina(self):
+        filas = ["a1 · Lucía · female · castilian · es", "b2 · Diego · male · mexican · es",
+                 "c3 · Sofía · female · mexican · es"]
+        self.assertEqual(voz._elegir_auto(filas, "x"), "b2")
+
+    def test_sin_voces_avisa(self):
+        with self.assertRaises(RuntimeError):
+            voz._elegir_auto([], "x")
