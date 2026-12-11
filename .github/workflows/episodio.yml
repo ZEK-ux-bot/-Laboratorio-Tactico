@@ -1,7 +1,7 @@
 name: Once Ideal · Episodio con voz
 
 # Corre a mano desde Actions -> "Once Ideal · Episodio con voz" -> Run workflow.
-# Genera la narración con Piper (voz es_MX, gratis y local en el runner), ajusta cada
+# Genera la narración con Chatterbox (MIT, español de México) o Piper, ajusta cada
 # escena a su frase y entrega el MP4 con voz, la pista de audio, los subtítulos y la
 # miniatura en Artifacts. NO publica nada.
 on:
@@ -11,6 +11,11 @@ on:
         description: "Carpeta del episodio"
         required: true
         default: "episodios/2026-12-encaja-richarlison"
+      motor:
+        description: "Motor de voz"
+        type: choice
+        options: [chatterbox, piper]
+        default: chatterbox
 
 permissions:
   contents: read
@@ -18,7 +23,7 @@ permissions:
 jobs:
   episodio:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,19 +37,34 @@ jobs:
           fc-match "Inter"
       - name: Dependencias de Python
         run: python -m pip install -r requirements.txt
+      - name: Chatterbox (solo CPU)
+        if: ${{ github.event.inputs.motor != 'piper' }}
+        run: |
+          python -m pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install "chatterbox-tts @ git+https://github.com/resemble-ai/chatterbox@ab55923c27757c90cfcc407baa57dc25a7d25217"
+      - name: Caché de modelos de voz
+        uses: actions/cache@v4
+        with:
+          path: |
+            .cache/chatterbox
+            .cache/piper
+            ~/.cache/huggingface
+          key: voz-${{ github.event.inputs.motor }}-v1
       - name: Pruebas
         run: python -m unittest tests.test_noticias tests.test_radar tests.test_marca tests.test_voz -v
       - name: Voz y video
         env:
           EPISODIO: ${{ github.event.inputs.episodio }}
+          MOTOR: ${{ github.event.inputs.motor }}
         run: |
           case "$EPISODIO" in episodios/*) ;; *) echo "Ruta inválida"; exit 1 ;; esac
+          case "$MOTOR" in chatterbox|piper) ;; *) MOTOR=chatterbox ;; esac
           test -f "$EPISODIO/episodio.py"
-          python "$EPISODIO/episodio.py" --voz
+          python "$EPISODIO/episodio.py" --voz --motor "$MOTOR"
       - name: Subir resultado
         uses: actions/upload-artifact@v4
         with:
-          name: episodio-${{ github.run_number }}
+          name: episodio-${{ github.run_number }}-${{ github.event.inputs.motor }}
           retention-days: 7
           path: |
             ${{ github.event.inputs.episodio }}/salida/*_con_voz.mp4
