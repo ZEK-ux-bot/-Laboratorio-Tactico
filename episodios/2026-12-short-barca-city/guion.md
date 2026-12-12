@@ -1,7 +1,7 @@
 # Once Ideal · Short — Barça 2-1 City: el clave no metió gol
 
 **Formato:** Short/Reel vertical 9:16 · ≈50–55 s · **Noticiero**
-**Nota del registro:** N0184 · **Estado:** CONFIRMADO (acta oficial de la UEFA)
+**Nota del registro:** N0330 · **Estado:** CONFIRMADO (acta oficial de la UEFA)
 **Estado editorial:** BORRADOR. Requiere aprobación de Zek antes de publicar.
 **Revisor:** `python src/revisor.py episodios/2026-12-short-barca-city` → 100/100 (falta la revisión humana)
 
