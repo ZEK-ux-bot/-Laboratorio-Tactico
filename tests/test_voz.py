@@ -98,3 +98,12 @@ class TestElevenLabs(unittest.TestCase):
     def test_language_code_solo_donde_se_acepta(self):
         self.assertNotIn("language_code", voz.cuerpo_elevenlabs("hola", "eleven_multilingual_v2"))
         self.assertEqual(voz.cuerpo_elevenlabs("hola", "eleven_v4")["language_code"], "es")
+
+    def test_mexicana_antes_que_latinoamericana(self):
+        filas = ["a1 · Alcar · male · latin american · es", "b1 · Arturo · male · mexican · es"]
+        self.assertEqual(voz._elegir_auto(filas, "x"), "b1")
+
+    def test_plan_gratis_se_explica(self):
+        e = voz.ErrorElevenLabs("(x)", _Resp(402, {"detail": {"status": "paid_plan_required"}}))
+        self.assertEqual(e.motivo, "paid_plan_required")
+        self.assertIn("plan gratis", str(e))

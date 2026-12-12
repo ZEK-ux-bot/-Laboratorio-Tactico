@@ -251,7 +251,8 @@ def _elegir_auto(filas: list[str], servicio: str) -> str:
         raise RuntimeError(f"{servicio}: no encontré voces en español")
     def puntos(f: str) -> int:
         b = f.lower()
-        return 2 * any(x in b for x in ("mexic", "es-mx", "latam", "latin")) + ("male" in b and "female" not in b)
+        return (4 * any(x in b for x in ("mexic", "es-mx")) + 2 * any(x in b for x in ("latam", "latin"))
+                + ("male" in b and "female" not in b))
     elegida = max(filas, key=puntos)
     print(f"{servicio}: voz elegida automáticamente -> {elegida}")
     return elegida.split(" · ")[0].strip()
@@ -283,6 +284,7 @@ class ErrorElevenLabs(RuntimeError):
             "missing_permissions": "la clave no tiene permiso para este endpoint: en ElevenLabs -> API Keys, dale acceso a Voices (lectura) y Text to Speech",
             "api_key_id_used_as_api_key": "se pegó el ID de la clave, no la clave: la clave empieza con 'sk_' y solo se ve al crearla",
             "quota_exceeded": "se acabaron los créditos del mes",
+            "paid_plan_required": "el plan gratis no deja usar voces de la biblioteca por API: usa una voz de tu cuenta o un plan de pago",
         }.get(self.motivo, "")
         super().__init__(f"ElevenLabs {donde} respondió {r.status_code}: {str(detalle)[:300]}"
                          + (f" -> {pista}" if pista else ""))
@@ -353,6 +355,11 @@ def _sintetizar_elevenlabs(texto: str, salida: Path) -> None:
                             str(salida)], check=True)
             crudo.unlink(missing_ok=True)
             return
+        if (r.status_code == 402 and voz != ELEVEN_VOZ_RESPALDO and not os.getenv("ELEVENLABS_VOZ", "").strip()
+                and ErrorElevenLabs("", r).motivo == "paid_plan_required"):
+            print(f"Aviso: {ErrorElevenLabs('(voz ' + voz + ')', r)}; uso la voz prediseñada {ELEVEN_VOZ_RESPALDO}")
+            voz = ELEVEN_VOZ_RESPALDO
+            continue
         if r.status_code in (400, 422) and modelo != ELEVEN_MODELO_RESPALDO:
             print(f"Aviso: {ErrorElevenLabs('(modelo ' + modelo + ')', r)}; reintento con {ELEVEN_MODELO_RESPALDO}")
             modelo = ELEVEN_MODELO_RESPALDO
