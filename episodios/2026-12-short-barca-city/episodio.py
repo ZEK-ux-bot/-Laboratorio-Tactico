@@ -172,7 +172,7 @@ def razon1(t):
 
 
 def razon2(t):
-    out = cabecera("2 · EL LATERAL QUE CUIDA", 1.0, "Gerard Martín: suele ser central")
+    out = cabecera("2 · UN CENTRAL DE LATERAL", 1.0, "Gerard Martín: suele ser central")
     k = tramo(t, 0.4, 1.4)
     li = lerp((44, 10), (40, 12), k)
     out += cancha() + city() + barca(mover={"li": li})
@@ -257,7 +257,7 @@ NARRACION = {
     "problema": "¿Por qué importa? Según Reuters, en sus dos últimas eliminaciones, el Barça fue ganando "
                 "apenas seis minutos.",
     "razon1": "Por lo tanto, Flick cambió algo. Uno: Rodri. Cuando el partido se acelera, le pone pausa.",
-    "razon2": "Dos: de lateral izquierdo, Gerard Martín, que suele ser central. Cuida antes de atacar.",
+    "razon2": "Dos: Gerard Martín, que suele ser central, jugó de lateral izquierdo. Según Reuters, para dar control.",
     "razon3": "Y tres: según Opta, el City tiró solo ocho veces. El Barça, dieciséis.",
     "riesgo": "Pero ojo: el City pegó dos veces en el poste.",
     "veredicto": "Por eso, para mí, este Barça ya no solo ataca. También sabe sufrir.",

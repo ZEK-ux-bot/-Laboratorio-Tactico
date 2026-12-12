@@ -229,7 +229,7 @@ NARRACION = {
     # v2 (MANUAL_GUIONES.md): gancho que suma un dato, fuente primero, "por lo tanto" / "pero".
     "gancho": "Un delantero que no juega desde agosto… ¿al Manchester United? Suena a locura. "
               "Pero aquí está el detalle.",
-    "estado": "Según talkSPORT, el United lo tiene en su lista. Ojo: no es oficial, y nadie lo ha confirmado.",
+    "estado": "Según talkSPORT, el United lo tiene en su lista. Pero el Daily Mail dice que no. Ojo: nada es oficial.",
     "problema": "¿Por qué lo querrían? Mira: sin Sesko, el que juega más adelante baja a recibir. "
                 "Por lo tanto, el área se queda vacía… y nadie se pelea con los centrales.",
     "razon1": "Y Richarlison hace justo lo contrario. Uno: ataca la espalda de los centrales.",

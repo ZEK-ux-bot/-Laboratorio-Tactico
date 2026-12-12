@@ -212,7 +212,7 @@ def etiqueta_guion(nota: dict) -> str:
     validas = [f for f in nota["fuentes"] if not f.get("desmiente")]
     oficiales = [f for f in validas if f["oficial"]]
     desmienten = [f for f in nota["fuentes"] if f.get("desmiente")]
-    medio = (oficiales or desmienten or validas or [{"medio": "un medio"}])[0]["medio"]
+    medio = (oficiales or validas or [{"medio": "un medio"}])[0]["medio"]
     if nota["estado"] == "desmentido":
         medio = desmienten[0]["medio"]
     medios = ", ".join(sorted({f["medio"] for f in validas}))

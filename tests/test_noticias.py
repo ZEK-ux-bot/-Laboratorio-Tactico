@@ -126,3 +126,12 @@ class TestGuion(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestEtiquetaConContradiccion(unittest.TestCase):
+    def test_reportado_no_nombra_al_que_desmiente(self):
+        nota = {"estado": "reportado", "fuentes": [
+            {"medio": "Daily Mail", "oficial": False, "desmiente": True},
+            {"medio": "talkSPORT", "oficial": False, "desmiente": False}]}
+        self.assertIn("talkSPORT", n.etiqueta_guion(nota))
+        self.assertNotIn("Daily Mail", n.etiqueta_guion(nota))

@@ -16,7 +16,7 @@ Es el mismo tema del piloto largo, rehecho con lo aprendido de los referentes (`
 | # | Escena | Frase |
 |---|---|---|
 | 00 | gancho | Un delantero que no juega desde agosto… ¿al Manchester United? Suena a locura. Pero aquí está el detalle. |
-| 01 | estado | Según talkSPORT, el United lo tiene en su lista. Ojo: no es oficial, y nadie lo ha confirmado. |
+| 01 | estado | Según talkSPORT, el United lo tiene en su lista. Pero el Daily Mail dice que no. Ojo: nada es oficial. |
 | 02 | problema | ¿Por qué lo querrían? Mira: sin Sesko, el que juega más adelante baja a recibir. Por lo tanto, el área se queda vacía… y nadie se pelea con los centrales. |
 | 03 | razon1 | Y Richarlison hace justo lo contrario. Uno: ataca la espalda de los centrales. |
 | 04 | razon2 | Dos: llega al primer palo en cada centro. |
@@ -35,8 +35,14 @@ Es el mismo tema del piloto largo, rehecho con lo aprendido de los referentes (`
 | "Primero lo primero" no aportaba nada | Quitar lo que no suma | Eliminado |
 
 **Texto para la publicación (descripción):**
-¿Richarlison al United? 🤔 Lo reportó talkSPORT, pero todavía NO es oficial. Te explico por qué podría encajarle a Pochettino… y por qué no. ¿Tú lo firmas? 👇
-Fuentes: talkSPORT (vía ReadManUtd, 30 nov 2026), Flashscore, FootballTransfers. Ilustraciones tácticas propias, posiciones no exactas.
+¿Richarlison al United? 🤔 talkSPORT dice que está en su lista; el Daily Mail, que no. Todavía NO es oficial. Te explico por qué podría encajarle a Pochettino… y por qué no. ¿Tú lo firmas? 👇
+Fuentes: talkSPORT (vía ReadManUtd, 30 nov 2026), Daily Mail (vía TEAMtalk, 1 dic 2026), Flashscore, FootballTransfers. Ilustraciones tácticas propias, posiciones no exactas.
 #futbol #manchesterunited #richarlison #premierleague #fichajes #onceideal
+
+### Actualización 12 dic 2026 (verificación antes de producir)
+- **Daily Mail, vía TEAMtalk (1 dic 2026):** el United no tiene a Richarlison en su lista para enero y busca otras opciones arriba. https://www.teamtalk.com/news/man-utd-reach-decision-signing-tottenham-striker-richarlison-january-window
+- **Eduardo Burgos, vía Football365 (7 dic 2026):** se lo ofrecieron al United, pero "no es objetivo por ahora". No se usa en el guion (periodista sin historial verificado). https://www.football365.com/news/man-utd-reach-decision-richarlison-signing-tottenham-brentford-thiago-shortlist
+- **Sigue igual:** Romano dice que sale de Spurs en enero; Sesko sigue con problemas en la espinilla (TEAMtalk, 1 dic); Pochettino es el técnico.
+- **Cambio:** la escena 01 ahora dice las dos versiones. La nota sigue en REPORTADO.
 
 Fuentes y verificación: las mismas del piloto largo (`episodios/2026-12-encaja-richarlison/guion.md`).

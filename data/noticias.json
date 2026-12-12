@@ -34,6 +34,14 @@
           "oficial": false,
           "desmiente": false,
           "registrada": "2026-12-11"
+        },
+        {
+          "medio": "Daily Mail (vía TEAMtalk)",
+          "url": "https://www.teamtalk.com/news/man-utd-reach-decision-signing-tottenham-striker-richarlison-january-window",
+          "fecha": "2026-12-01",
+          "oficial": false,
+          "desmiente": true,
+          "registrada": "2026-12-12"
         }
       ],
       "historial": [
@@ -44,8 +52,8 @@
         }
       ],
       "creada": "2026-12-11",
-      "actualizada": "2026-12-11",
-      "notas_editor": "Piloto ¿Encaja o no encaja?. Se mantiene en 'reportado' a propósito: casi todo sale del reporte de talkSPORT. Flashscore y LiveScore no muestran fecha: se registra la fecha de consulta.",
+      "actualizada": "2026-12-12",
+      "notas_editor": "Piloto ¿Encaja o no encaja?. Se mantiene en 'reportado' a propósito: casi todo sale del reporte de talkSPORT. Flashscore y LiveScore no muestran fecha: se registra la fecha de consulta. 12 dic 2026: el Daily Mail (vía TEAMtalk, 1 dic) dice que el United no lo tiene en su lista para enero; se registra como fuente que contradice. Sigue en 'reportado': no hay desmentido oficial.",
       "aprobada_para_publicar": false
     },
     {
