@@ -268,21 +268,45 @@ def _eleven_clave() -> str:
     return clave
 
 
+class ErrorElevenLabs(RuntimeError):
+    """Error de la API con el motivo que da ElevenLabs (nunca incluye la clave)."""
+
+    def __init__(self, donde: str, r) -> None:
+        try:
+            detalle = r.json().get("detail", r.text)
+        except ValueError:
+            detalle = r.text
+        self.status = r.status_code
+        self.motivo = detalle.get("status", "") if isinstance(detalle, dict) else ""
+        pista = {
+            "invalid_api_key": "la clave no es válida: revisa que el secreto ELEVENLABS_API_KEY tenga la clave completa",
+            "missing_permissions": "la clave no tiene permiso para este endpoint: en ElevenLabs -> API Keys, dale acceso a Voices (lectura) y Text to Speech",
+            "quota_exceeded": "se acabaron los créditos del mes",
+        }.get(self.motivo, "")
+        super().__init__(f"ElevenLabs {donde} respondió {r.status_code}: {str(detalle)[:300]}"
+                         + (f" -> {pista}" if pista else ""))
+
+
+# Voz prediseñada (multilingüe) para cuando la clave no puede listar voces.
+ELEVEN_VOZ_RESPALDO = "JBFqnCBsd6RMkjVDRZzb"
+ELEVEN_MODELO_RESPALDO = "eleven_multilingual_v2"
+
+
 def voces_elevenlabs() -> list[str]:
     """Voces en español: biblioteca compartida (mexicanas primero) y las de tu cuenta."""
     import requests
     cab = {"xi-api-key": _eleven_clave()}
     filas = []
-    try:
-        r = requests.get(f"{ELEVEN_API}/v1/shared-voices", headers=cab,
-                         params={"language": "es", "page_size": 100}, timeout=30)
-        r.raise_for_status()
+    r = requests.get(f"{ELEVEN_API}/v1/shared-voices", headers=cab,
+                     params={"language": "es", "page_size": 100}, timeout=30)
+    if r.ok:
         for vz in r.json().get("voices", []):
             filas.append(" · ".join(str(vz.get(k, "")) for k in ("voice_id", "name", "gender", "accent", "language")))
-    except Exception as exc:  # noqa: BLE001
-        print("Aviso: biblioteca compartida no disponible:", exc, file=sys.stderr)
-    r = requests.get(f"{ELEVEN_API}/v1/voices", headers=cab, timeout=30)
-    r.raise_for_status()
+    else:
+        print("Aviso:", ErrorElevenLabs("(biblioteca compartida)", r), file=sys.stderr)
+    r = requests.get(f"{ELEVEN_API}/v2/voices", headers=cab, params={"page_size": 100}, timeout=30)
+    if not r.ok:
+        raise ErrorElevenLabs("(lista de voces)", r)
     for vz in r.json().get("voices", []):
         etiquetas = vz.get("labels") or {}
         texto = " ".join(str(x) for x in etiquetas.values()).lower()
@@ -292,31 +316,51 @@ def voces_elevenlabs() -> list[str]:
     return filas
 
 
+def cuerpo_elevenlabs(texto: str, modelo: str) -> dict:
+    """language_code no lo acepta multilingual_v2 (docs de /v1/text-to-speech)."""
+    cuerpo = {"text": texto, "model_id": modelo}
+    if not modelo.startswith("eleven_multilingual"):
+        cuerpo["language_code"] = "es"
+    return cuerpo
+
+
 def _sintetizar_elevenlabs(texto: str, salida: Path) -> None:
     import time
     import requests
     voz = os.getenv("ELEVENLABS_VOZ", "").strip()
     if not voz and os.getenv("VOZ_AUTOMATICA") == "1":
-        voz = _elegir_auto(voces_elevenlabs(), "ElevenLabs")
+        try:
+            voz = _elegir_auto(voces_elevenlabs(), "ElevenLabs")
+        except ErrorElevenLabs as exc:
+            if exc.motivo != "missing_permissions":
+                raise
+            print(f"{exc}\nElevenLabs: uso la voz prediseñada {ELEVEN_VOZ_RESPALDO} para la prueba.")
+            voz = ELEVEN_VOZ_RESPALDO
     if not voz:
         raise RuntimeError("Falta la variable ELEVENLABS_VOZ (voice_id). Lista voces con: python src/voz.py voces-elevenlabs")
     modelo = os.getenv("ELEVENLABS_MODELO", "").strip() or "eleven_v4"
     cab = {"xi-api-key": _eleven_clave(), "Content-Type": "application/json"}
-    cuerpo = {"text": texto, "model_id": modelo, "language_code": "es"}
-    for intento in range(4):
-        r = requests.post(f"{ELEVEN_API}/v1/text-to-speech/{voz}", headers=cab, json=cuerpo,
+    intento = 0
+    while True:
+        r = requests.post(f"{ELEVEN_API}/v1/text-to-speech/{voz}", headers=cab, json=cuerpo_elevenlabs(texto, modelo),
                           params={"output_format": "mp3_44100_128"}, timeout=180)
         if r.status_code == 200 and r.content:
+            print(f"ElevenLabs: voz {voz} · modelo {modelo}")
             crudo = salida.with_suffix(".mp3")
             crudo.write_bytes(r.content)
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(crudo), "-ac", "1", "-ar", "44100",
                             str(salida)], check=True)
             crudo.unlink(missing_ok=True)
             return
+        if r.status_code in (400, 422) and modelo != ELEVEN_MODELO_RESPALDO:
+            print(f"Aviso: {ErrorElevenLabs('(modelo ' + modelo + ')', r)}; reintento con {ELEVEN_MODELO_RESPALDO}")
+            modelo = ELEVEN_MODELO_RESPALDO
+            continue
         if r.status_code in (429, 500, 502, 503) and intento < 3:
             time.sleep(2 ** intento * 3)
+            intento += 1
             continue
-        raise RuntimeError(f"ElevenLabs respondió {r.status_code}: {r.text[:300]}")
+        raise ErrorElevenLabs("(texto a voz)", r)
 
 
 def muestra(textos: list[str], salida: Path, motor: str) -> Path:
