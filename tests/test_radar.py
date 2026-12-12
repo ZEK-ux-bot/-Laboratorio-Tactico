@@ -42,6 +42,11 @@ class TestRadar(unittest.TestCase):
         self.assertEqual(dos["estado"], "reportado")
         self.assertEqual(dos["competicion"], "Bundesliga")
 
+    def test_medio_sin_historial_entra_como_rumor(self):
+        self.assertEqual(radar.estado_inicial("El United cierra el fichaje de Osimhen", "Vietnam.vn"), "rumor")
+        self.assertEqual(radar.estado_inicial("El United cierra el fichaje de Osimhen", "The Athletic"), "reportado")
+        self.assertEqual(radar.estado_inicial("El United cierra el fichaje de Osimhen", ""), "rumor")
+
     def test_nunca_confirmado_y_sin_duplicados(self):
         with tempfile.TemporaryDirectory() as tmp:
             reg = noticias.Registro(Path(tmp) / "n.json")

@@ -1,90 +1,108 @@
 # Once Ideal · ¿Encaja o no encaja? — Richarlison al Manchester United
 
 **Fecha del guion:** 11 de diciembre de 2026 · **Nota del registro:** N0001 · **Estado:** REPORTADO
-**Formato:** ¿Encaja o no encaja? · ≈9 min · **Tono:** el compa que sabe
+**Formato:** ¿Encaja o no encaja? · ≈6–7 min (versión 2, reescrita con MANUAL_GUIONES.md) · **Tono:** el compa que sabe
 **Estado editorial:** BORRADOR. Requiere aprobación de Zek antes de grabar y publicar.
 
 > Por qué "reportado" y no "corroborado": varios medios repiten la noticia, pero casi todo sale del mismo reporte de talkSPORT. Flashscore tiene fuentes propias que dicen que Richarlison quiere ir, pero ellos mismos aclaran que no está claro qué tan en serio va el United. Nuestra regla pide 2 medios como mínimo para "corroborado", pero no lo vuelve automático.
 
 ---
 
-## 0:00 · Gancho (≈20 s)
+## 0:00 · Gancho (≈14 s)
 
-¿Qué onda? Esto es Once Ideal. Hoy tenemos un nombre que a mucha gente le sacó una ceja: Richarlison al Manchester United. Un delantero que no juega desde agosto, en un equipo que necesita goles ya. Todo mundo está opinando, pero la pregunta de verdad es otra: ¿encaja o no encaja?
+Un delantero que no juega desde agosto… ¿al Manchester United? Suena a locura. Pero el United tiene un hueco que casi nadie está viendo. Y Richarlison lo llena justo. ¿Encaja o no encaja? Vamos por partes.
 
 *[Pantalla: titular + rótulo REPORTADO · Fuente original: talkSPORT (nov. 2026)]*
 
-## 0:20 · La noticia y su estado (≈1 min)
+## 0:14 · La noticia y su estado (≈48 s)
 
-Vamos por partes. A finales de noviembre, talkSPORT reportó que el Manchester United está considerando a Richarlison para enero y que lo tiene en su lista de delanteros. Ojo con la palabra "considerando": el mismo reporte dice que todavía no está claro si el club va a ir por él formalmente.
+Primero, lo que sí sabemos. Según talkSPORT, a finales de noviembre, el United está considerando a Richarlison para enero. Lo tiene en su lista de delanteros.
 
-Después salieron más cosas. Fabrizio Romano dice que Richarlison se va a ir de Tottenham en enero, que la relación está rota y que a él le late la idea del United. Flashscore, con fuentes propias, dice lo mismo: el jugador sí quiere, pero no se sabe qué tan en serio va el United.
+Ojo con la palabra "considerando". El mismo reporte dice que no está claro si el club va a ir por él en serio.
 
-Y aquí hay que ser honestos: **esto lo está reportando talkSPORT y varios medios lo repiten, pero todavía no hay nada oficial.** Así que lo tratamos como lo que es, una posibilidad. No como un fichaje.
+Después salieron más cosas. Según Fabrizio Romano, Richarlison se va de Tottenham en enero. La relación está rota, y la idea del United le late.
 
-## 1:20 · El contexto: por qué el United busca un 9 (≈1 min)
+Según Flashscore, con fuentes propias, el jugador sí quiere ir. Pero no se sabe qué tan en serio va el United.
 
-¿Y por qué el United andaría buscando delantero? Por tres cosas.
+Y aquí hay que ser honestos. Varios medios lo repiten, pero casi todo sale del mismo reporte. **Así que esto está reportado, no confirmado.** Es una posibilidad, no un fichaje.
 
-Primero, **Sesko está lesionado.** ESPN dice que no vuelve antes del año nuevo y Flashscore lo pone más bien para principios de febrero. Sesko es su delantero titular, así que hace falta alguien que cubra esas semanas.
+## 1:02 · El contexto: por qué el United busca un nueve (≈50 s)
 
-Segundo, **hay técnico nuevo.** Mauricio Pochettino llegó en noviembre, después de la salida de Michael Carrick, y él mismo dijo en la BBC que las pláticas por un delantero para enero iban a darse en los próximos días y semanas.
+¿Y por qué andaría buscando delantero? Por tres cosas.
 
-Y tercero, **el dinero.** Sky Sports dice que el club todavía no tiene definido un presupuesto para enero y que Ineos no va a romper el orden financiero. Ahí es donde Richarlison se vuelve interesante: Football Insider dice que Tottenham pediría unos 10 millones de libras. Para un jugador con experiencia en la Premier, es barato.
+Uno: **Sesko está lesionado.** Según ESPN, no vuelve antes del año nuevo. Flashscore lo pone más bien para principios de febrero. Y Sesko es el nueve titular.
 
-## 2:20 · Quién es Richarlison en la cancha (≈1:45 min)
+Dos: **hay técnico nuevo.** Mauricio Pochettino llegó en noviembre, tras la salida de Michael Carrick. En la BBC dijo que las pláticas por un delantero vendrían en los próximos días y semanas.
 
-Ahora, ¿qué tipo de jugador es? Richarlison tiene 29 años y lleva 75 goles en la Premier League entre Watford, Everton y Tottenham. La temporada pasada fue el máximo goleador de Spurs.
+Y tres: **el dinero.** Según Sky Sports, el club no tiene definido un presupuesto para enero. E Ineos no va a romper el orden financiero.
 
-Pero lo interesante no son nada más los goles, es cómo los busca. Fíjate en tres cosas:
+Por lo tanto, el United necesita algo barato y rápido. Y ahí Richarlison se pone interesante. Según Football Insider, Tottenham pediría unos diez millones de libras. Para un jugador con años de Premier, es barato.
 
-1. **Ataca la espalda de los centrales.** No es un 9 que se queda parado esperando. Le gusta tirar diagonales y meterse entre los dos centrales.
-2. **Va al primer palo en los centros.** Es muy bueno anticipando al defensa en el área chica, aunque no sea el más alto.
-3. **Presiona.** Es de esos delanteros que corren al central cuando el rival sale jugando. Y eso para Pochettino vale oro.
+## 1:52 · Quién es Richarlison en la cancha (≈1:10 min)
 
-Además puede jugar por izquierda. De hecho, en Tottenham ya lo usaron de extremo.
+Ahora, ¿qué tipo de jugador es? Tiene veintinueve años. Lleva setenta y cinco goles en la Premier, entre Watford, Everton y Tottenham. Y la temporada pasada fue el máximo goleador de Spurs.
 
-Ahora, lo que le cuesta: nunca ha sido un 9 de muchísimo gol por temporada, y su paso por Spurs estuvo lleno de lesiones. Eso hay que ponerlo en la balanza.
+Pero lo interesante no son los goles. Es cómo los busca. Fíjate en tres cosas.
+
+Uno: **ataca la espalda de los centrales.** No se queda parado esperando. Tira diagonales y se mete entre los dos centrales.
+
+Dos: **va al primer palo en los centros.** No es el más alto, pero le gana la posición al defensa en el área chica.
+
+Y tres: **presiona.** Cuando el rival sale jugando, es el primero en ir por el central. Y eso, para Pochettino, vale oro.
+
+Además puede jugar por izquierda. En Tottenham ya lo usaron de extremo.
+
+Pero también hay que decir lo que le cuesta. Nunca ha sido un nueve de muchísimos goles por temporada. Y en Spurs tuvo muchas lesiones. Eso va a la balanza.
 
 *[Pizarra con las tres ideas · rótulo "Ilustración táctica · posiciones no exactas"]*
 
-## 4:05 · Cómo juega el United de Pochettino (≈1:45 min)
+## 3:02 · Cómo juega el United de Pochettino (≈1:08 min)
 
-El United de Pochettino juega con un 4-2-3-1. En el 3-1 contra el Coventry del 5 de diciembre salieron Lammens; Dalot, Yoro, Maguire y Shaw; Tielemans y Santos; y arriba Mbeumo, Fernandes, Mount y Cunha.
+Y aquí está el detalle que casi nadie ve.
 
-La idea es esta: **los laterales dan la amplitud y los extremos se meten por dentro** para cargar el centro y acompañar a un solo delantero. Y sin balón, Pochettino quiere que el equipo presione desde adelante.
+El United de Pochettino juega con un cuatro, dos, tres, uno. En el tres a uno contra el Coventry, el cinco de diciembre, salió así. En la portería, Lammens. Atrás, Dalot, Yoro, Maguire y Shaw. En medio, Tielemans y Santos. Y arriba, Mbeumo, Fernandes, Mount y Cunha.
 
-Ahora fíjate en el detalle. Si los extremos se meten por dentro y Fernandes juega de 10, alguien tiene que estar arriba fijando a los centrales rivales. Alguien que los obligue a quedarse atrás y que haga espacio para los que llegan. Ese es el trabajo del 9. Y sin Sesko, ese lugar está vacío. En ese once contra el Coventry no había un 9 de área de oficio.
+La idea es esta. **Los laterales dan la amplitud. Los extremos se meten por dentro.** Así cargan el centro y acompañan a un solo delantero. Y sin balón, el equipo presiona desde adelante.
 
-*[Pizarra: 4-2-3-1 → laterales arriba, extremos por dentro y el más adelantado baja a recibir → zona del 9 vacía con "?". Fichas sin nombres: no sabemos la posición exacta de cada uno en ese partido.]*
+Pero fíjate qué pasa sin Sesko. Los extremos se meten por dentro y Fernandes juega de diez. Por lo tanto, alguien tiene que quedarse arriba, fijando a los centrales. Alguien que los obligue a quedarse atrás y abra espacio para los que llegan.
 
-## 5:50 · El choque: ¿dónde lo pones? (≈1:45 min)
+Ese es el trabajo del nueve. Y en ese once contra el Coventry, no había un nueve de oficio.
 
-Entonces, ¿dónde pondrías a Richarlison?
+*[Pizarra: cuatro, dos, tres, uno → laterales arriba, extremos por dentro y el más adelantado baja a recibir → zona del nueve vacía con "?". Fichas sin nombres: no sabemos la posición exacta de cada uno en ese partido.]*
 
-**Opción A: de 9, mientras vuelve Sesko.** Aquí es donde más sentido tiene. Fija a los centrales, ataca la espalda cuando Fernandes levanta la cabeza, va al primer palo cuando Dalot manda el centro desde la derecha y es el primero en presionar la salida del rival. Es justo lo que le falta a ese once.
+## 4:11 · Re-gancho + el choque: ¿dónde lo pones? (≈60 s)
 
-**Opción B: por izquierda, cuando Sesko esté de vuelta.** Aquí se complica. Por izquierda está Cunha, que es de los jugadores más peligrosos del equipo. Richarlison no le va a quitar el puesto. En el mejor de los casos sería una variante para cerrar partidos o para jugar con dos delanteros.
+Y aquí es donde todo cambia. Porque Richarlison no sirve igual en cualquier lugar.
 
-¿A quién le quita minutos? En enero, a nadie, porque llena un hueco. Desde febrero, cuando vuelva Sesko, pasa a ser suplente.
+**Opción A: de nueve, mientras vuelve Sesko.** Aquí es donde más sentido tiene. Fija a los centrales. Ataca la espalda cuando Fernandes levanta la cabeza. Llega al primer palo cuando Dalot manda el centro. Y es el primero en presionar la salida. Es justo lo que le falta a ese once.
 
-*[Pizarra: Richarlison de 9 · las tres ideas animadas]*
+**Opción B: por izquierda, cuando vuelva Sesko.** Aquí se complica. Por izquierda está Cunha, de los más peligrosos del equipo. Richarlison no le va a quitar el puesto. Como mucho, sería una variante para cerrar partidos o jugar con dos delanteros.
 
-## 7:35 · El riesgo (≈45 s)
+¿A quién le quita minutos? En enero, a nadie, porque llena un hueco. Pero en cuanto vuelva Sesko, pasa a la banca.
 
-Y aquí viene lo que no hay que esconder. **Richarlison no juega con el primer equipo de Tottenham desde la primera jornada, allá por agosto.** Roberto De Zerbi lo dejó fuera de la lista de la Premier. Eso son casi cuatro meses sin competir, y Flashscore lo marca como la gran duda: el ritmo de juego.
+*[Pizarra: Richarlison de nueve · las tres ideas animadas]*
 
-Además, su contrato con Spurs se termina en el verano de 2027. Eso le conviene al United para pagar poco, pero también te dice que no es una apuesta de futuro.
+## 5:10 · El riesgo (≈33 s)
 
-## 8:20 · Veredicto (≈40 s)
+Pero ojo, porque aquí está lo que no hay que esconder. **Richarlison no juega con el primer equipo de Tottenham desde la primera jornada, en agosto.** Roberto De Zerbi lo dejó fuera de la lista de la Premier.
 
-Para mí, **encaja… con matices.** Como solución para las semanas sin Sesko, sí encaja, porque le da a Pochettino justo lo que le falta: alguien que fije a los centrales, que ataque el área y que presione desde adelante. Y además sale barato.
+Son casi cuatro meses sin competir. Y según Flashscore, esa es la gran duda: el ritmo de juego.
 
-Pero como apuesta para el proyecto, no. Por edad, por las lesiones y por todo el tiempo que lleva sin jugar. Y ojo: esto depende de una cosa que nadie sabe todavía, **cómo llega físicamente después de casi cuatro meses parado.**
+Además, su contrato con Spurs se termina en el verano. Eso le conviene al United para pagar poco. Pero también te dice que no es una apuesta de futuro.
 
-## 9:00 · Cierre (≈15 s)
+## 5:43 · Veredicto (≈32 s)
 
-¿Tú qué dices, encaja o no encaja? Te leo en los comentarios. Y si todavía no estás suscrito, aquí te explicamos el fútbol europeo como nadie. Nos vemos en el siguiente, en Once Ideal.
+Por eso, para mí, **encaja… con matices.**
+
+Como parche para las semanas sin Sesko, para mí sí encaja. Le da a Pochettino justo lo que le falta. Alguien que fije a los centrales, ataque el área y presione desde adelante. Y además sale barato.
+
+Pero como apuesta para el proyecto, no. Por la edad, por las lesiones y por todo el tiempo sin jugar.
+
+Y todo depende de algo que nadie sabe todavía: **cómo llega físicamente después de casi cuatro meses parado.**
+
+## 6:15 · Cierre (≈8 s)
+
+¿Tú lo firmas o no? Te leo en los comentarios. Esto es Once Ideal. Nos vemos en el siguiente detalle.
 
 ---
 
@@ -94,8 +112,8 @@ Las frases exactas están en `episodio.py` (`NARRACION`) y se escriben como se d
 
 | # | Escena | Frase |
 |---|---|---|
-| 00 | intro | ¿Encaja o no encaja? Esto es Once Ideal. |
-| 01 | titular | Richarlison al Manchester United. Ojo: esto lo reportó talkSPORT y varios medios lo repiten, pero todavía no hay nada oficial. |
+| 00 | intro | ¿Encaja o no encaja? Un delantero que no juega desde agosto… al Manchester United. |
+| 01 | titular | Según talkSPORT, el United tiene a Richarlison en su lista. Ojo: varios medios lo repiten, pero todavía no hay nada oficial. |
 | 02 | contexto | Fíjate en el contexto. Sesko está lesionado hasta enero o febrero. Richarlison no juega con Tottenham desde agosto. Y Pochettino quiere un nueve para enero. |
 | 03 | sin_nueve | El United de Pochettino juega cuatro, dos, tres, uno. Los laterales dan amplitud y los de arriba se meten por dentro. Pero sin Sesko, el más adelantado baja a recibir, y arriba nadie fija a los centrales. |
 | 04 | espalda | Ahí es donde Richarlison te da tres cosas. Uno: ataca la espalda de los centrales. |
@@ -103,7 +121,7 @@ Las frases exactas están en `episodio.py` (`NARRACION`) y se escriben como se d
 | 06 | presion | Y tres: cuando el rival sale jugando, es el primero en ir a presionar. |
 | 07 | riesgo | Ahora, el riesgo. Lleva casi cuatro meses sin jugar con el primer equipo, y su contrato se termina en el verano. |
 | 08 | veredicto | Para mí, encaja con matices. Como solución mientras vuelve Sesko, sí. Como apuesta para el proyecto, no. |
-| 09 | cierre | ¿Tú qué dices? ¿Encaja o no encaja? Te leo en los comentarios. |
+| 09 | cierre | ¿Tú lo firmas o no? Esto es Once Ideal. Nos vemos en el siguiente detalle. |
 
 ---
 
