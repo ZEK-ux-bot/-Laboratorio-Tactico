@@ -281,6 +281,7 @@ class ErrorElevenLabs(RuntimeError):
         pista = {
             "invalid_api_key": "la clave no es válida: revisa que el secreto ELEVENLABS_API_KEY tenga la clave completa",
             "missing_permissions": "la clave no tiene permiso para este endpoint: en ElevenLabs -> API Keys, dale acceso a Voices (lectura) y Text to Speech",
+            "api_key_id_used_as_api_key": "se pegó el ID de la clave, no la clave: la clave empieza con 'sk_' y solo se ve al crearla",
             "quota_exceeded": "se acabaron los créditos del mes",
         }.get(self.motivo, "")
         super().__init__(f"ElevenLabs {donde} respondió {r.status_code}: {str(detalle)[:300]}"
