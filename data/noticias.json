@@ -39487,6 +39487,4234 @@
       "actualizada": "2026-12-18",
       "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
       "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1369",
+      "titulo": "Aumenta la suma del fichaje de JJ Gabriel por el Real Madrid",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "Mundo Deportivo",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR3NpdGV1YldXSU15RWdOa083ZHZXRklwTWV6ak9GTTJ0VXlnUHpaUWVzNWF2cURVU3dJQTU2Mm56YkttYldGUzJOblNwU0hRczVJYnR1Z0tiTVhtYkRzVGNINzVHbHdEdWw5aUpqZWF4bFZ2amJyTmVkRXVuNHUtenNodHJlMVYtc1JOeGV1Y0k5V0hTSDV1Q3QwS0hzaVBmd0NiY250UGJpT3hGQi1ZRmNMLUZrbVNXVHfSAccBQVVfeXFMT254X2ppZWJtaXlJalFWa1JRNl9nNnNvLUlGZGRMUVRqYVZzMnZ6UGZId0NQMXZXNk15TWtlSC1ZanR5MF9QNUlfQm5rdUk0aDg1OTVOTEltb01Rc3pfRW5lNENYei1vX1phVTVNUUxhNWhSeU1zaVREbFNaTHJaazNPVkZGZlRWdmdHa1BXSjhRQXpBNmhYTW1oMlVFZHc3T21CQ0dvS2JOOWxJeG5TTVM2ckN3a2ZXSzAwM2tzX0lsUkxobzJtUQ?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1370",
+      "titulo": "Real Madrid | ¡Ya hay acuerdo con Endrick!",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZkloYW5YODBvVHNjQ05sOUhVQ1BWVFlPSnhfMFNiUUJzYlRVM2RhMkpGMHhTbDdta1J0R29DeEJDV1Y2Y09QLUM5bWI0MTIzRHRQamZyVUVWZjBnYkkzaW1sZ01ZUmxrWElabVJ5dWxaOXNpaDhNWjlDXzdKT0dicnBiRWpxUFlqQmt4Qw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1371",
+      "titulo": "Los dos obstáculos del Barcelona para fichar a Haaland en un futuro",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "ESPN Costa Rica",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQREtISDR2bldRcDN1Q01ya3pZY0pCYWZWdnhORVY3OThSZjktck9aYWFXME9wOHNNMTZ2ME05YkJrbl81aWlFUGVnVENqbzI4Q2otNlFVNTVsRVNEQXNrRlN1ZG5ocGJzNDR5M3BUdWFiZFVzR09aV1VSM1JLM19hbXQxdE1IRjd4MzJ1T0xsOFhMOGdIajNqOTl0YTNZN0o4anc?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1372",
+      "titulo": "Emelec va por un ex delantero de Barcelona para la siguiente temporada",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Bolavip",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalV0WURHVEVWVm5lZURBcV9KNUFRWWtGSVBiZUdsZVl3N281Qjl3a2hZNXRSeU5MWnVjMWtnbTV1ekJ1aVFmWk1rdlNhY2NKNjZkREFxRkY5ZTI3X0llTTZTUjlGNGNXTnNfYjF1SGtNb1hOa0pKZDdRV1R2a2plTWI4TnZrSnpyMkNZckdnREpqaVVpYXN1SkhDeklnREVZdXZwUHhHQ2PSAa4BQVVfeXFMUE9pdmhYNFBjSGxuZ2ZwUVIyeW5VNE1LUzVkeDhELVRqeFRXXzBwb0JJbDhkMTRsYVJ0YjZwZk9TUGw0SHowMDk3RE5mNXFCTDZxanI0akMtVFJpUEFPaUREV2lRTVplS21hTzQ4R2w5N3NLNFRvNzBwbWpvOG4ydkdrYk9sd1lsbno5YXlCaUJLOWFEUEgweDhXWUNaSUtMRk9oaWU2dmF5YTFIVXN3?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1373",
+      "titulo": "La comida de Navidad del Atlético",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "Diario AS",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlp4Ui15MlVxV1RxYWt3a2xTQzNfZ29vMXNYUTYxRlpfb05SLVQxX3dnbDhRRGZvZnV4MWF4Z2ZCd0E5aEs0YzlYS3Rsc3lTdDA5LVR1Q1A1NWlFVnlBZmxiVnMxdXZ5dEIzWVhnQzJxNktzUERaOU9PRXN1SXhtU0JnNFg?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1374",
+      "titulo": "Dos nuevos defensas se suman a la extensa agenda del FC Barcelona",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdFM4dUZ0emlycnY1dUZIakpSWm1MUzJXQVRYQm5WRm9sWndhcm1GR0hRX1JhN0wwQnRBaWtGdlhET3U1YXA0WXozYlczNHZ6N1RXOHZLZFVNZkFabWtkYjJUbW01SXNxM1h6VklwQVRnOEJZZV9pbjI1d28zV1ZiX056ak1ndmdIMXZvbUttcTZ0QTRnZ09CMEtSam13TTZjSFJleldGYjlGZC1TQ21TTA?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1375",
+      "titulo": "Alessandro Bastoni se pone a tiro del FC Barcelona: son 50 millones máximo",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclIzNktHWHNtTnA4OG1QZ1VDWDNHZ3ZFVnp2OEpmU0xFbjdLWlNiNy1QZWZnMEhxcjJ0WnBobmthbGpxUkFicDJxcy04bkYyT1M2ZktaQjZaWHQzak1MVjhXVnNqTWJBbkVsMTJIOE1UWURkWExPWnc1RUJsWWRFWk9MTmdtUFh2RkRmODZUU2Jrc3Z4aFA4U0VDY1dCQjhZM0tXVlVmQVBhcnZNZ3JlbzREUy1Fbm5jSlE4?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1376",
+      "titulo": "El FC Barcelona lo sabe: Eli Junior Kroupi ya tiene un precio millonario",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0lDdE5oRXI2SlhOUWM1YTlfMDlwM2RHZ1N0QktvanU3TWd6dkhKNVh1dTB6bHkzYl9kWVFfdTgwZFpzRWFUNTctd2VuQTJIVV9Ya0oyUnQ1Q3hidG5KLUFEUWg0TTFVTWp5Nldva2xwX0M4NENmZFFSTjhHc0tCLVlDQmZtTk9hQkFOaFIyaUpvNi1LSm1kMDBLRmpvRURqX1FpTVZkU0V5TF9Td1BhejRMMFVQVGVO?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1377",
+      "titulo": "La nueva encrucijada de Julián Álvarez en el Atlético de Madrid",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVJ5OEhnVDF6WHNGZ0F0OFJEZnlkOER0d1RoR0lHZ2JiUXJ2T3c1OWhWVUxTS3IzZFVKS0pPRm44Y3dEV29aT1cwRGc4aFVIT1lBOTYtWDR3VWNVNElNR0swV3hoYUo4aThnUFRXa1NyQmV0Ym1GSWZmRmg1SEY3NnRSSU5fRXA0R3FFNkd3dWVTY09LVzI1S0EwSExwczE0REt6Q3N0YVBBSjhoeWc?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1378",
+      "titulo": "El Atlético mantiene en la agenda a Theate",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "Mundo Deportivo",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc200UTRuQjNNYl93VUxySzJMQzQ5ek9ucUNOVkNWVDRoZ0ZjWm44M3lIWXQ0QXVBZHJEeUE5T1VjWlBiLUd0TF9GbzloNlI5UGFyZHBMbE5vWXA2SGR6dk1DdjhSWHVLN212QnZkRnBONW9JNUNCU3d6enpKZXZrN19GQmJraWVpOGsyVlJKWEF3T3RXWFVLMmxocHNHQmhWNl9PUXNrM00tdTAzRmpz0gG8AUFVX3lxTE9kWWJOMXhGdE8tWHZVcGZZdDN1ZkVqTWZ1dTZRVEpMcUQzT2ZQRGNiS0g2QXdBaWUwVjN1Wlo2T2gycDVPcTF4OC1RRm5DYy1EbmxWc0FuMWtPanVRNGFlb2hfbjRYd2ZSdTNTMVZFZ1M4ZGo3RWVTcW9XR0w0RFNjVGxpSWlEX0dHRnNmYUl2ZE5VZ0t4a0tGTi1JVTNKMW5Pb0UtZDNtR202MDE1WlMzTGVjakJHV3AxUmQt?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1379",
+      "titulo": "El Real Madrid toma su primera gran decisión en el caso Endrick",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ29PSUF6bnp0NHlNSEdMY05seTFOTXo2UXcxaWRyYlJtd25vTkJMb2UtR25tQk1xVEh6VlRHSmYwSHk2dDZiY0dkemVQWkxhaXpfRjZQeW93MXFIdEpiaEdxbXhBbjlVaEVhZEs5NkZtTmxpV082V1Y5bXVWOXJHSWJ3Z2QtSE43T1Y5NURUdENJVnZhc19qSmlEQ0k5TS1jUGlkdlBkbzlNRDUwWGc?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1380",
+      "titulo": "Alineación probable del F.C. Barcelona, según la prensa deportiva ante la Real Sociedad",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Comuniate",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbi1HSDZIcVdZQzFRT0c5LVd2ekcxUURsOGtsY0sxT2lxUjhsei10R0FLWV9mQ1BEYkpPZmhacVIyckZrY1lNaG9RazZhUndQdXpBMllycTZkaWYzOTl3eXV3MkFRdThwcjJCeEtPUkdja0N6UDV6VEc1WnktSUxuQzhnTWlRT2k3LU1uS1pBUlhwRlRTcWhvTTVsazFRSlhVOWZqVlRrWkhrQVpubldUMUlqV1l1ZllSRjhodUlzMU15TFk?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1381",
+      "titulo": "Endrick quiere dejar el Real Madrid en enero debido a la falta de continuidad en el equipo",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Diario Presente",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNV3JpY25RcHpJanpCT0RzMGNrc3JNZU9BekE5SllJYTl6WGVTSG15Qm5ESmFCRV9QVERuTzFWS1NnSDBYZHQ3RjZfMXVScHVUVmplZ1RzbDgtdFRGM0ZlQUtwT0dqY1lSSlNMOWZFYTFRUlNBVzhHdXFuV1pNaHZnRExvNkU4WTdMN1FRSURhZjhoa0RTdmJMWGlhNTNzb2VmNXNWZXhlNGpWVndz0gGyAUFVX3lxTE5rd2NZWDUxZXd6VW5XVEJvaktjOEVoQ1dSMGlHZ2MzODBQZVkybndSZTdUQ2dENUZDQjhGODhoczdJTldrNlozdGZfbE91aGdUeEF6LTFxNnA1Mm15aE1qVklzVjlrenh5UmpoTWo4QXJ6bEdLSGNtWHk2VE83UE0zQjdRR3d4S2tQU0tpV3VOamtqUDc5dnlrMzdZV2RHSHdseGRJdldFUGN3ODZacnY1Unc?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1382",
+      "titulo": "Noticias del fútbol mundial hoy: el Manchester United lucha por encontrar una salida, el Barcelona recibe buenas noticias y la carrera europea entra en una fase tensa.",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZmVVZWFjYzR3clpVcmtaQkxsZEpQZjJxRWc2QjFINzFtSmJKWnFGWHhod2JyVUY3N2JEejdWczd2VXFmbVE4UjJxdEZabXB2ZmhabGxLUzlMcVdxMkRabGpieTlUUEFhcXdWRjVpM1RYZm5IWXpoMDhOLTBacmU1Ry1tZldwVVJRRWZRc3FjM1RXTTFxMVJlSE9VdG9BRkZUOEF0Z0kwaUNHQllBZ3JfSWwyTVRFLXJubmE0dzBaaURISWczeXU4b19vNEFNb0NJeGRSb1ZBSTZ5MHhuLWpv?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1383",
+      "titulo": "Nuevo frente judicial: la Fiscalía se querella contra el FC Barcelona",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZE1IMk92QkpGWkZFRHcxTG9qNTRoX1ZEZk1GQlYzN2tuRzJiR3o1RGpBaEEtQnZZZVo0bGlOcmNudmFpeDk0RFBsYlVRaGx5RzMzZTdsX2VsUjZyRGRyblNfLVVMZGlmVExXenlRNmVLVGJvdG4wSGJYSEwzVlU1VzV4ZUxBZDlzZERiRUVwN1IzakVadEZIR2J4ZUpnTFJsZHBOMFdvMmo0Y3JjbU5YUHlwb1k?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1384",
+      "titulo": "Endrick provoca un \"efecto llamada\": se dispara la competencia para sacarlo del Real Madrid",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRk5uNzRoTGdxbmpYazVoWEl4MUxOdzRZQjlPRUlGT0IzVWJRV1U4S1h4YUI0RkV5SGlQNWd4X0lVOFc0RWVHcHgyOXlxSmhPMGMwV0hwX3hmZkFQLXhKbzA4STFmdzMtM1pJVXhraVVPS1FnbXJEdjNocGplUTZIbjFLX0VSZkZDNXZ0SVhzZWVnam5mVDBkM3YwaFlNaXdkUW9yUFU0NGZtLXV2aDBNM3ZBelZKQkZSbHhvZ3BOa3lla0o5alZTM1FGS2d2OXM?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1385",
+      "titulo": "Así sería el once del Real Madrid ante el Deportivo según la prensa nacional",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Comuniate",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSXVFcktsZGQ3NEFGLVcyM1RJdVJfd0haeXZ5U3k3OEJITm5vQnhDeDhhT0dTbXE0d2xPdzItUUswSUs3MUQtTnBYRERZdEZWTG51YVZjVVJmTWotdE42eUw5UTNBRC1pQThUdmtNODd0cFZyV1RVeF9CeG15R0J6MDhBTi1ndGM1TkVkQUNRb05SNE5qRkJjNTNlZ3IydER1MFN2eWZzcnkzYzN6d0VsSTVsZzJvY080?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1386",
+      "titulo": "El Barça confirma un cambio de fecha para su tradicional entrenamiento de puertas abiertas",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "SPORT",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcUtFNHF2QVhHdTRUbUNhTG1CcjJ1bGRuX3M3YXI1SndiOTktQzR5MjRvSE85Tk9GUEpMNDFQTU1sRU03N3NYWWVRZGpHUS1CQWliVjZDUlBDcWdmeUtuYUdpUHBDSHgwcG91eURpdEZWdE84U19KeldLLXdHUXhTYnlmaXZmdzdlUkc5V0d3ZzdNSEFRTGdOZXBFOEs3d9IBngFBVV95cUxNRTBCVzZiNlJERHB3aHhTYWhaczhQaWlKNFhfUFdzWmV3V0tsSXJlaHFSeDB0cnhZY1QzX2xlLTFacWgyX2tPX3VkZEI2TkJvajF3dlp6cG9FODhuNFdsdExGUmVkd0I5QTkxcHZnVFl6bFRFYmhZLW12NklUbzRmTktWY2VJNU5MQmZibWtTcjBCZ1R2NDFXRmpIN0J4QQ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1387",
+      "titulo": "Comida de Navidad de la plantilla del Atlético",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "Mundo Deportivo",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmZQZFE3dmdYVlR5Mzd2dXpzcHRqZG9kYVE1WDNMU0t0TktHVHRSSFlQekszQldMYWcxUUhyeHZRYWxfOFZQdUJGVm4wUXBZbHk1cjM4Z1hnV1FKSnJET0RtZy1kN2lJTldiOWwyV3pMOUFqY2IycVBuNVFVaVpLWURjUWdrZDg1QkFvb09tY3BFVVRKVGVsRmlyRGlPSGNpNmRDVU11SlAwV1RnUmhPU1NR0gG_AUFVX3lxTE1xQnJKbjFEcHR4MmdtUTNXUzk4a0hVRFVXdHI2NlNjcE1GaHNLUGtYdnd1VXM1WjlsRnktbmkwa2ZsajZHalliRHpoTWU5UnJBbG94MXlIeEFrTXZpOFFXR2tNNE9HY3dodHU3YkY3cmE1MmtkekRkYldnWk9HNC1QOFVUR3E1T2oyV0JsNlNFWS1pZUlNWmNHTXhLeGlna3FEMGQ3NkhLTmVIMDhNV3h3Z0o3aTM3SHJ0dVBnVGNZ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1388",
+      "titulo": "Buenas noticias para el Barça: Nusa despeja el camino a Abde hacia el Arsenal",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "SPORT",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjJXeWtxSm9GUXRXZVlxeXpFclBtcXBINHpkSkZlRGlaQWZjdW1TNWVlb09VcEpKc1VHMV91cmRtTHh5SVlRc2pFVVJzSmk0bDU1aFRQNlFOSjFvalpsSlptWThrVXRabHR1cWJKYnpFS29jV3VISTNHeTFvYjJoUUdKQWRVNVhaVFk00gGLAUFVX3lxTE9RN0pzcXl6cmUzUHdibEp6dWZ5eEhnb1BiRkU3RVBxbHlwU0JZeU9LWllBMHdVRWM5Z0h4eXN4NUVEcEcyVGVvLVA2UDJRWVRMZmRRbDhUbkc1UU1QYnFQWDZXNldORHhCVG1qZzAzdDhNX3d0dENEQVBTWWc2ak4zTFh4N1VoWFFwNDQ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1389",
+      "titulo": "El Sporting de Gijón, rival del Barcelona en los octavos de final de la Copa del Rey",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "SPORT",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUW9RdHM5SUpkcnFPSmY4QjFxbVl0dksyWF9JY1NOX0Z1UGVaaEZveHNsOHVzNlBLYm1ta3FudUN2NHJtMFBOcWxWUW96SFZkd1c4aFc4djg5cldVTGFjTFNyd291QjRBMDA5aHhBTlEwd2hmRl9qYW5EbUMtd0EyMnFyemVYTTd2V2Q2aHBLMTLSAZABQVVfeXFMTkNFYUN3Ti1QcDk4cjZHNDdaUmN3S3Y5cy00SF9ZV05QX3c4V1B3U2FjSEcxc051NG8wbnlCbHBMT1lFTml1akhzNXk3OG1CU1Z1RnQ0YW1sdmpJTEhjVFFIblNNRnFwSktESmJzaW96NWxSdm40T2tHZW03dEk1X3RZQnhrUm16SC1jYlA2NUM4?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1390",
+      "titulo": "Haaland al Barcelona: ¿se precipita Laporta hacia un fichaje imprudente?",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeW83SHZDQXQzY0lKZmVwcTViM1gwNU9zbm5ZbEExblhzN0hBX0E2VEk3QjgzanNQZVdrSXVUZk5KSGk5d3pWY0lwWUluUlNRYlBaNkpSYUg1QzVhNGtGcUNjMWFFMHVoS2dwVG5ZN2J3VjdReGVXNmE2WlB4UlBhM0pBT2hfWl9oMnpWbDFDMlpvQTZXUE5iNjY0Y1Q2cUpYR0JNYmk3WlU1eGg3UVFmZG14T3ZPTWthdDV2NjV0cw?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1391",
+      "titulo": "Los posibles rivales del Barcelona en octavos de la Copa del Rey",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "SPORT",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTEl0SzZuYlFZVHJFYWZXZkZHb253VjBlZjJGaU5lR3ExcDZGbDVzbFQzRUFEX1NsclVsSk93U3k1UmRpcTExYl84X3cwS01SMUxCZFdQa2JERUpieHRDVFJCOC16T2FaeXNvdnhRYUhEWkxUeFlQSmt6b0pfZVNWOE9oMnJOOFhHTU15cmJWdGIxMkNwTVhV0gGXAUFVX3lxTFA2T2FvY205RzdNUi0xemhPbm1RbjBHNllPWkpmZU50d1d5RTdOcWVwTVh4Nk1uNjdvMF92YjRPQzdZbDUyS0RpZUpldFZPTzh4U2JYUy1RdW9wM05jNW5hOXBXSU1ORGJOUEpUa1dQVFRzbTVEa01hbVcwRlZkSmNRR3VpU0pLSDdpdHRCTHZ4RnEzdHRFaWc?oc=5",
+          "fecha": "2026-12-17",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1392",
+      "titulo": "Crece la competencia para el Atlético de Madrid por el fichaje de Rayan Aït-Nouri",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR1l6SkxiMUk4QTFUZ3E0NG40ZGFId3N0elQwS3lmYnRiOEU0c2tENTdPY0VzOUNVU1NIdEJiWU5BX3NvZFdtZm55dkVkckdBVGZHTHhwbGNiS3I2NE91ZWpkcmF4SlhlQVVEeHZvWUl2NlFGanFjU3ctQTZ3ai1vdEtzaTY0bHVCdEdfcTY2TWNvdzB6cXFrSEEzR2hCeHh4WmREUlREc2k4YS1IV2JiNU1RYUdNRnoyemdCdzdfSzIyaHVxTHc?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1393",
+      "titulo": "Ruud Nijstad responde al interés del FC Barcelona",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU3ZVeHhtZ3hZb3BqM3pqLWlROV9hakl1T2dTSjBEN2hWby1ueG5OTnhFRlk3TFVZMFN4QkNmd2V2ZDZGbUFSdXVoVzVzS0JhS1h3ajN1dGRXY29kczJyTDFPR0xZeHBZOG13Mllxd3FWREJmeTZxcF9mbVhtMTVIM25WYjgwd3FUNWNTODYtVmdWNkU0UW8wLXlSVQ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1394",
+      "titulo": "Alejandro Balde, la gran decisión que todavía divide al FC Barcelona",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2RqVUJxSU5RYzNSS0wxbjZMWC1SSG5Oelhzcm90NXBUbmRkbzJvOC1HTlJ2QUF1c01XNkpROFJpS0Ywb0dOZGZ2Y3FFWFEtaXhGQ1JMVUZjTzlTZDdSN2FieU9kbWJHQ2FPc0VyRlZLdTRmWnlMMjNhZllhUkxoS281WDAwX1ZOUWpsblA5LXhsOXV3MkJ3VEpMZkI4RVRqV3RqOUNwYUlCeTlOQWE3R1hn?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1395",
+      "titulo": "Alarma con Aubameyang: el Deportivo, pendiente de su goleador ante el Real Madrid",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Comuniate",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZk01Q0xlMUoxS0VNVUlwNzVPLU4zSktQUnlwczhpS2NWekVvb003dVpOWGFfZXNNemVMWWlTc1JKeDBWMVFmU1B6Z0d6LXZBZDJBUGoxQjhoUnhHS2JwWjBVYVF6UGhab3FqSE5RenBBekpJNFFTbnhEUV9ta1ZZUzVvMXhBeGpwa0ZJczE1WGFNY0RrZmhIbjRjR1kwVzUyT2FTVzNVUXl1ZjhxMWpveTVJVzlfUjhfNk5Hbg?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1396",
+      "titulo": "Julián Álvarez, otra baja de peso para el Atlético en Vigo",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Comuniate",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaThfV3FWY0tEVTJMZGREbE5jZHRuQ2laNzByRUhRVWFEdlgxMWlnMEpRaGVueDYySS1JMVVCR0NPQXdlLUJna3QtcDQ5Y1NOd1Z1VjJ0LVV6RDVkUFFoczNTOTlpQ0REX1dhTUJDdkg1MExnVVhrandnZ2JxcE45YUVsUFlHU0VWWjgzWXlZWGJIWEl1YTdOdmNYWkNtM1E?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1397",
+      "titulo": "Alineaciones confirmadas del Valencia - Espanyol de la jornada 17",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Comuniate",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjA1SjlvMlBxN1NSUy1aVUlkN1E0U1pOdVk2UHZueVhSR18tWUVDMmtnZnhYeDZkQ2huWXNYSDRwRnhYX25JcE5feWdRTlRXVXNaYnZVRTJEek1QQlExNjZIeTBJb01CWXN0ZzJObjdwSHBRT1JzUzBQUFdva2RtcUY2NEx3WFNTSHdGRGVwOXg5QTJ0enpSc0JkUDdYblY4eWk3VlBtdw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1398",
+      "titulo": "Hansi Flick habla del mercado invernal del Barcelona",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUU9yUWZjWVhfbk9qc1hxa0FMbm5FUHBpMjJGSk1NTUFLWXBKTUJvbFVFa19Ha3RZQ2Z1YkUyRVRzOXVqczR6c2t2OFJtM2JJZDFwMmJxazZkcndwUk5nTXRhMy1vbURrcS1ScHNqbmxOc0VVajdhQ1BLRmhCdkFIS2I0Vk9ZZ2FaS2kwWGUybzVBUjFmVTRfR3ZkaUNxa0xueWhLUFFXc0l0TVVfMVBLZ05tSWhxb3N1VjFj?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1399",
+      "titulo": "Todo cerrado: Atlético Grau tomó decisión respecto a Pablo Lavandeira para la temporada 2027",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Futbolperuano.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONjVPbnlfT3RYaW9TR3NDS0MtWDMzVXI1eVVUamJFMi1DZ0ozWmdtRHE1MTBaWjZobkNHa2tqUTF4VzlJTXBLNThPU0xOcDd2LU9VcFYwWjhxLTAxY1R1aXFETTV1YmkwSnR1VndVZGRVcHBIeVZOUEZ3Z1drSU9IbnBpWTZxeW1YZVVlbUYwXzZnZ05DVVVGY3E5TjhyN1lPaEZ3WFpMY2llcllaRHhrYXhjb0lKMmJsalE?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1400",
+      "titulo": "El uno por uno y las notas del Real Madrid ante el Ávila con un sobresaliente",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "El Desmarque",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNek1xYVk3SWNGby1nLS13bk02NV8zU3hpRmZTeVg3N0lFODJQUHM3Y3lwM0FPUVdQbVEtWWFSNlRkS2lsR3lDamo3R1ppTF8tQloyTzBiSVVfTGowSVo0d3c3UFBtUzFWY25BYUlPc1dxblV0RG1BT08yazhYSGppT21xdHZ3SzVlMG01bUhaQmRHVHY1d2VYRUNlVEpsRjZuODBxRkN3b0dnMWxBTmpXR1BTWDM?oc=5",
+          "fecha": "2026-12-17",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1401",
+      "titulo": "El Valencia prepara un asalto al Barcelona en el mercado de fichajes de enero — informes",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWENNQnRlVGdlZks1djZyUWstZnp6SlhzSUdIMkhyb3Z5V0FBNUJwRERpUlpyX3ZsRmNKbGxxb0h6dzgxOXdqcFRKTDZrRUFXQTUtWHhFRVdvdUR0QnAxdzkwalQtcWNramtFbjdoMVRXUFIyTjJSeVhGT1dJa0hpY2w2dl83dkFQS05yZE9zRjZhV0Z0U2dnMUQxTC1KWmVvT25WT3d2b1doX0tDaGtrZ0VjdWJyWll0Ny1Tb0Z3eFYwUlZU0gHKAUFVX3lxTE0wNFgwYm02NHJ2WkU4dkJXVE9pOFE4Z2QtXzJieFlFbVBRaFg4SjFIRnhaamlnam9yUFdZX19LLWxLa1dKdlhCcXNYVmNla0hzREEteHJHdjVwbjJvb1R1eHhHM0NXTmFVRVV5YTFMVEFMU25FVGFvV1ptczFPU1ZvLWYxczR3MHJTRkxCam1yaUlOd1U0ZjFtazFhamF4OXZKUmV5d1Qybk51NUVQbV9PLXJkS0MtU2huNUViMUxPbGdRa2pzajBxZVE?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1402",
+      "titulo": "Ni FC Barcelona y Real Madrid, Iraola tiene claro el camino con su joya",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.net",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYlJOWDZ3a25pY3U4UnNyMHBXWEFaQUNhb3NFZHVHOFB1UkZIVjZHaVhyNGlPb1dDX3JzXzY3MFNzODhlVW9WenNJYm5VNXVfV19LT2VmcE85QU8yVjVUYkQ1eHVialJORE8wN0h0S0JBODdSeHRLRjdSbUVSTlRWeXU0Rnh3RWo3enBsQ0lCRzktdWdfb0lkWDRJZ1FBZw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1403",
+      "titulo": "El Barcelona espera más goles de Anthony Gordon mientras Flick respalda al delantero para que siga mejorando",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcmcwaVE5Ri04NFlhcEZUTmNTOGM2VDRpdzF1SW9WRnVnaXB0TktDVnQzYldiN2hNdHNralpLdFBCU3VFSkdBcXVFcy1TZjJ1Wnk0ZUdFbEZDU3k5Vm4zekhscVRBS0UtZ2NQUXJIaFlRbW9LM0lPdXpFUkZ3Z1dSZ3d1TnVjcjJBV2wxcXR3Q2tvb1NRd0JRNVhMc1hPZkNWVFppZnp5VjIwQ242UVNKWHo2dnpBOGh3aUs5NVR1OGRhekZxUmo3Z9IBzgFBVV95cUxNZ0hpYkpZNHZBT05teDYwY01MUEVwa1prTGV4XzJJQ3FvTnFYZzVxc1VSSEl3WXVyV2c0eV9NR0lLRHEwaTNxVS1XWXpCNTZya1pscjRTb3BHZWExZ2JxNGhrbFdvbExOLVRMQ0Fkcnd3SkFxZTJELVJHeTQyN3ZscWRJSDlVUkNrRFBBbl9kYVNYTjc0OGhhUDQzNnhBSXZHeFl4ejh0RTVtNHZOZ2g5Y0U5VWJNLXZnUllHa3VPaEh0RE8taEE5SUVDbkU2UQ?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1404",
+      "titulo": "El Real Madrid aumenta su oferta al Manchester United por el fichaje de JJ Gabriel – informes",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTkp4ZE5sZHhjRV8tdnVHRXB0QlFTajZpSVZ1NGRrWlA1ZkI2ZlFBUzhwcTNrNHVTQ21meXREbWtmcGNYT0xiYjlZd0ZfQmFsclI5RW8wTmtFMGpTV1NmUWZJRGY3YzdzeHhCay04dnRqYldEdmtFdS1vU1lydDVvWHJaTHpvSFRBNmlWX2l6ZTlqSG9veXVEYmF6eGE2dUdnckVyX0ZtYkhTTU1tN1VjM1A1bjNQRmZvSHRPc1c5SzVleklDSkNYRdIBzgFBVV95cUxQWlBNUm05R0wtX2JJWlBFak1aRHVVQzQ0dkFEUnRDckxUNWgyaTNhUFk2YU0zWHNSeTN0MnE5Z25ZX0xqaHRlVzg3OWhIRWdSVjVQanBkNGtBcEVKNTdlRV9tcEVmOVpEOGN6VTU3V2JQd0lvdHBCMUhSLU5iRFljRE1OS2w2cTNMd0RkWG9nOHZBODFBZzUwMkdLQ09IRDlZaXQ3dmZ6c2lCb3JUQmkyaW5tOTVfM19CYnY3enVOY2phbHNuZUZraDVqVE1YUQ?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1405",
+      "titulo": "Quién es Ethan Nwaneri, la perla del Arsenal que suena para el Atlético de Madrid",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Esto es Atleti",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONktoOHdENXBpekdKN0J6b0xDM2dWRXlvWWU4dWRHZHRwZ3VsLVBtc25XUUVoalktc0FLQVYxZHotQkV4SlhfXzhXZldxR0VIcWlXaUlWTzhTeFgtOXlZSkFXVGJwcWMyZFpKUjdFTVhKWGI4VFgwamNoM2hwRUoxWmlFNTE4X0hFbEFmUHdKZHFkalVIMGFhMVRpelBlRXRTT3laWlJtR0FwQklM0gGyAUFVX3lxTE1uRWQzMy1xRjVGQTg4MHBvMkxPcHh2WjN5ODExVkhIWDZSSVFia29UNDBaWEttZWs2ZzlYYjZWRlpnN2JpNl9OTHg1MFVUa3RhUURUU1hxMDNrRjBJSTRKeXFlMmxhZ0ZvVTh1Q2dwaFREQ19tRUdTSWMzeG55a0l6b0hpOGxEc0VsaGNkeld3dmlfSExCWW1OREp5OFpPTkdWWklYYmVPLTZuazNhVWs4V1E?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1406",
+      "titulo": "Jugadores del Real Madrid se unen a Jose Mourinho para visitar un hospital infantil – llevaron sonrisas a 2.000 niños",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0JWS29oTDhrYmN4ZWh2RzY5ajFQcl9GOTVLZmVJNVZJalZCZFh6VlV0aExTbFZENVd3MGNwdmNiaGpOVm1zSllYTTFWM0haUWhabHk0dVlzUXJTR2tqZlQ2c3J2Q2hFZE9ZNUNEUHVxQURxRXZpNW15SElyY3phdjdtS28xV2NiOTNUTVh5bURuUUZo0gGaAUFVX3lxTE1NOUplMGdXd1o3TmVEU3UxUW5INldnUlVoQm96b3RONGRKU0ptaFNuNk55MFJrcEFFb0IzbFN0TWVfUmliMXBfWlZTaDY0Q3ktdm1FSGZ6YlFaMkdneWNEX0drRGNUT3F3ZFRxbFpCY2xTU1ZrX3NNeFdSb2VXUDNyaGdhdG1Va1dERlVqN2tNUzNCYlJqY2pmR2c?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1407",
+      "titulo": "¿Qué dijo Mauricio Pochettino sobre los planes de fichajes del Manchester United para el mes de enero?",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeXNUU05KRlhKTm1mQnFubmJENHN4ZEpvel9QV2V0UTItWHlaTE5ILXR4aFFWODhoTzRwNGppSnFmVWpSaFZBeUZtRk1jcDZzLVV6bENRazBVY3ZRUGZZb3liMWtDaTAwWG8yM25CNHItMzNzZEh6MWNsbDhWVklGLTFNN3pqRDIyMUp0azZBalRVbnhfYTQxVA?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1408",
+      "titulo": "Se preparan seis salidas y un mercado XXL: la gran revolución del Manchester United",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNUtuTG96Z0M4aHFTc1I3OEJTbUlaU05XVWNxZmI4eko0S1htZVJxbTZ5bUQtc3JGQlp4TXZTclRlcWhXbzVNYVVzT0ZBaDJpU05lWC1HUklDMTF3WjhLVmdGWXBrUk9JclRRa0lWcmMwTklrU3RyUjYyRE85dzJqYkZCOVVsdDVaRUl2TWtUd1ZWbDBkU3BrYXI2bmcxUTVDMWtKdjF2Y0ZCYTVsbkVjLTZhWHhGQ283aTdzT3hYLW01X3ppaUE?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1409",
+      "titulo": "Pochettino busca atraer estrellas al Manchester United",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "El Periodiquito",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTjRRbU9INjNjcVhsbzNzcTZtcE04UDllSFdUMjVLVk1QNnoxUzFyZk5mRzBVcU12NFltaksyWWY4N3lSb25SR1VTcHNfN1VxamJOZ0pMNXRUZGZrOHBHNzMwVl84VEZJV0lxQUtKMEFVcmxJZjB2aHdvbDVCa1l1VGxqdW9hc2o4bFlqc1U1akd0VjFiUmZ3ckRta3I5Njg?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1410",
+      "titulo": "Xabi respalda a la defensa del Chelsea pese a las críticas",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "Flashscore.es",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQODdxQTdubjJSTjBJNmhudHNTZU5mZGQ2VEs3MGJaUko4UVJta1NfQndJaWVvX0FpUEowdDVzWmF3THNRUVpRRk01SmxXaHJRX3Vqb1dVZ01IOHlaSHVJbDRCejJSbDR5eVZCeVRaVzQ2LVp6eWJzWlN6ZzJybUZWWjhWNlZncGxYUUxpTGhVUEVCdlllVFkyMEZnRmlYSDk4STNNV1dyZnV5QkU4OHlValI4Wm1pVDRzTXZaczFMekVmWHNzbkEtdzVXa1FBa0ZFQ3hjSWdWc2c?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1411",
+      "titulo": "Manchester United: Pochettino se enfrenta a la presión, Rashford se convierte en el centro de atención.",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjNIa280WFBoMnF3MDhpU3dfZlN1UlV1MU9PNjR6MWRLZ0lWdm5LRms2NlJ2a0hkTHh4VDhDQmFOUnBiTEE3M0dPWXNHQ0ctd2x1eFAtUW5VRUtYa3R1eHRkZHM1Zkp4Y3huek5MTkN4SU1aalFDd21DU2xrSmRjd280Wk9iUDZaUXhUQjd0dDU4SldSU0JOU3Zxb0R1czVfSWhtUGtR?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1412",
+      "titulo": "Mikel Arteta: \"El Manchester United no puede descender\".",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xZkg2U1dUU0EwRkNVdEhLWDQtbEZrakZqZ0JKMTcwVWJnRlNlbHRnb2pGX0ZWQnV2eXYzSEw4OEZxT3ZtNDJEcUdKSElSbjRWOWNIN2dFbFd2R0pUaTRaUjFSQmlJY19EZVRrMWt6UmtLZUF5TVE?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1413",
+      "titulo": "Una doble amenaza del Bayern Múnich trastoca el exitoso proyecto del Arsenal",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYVN1ZE5RM0JmTFBhZlByaHEtalVxSVRZTHlfZ0dOSTdiQ084TVdwczVTWXFZSGt2ZFN5Q1dfeU9tN3g2N0JZeUtPNXdubjRpN2FLaVl3RWhzeXdZTVB3QjdCOWhHODhZSjlKYUFjc0Vsb0Y5SGwyTmpOM1pvUGgxYTg1YkxNVEJvS2dNY05idGZmcnV5NXA0N3lNaFF0UHd4cEtfN0VXR0VUZndodll3MlhOTmtpdkxMMERYVmhCZw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1414",
+      "titulo": "Una supercomputadora predice el resultado del partido entre el Manchester United y el Arsenal.",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWlUtbDgydUhrbjZUUmE5bUZWTzRaZ0thUXA4dXYwLWwtWWxHY0Z1TnZ6VHhDdFdIYXF4OXljbk5BSjNtTjczU21XXzFDYmJ4Smt5MHFMTXZWZUllNUtHMlp2NzE5YzJhNlBZUXNUeWtyQkEyVlh4b3FXdjdJWVBNRU5TOXlndVNnRy02NTNXc1UtZw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1415",
+      "titulo": "Se espera que la bella y talentosa doctora reviva al Manchester United.",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGhyN3ZHbXhvTUVESGE5LUVFNTRLVktPX2NMbGdXa3FKVUVCTnNaUUdVemFPcjBFNnFBSU0yajVqa092ODk0c1M5OTd0TGhSREpPUUcxNzcySjR5UTRxNnFRRTVFOGEtVlQ0SWVNYUxaTE1jNGlMWF93YTlCYmt2SDFBcXlLbUotVGF6dERZclNPYVk?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1416",
+      "titulo": "Mauricio Pochettino hace un gran anuncio para el Manchester United",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVlTTUg2clRhcktwSlhWUXJGb1FsOTBEdThuYXhleU15TlNYLU9QQ1NIV1Naa1FtNEFkcWRHTjdNT1FRdFk1dTFPNHlLT2U0WTFfVVhOY0RXbFB3SlV1blVFYTMxQXR2OENfZGNBLVlQT3pybm1fUDh0U3NCM1VIMkZrV2xqTjhfVkZPTUVYS1dTWm1fb1NYRkFuekRZSlJQVXNaVnZ2RFVxOTFWUVE1QS1n?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1417",
+      "titulo": "Mauricio Pochettino quiere tres fichajes en enero, pero el presupuesto del Manchester United no llegaría a los 50 millones de libras",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Lente Desportiva",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNLXd6Z1RWT2lOMi1naXJYSTZiWm10dGZaQVdtUzUzRHNFb09zWjJNMW5PU0xicWFnVVVlRWo2TVp6eGJuSUZWMTlKWWRYZ28wMFJ5SktNQ09fUWVxb0NtWmlwNk1aWEV1S3FKQkVsR1kyQWRrYUM1VmMzRVZtNXlxeXlEV2ROemNkQkc3NE81bjBSQ21PWlZRcUJzc3VsNVBjNUVvcUFjckt2eUxCOU1pQzhwbFBWMHllYTVMVGNyMmV3S2xienotYjdqRHRrckFPSGoyMHJTQXB1N01HUkltUmRXTGl2bVZLc0dDdGFiNXZ0TzlRQkE?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1418",
+      "titulo": "El Manchester United cancela los planes de fiesta navideña mientras el equipo de Pochettino lucha por evitar el descenso",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNDgyNm5FYXNzbWlrVVpfWlFMamJqR0JRczdGYnZRbjFTdDZTbmh6N1g2b2RQSXB2dkFuYkdwZkd6SE9CdE0tNC1tc3lmR1hxelBWM0o1THpEajlya09KT01QZjRiRGVjcnZUakphYl9uZlR1SnhfTzZtQTAwQUxLWjZfNXZIXzJ6MnJxUHFJNmJndEt5R2ZXOUxfdExPdE04V291VWRJNnJscFUteW9hWWlfZ3RjMUk5ckY2aHVmWjBpWW1uMjU1etIBzgFBVV95cUxQelZfMUtLVmw2elZyblJmY1E5bVFEUzhFZDRfcDM0RFNpMnZ4RXk3bGdvQVRlX2MzXzR6U0dJb0YwLU5WU19DRDBkb1VYWkxPbWNMTnFJaUJSRXkydEdmZFlTOTMyS09NaWlHaGhjV3REUExqVXFCME9YUFFjc0hpcUZfRzZWMEdQcTFBNngwMXFSWGFhVzBjQjFsazB1MzZlTWhoUFhnU0RNdHNfdTdjYnY4RFREazAxVm1weVdCcW1XckNiR2pjNk5WMkNEUQ?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1419",
+      "titulo": "Matheus Cunha fue visto entrenando antes del partido contra el Arsenal",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONDBUSDlnU2l2Z2twOXN6V0NSdF8zWURYODRrSFRrZUZ0RFRpQzJHNUFlS05FZWticlZzanJyVlgzLTIxR1VxTEVLck1kaWhGejFVcGl6a1k4ODl2QWhJV0hRWmloVTU2U2c5ajVJM2ZydjRGRUFMczhCWE9oMjlEWmNQS1F4a2lYbUxSaEJYampkam9TbTFVY3ljRXRoY0NnVV8yTFFwT2I4dTlvU2lN0gG0AUFVX3lxTFBZWi1DV2RMY2twSkE4RFRwQXB0QURwR2cxQy1IYjZrQU5HZGZYUUtTVDU0a0lqSFNOazFUMjZfZzVTNkNKS0hhYXV6ckZ2dF80aVVnc190cGptU0VfeGJXWTNLNl9TaDFIZVFtLXMyMnpXR2dzWGNyay1uSWRaOVlxdGF1Q3d3b2ZDeURXUTRtSFk0S3MwajUxQTFyV2t3djhTQ0RpbzZoRGY3ZXJWT3pldXpHOA?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1420",
+      "titulo": "\"Tenemos lo suficiente para competir en la Premier League y la FA Cup\": Xabi Alonso lanza un mensaje claro sobre el mercado de fichajes de enero del Chelsea",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTzlzNk5saGl6NnUwXzE2a1BmX3JuM2ZaTWJWVUxKaGk3NWs5a3plUlZOakM0RnU0ZUdVanFtQzFDT3Azc1VfNGMtUTZ2bzk3UHdhTTFHTTVIMF9jelplX0YzZi1XR0YzaF9KZ3pQeDV0R3lJeU8zdjVtOUxCN0tGTFA5Z2NlcjZFYVk4X2lMNWdKa0dlblJwb0FwSnoxZHpUWklSQThJY2VhczMtcG45MGVQcElyc1Fzd2Jjd3dVaWRhME5VaGlvVNIBzgFBVV95cUxNczdKYkd5dVNvdFZoTzN0UjhTZDl3bU9aU1R2T0NpSHN6ZVBET2sxcEswMHRsTDVhTXJjWENFREI4VFFyLXBwVzIwUmF5ZzB3eDlzMjdYeDFOMmJvSllQM2MxZThEeW5nWDJfRDctVFFNV21pQ2lfTFdTR1dlRmsxYlhoaTlBMmtRYkZtRlZXWGk0T0lxS0FDSnQ1dGlLZEdHS0x5Rk5GQUkwemQ1OXlIdm43cjRfLTRQTGJtaE9uUlkxbms4NjY1QnhxUW4yZw?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1421",
+      "titulo": "Al Nassr no aceptará una cesión por Mohamed Simakan, aún no ha recibido una oferta formal del Manchester United – Fabrizio Romano",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSENRajFGcXpGVUtqQ2Z4YkU0RFFkc2NrX2R6V2RKWkxkX1RaZzBBNklUdTRnTF9IbWVsMFlaOGdtTmN4a0xnVTdhaGY2Z1dXYlhjejEtZnVNdEp5RThCN3VtSTk1RGxDUFBXMGhfTkRTc1JvblF2b05Ob01kZ0FjUXNFUDNvOFlNMjF2SmNyV2V3ejBaNGdvN2V5d004dFlxMm9oRloyX24tamN2aTZhWms4V2hfWFJ4LTA4bVh0MTgxM09ZcGd30gHMAUFVX3lxTFBENEN6VWRHOG9DR0RkZlhWc1lxMWY0N2RoSmJhTjExa2JFUDVBUWJVTVM1TmVtdGVoLW4zWlFfeUlnQy15ZGZuOU03dW02SzNyWkx4N01zMXozdGJlZ3EtX1AxRWFVb2tTSWxqR3R6Y0xQT0htQU9oZHRHS2w2bnoyOXZFTkJSVEZpa1o4ZDJpMTJXV29QRy1zMWtFVjItcTY2TWpKNy1OQ3UyVHV3VU5TVF9xeHBDRmpZXzFoRnBtMFhULV9aVGh6RFZBNg?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1422",
+      "titulo": "5 nuevos candidatos para el ataque del Arsenal",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.net",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcnMyZ29VclB3ZTJUclVRT1NhMDRnMGhwMFZWUE5pS05BN3MxOTZxamZOUUxfTk51aHhrcUdlYkdnX3NWdTNwdVoxVDNkcnp6MHRfdWpzR3hOMy1FVlhld2pGaTk3b2JHeVNaZU1tdlhpUXdoU0NrNzdPT292dDBrWDBJd1oxRVE5YUE?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1423",
+      "titulo": "11 Cristianos Ronaldos vs 11 Lioneles Messis: Seis estrellas de la Premier League respondieron, y el resultado ni siquiera estuvo reñido",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXNLUllmLUJzOGdkYTRRaDdXVThyamlVdVVRYTRMZnZfQUV6S3lnQlh0Zld4VUxQOVY5aHh4N3RVTWlzaVU5S1N1SVc2WmFPOXNzMlNvNHdXTE9XN1RXdEVOdDB0V21HNHdJcndsb3lCWC1ZUzdVNUEzZWVSTDA3WV9TeFJ5UzQ5WnlBbGsteXlYUk3SAZgBQVVfeXFMTUFlQXFlOXFNZWR3T2lCdkxoMVg3TG52cnhZanI1TWI4SWxQUG1rSExONWFCejRnUGJWeFFtclVfckNwbTc1X3NVM1RmbGlDUUlYc1VjRkppczRjb1VTLVN2bmRfX2JZMHdvMmhsSVdDaFIzNTIxRVNhODJDRkhRNDhiVmhydlB5ZW9DV0hoQzNiOW1lVk5HdFo?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1424",
+      "titulo": "El Manchester United descarta el fichaje en enero del defensa del Real Madrid Raúl Asencio tras su recaída — informe",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRnNtU3R4emNzb3R5REJsSmNIamlaQnJLd3l4RDZSOHZIMFhJTUd0LXN1RWFEaVdaVHpDcnVTUS04RHJlRV95aVVKckpqQmRJSFlmVlNOcWdEN1ZmaDh2WEswOXluRXlQbExrNjNrSlhnQk9ZSDh3Y0VQVWNLZkVEN1hkS1NNYTZhT2JTUVpvMlJGOFF1OHYzaWpOQzNfR3ZhSFBaQndTc3NhUlRZQWN3dE5OWlJua3p2LTgyRzZOMUpQZUEyUk9qZtIBzgFBVV95cUxOUm94ek00M1lBYUxpZTdOTlB6MXVRUC1yQXc3cTh1RkFhWVpzd1RscTl2YVRpLUxEdU9zRlVYTVVXUnkzTXRsWTRkZm1JV2xlM0U1SE01NjNrdWVpM19qQ21mYjcxcmtIc1VLNlp1UjB0ZzBHVTF6T1Q5bWd1aWZLdjlLbFlYMUZjQWhOVktjaEJGcnNKcVFBMGJVU1hqUWVqMkpDcDk2WmtNM0lxVFRKcE5rX0w2bDZOQ1QwNGc3RGxybUE2OFJfaEJ5ZTBDdw?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1425",
+      "titulo": "Deco vigila a 3 cracks de la Premier",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.net",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT0w0TnpmNnhMb1NtUkdGUXNPX1U1N2gydFhOM21GMUh0OGVQSTYyTTZDSDVTX2JUZjdhUHl5bjhIbDkxcmRIWTktX1BGcGNTZjk2V1hkWUFKempOWVQxRDVoUWQ2MFpZM2VQNHdwR09sNzVkOUFNYnhQV2I3ZHczTk53?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1426",
+      "titulo": "Homenaje clásico: John Terry revive la nostalgia de Ruud Gullit en el almuerzo navideño del Chelsea en Cobham",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOTdoS0FWYzJQcmJjRDVSNjhfbWFmdWFmY0hYR0RQZzRMMHlnQ1llZDVCLS1XU2RMSWdpczFfU1lROExrUEptbHFsTlE5Z0Jac04xN09mVm8tOTNjZWxfc1VXM2cxUkVpSTlaOUZZS1B3dlBnZ1dGUVpTcHNieFFMYlo5QncwaVhYelM0cEZZSlp5R3pf0gGaAUFVX3lxTE1DcHRWNFY4U0JFQURFWTF2UmZjTG9Mb2lpbkxyRy11a3kwVlVPVnpVZnEtODRDS2lyRGdqb3d0M1Q5Vi1scmViS2ptb19pTHFhSmtJdjJkeWVLZ2ZKSFV5LU90MTRsVjRYRVF0NFhQamp5dkpURE1CTHRWclRYQlBkQkpwcEVVSjhLZ0lrVHNBTHJyMUZPX1p4eWc?oc=5",
+          "fecha": "2026-12-17",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1427",
+      "titulo": "El central tapado que se cuela en los planes del Barcelona",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.net",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNi1wZ2dLaG1wbTJ1RUpYMjdnS2M1dWw4NjJrekRTWDY2b000amVBcUp0VFVMTlFnLTVsNktzQVczUy1yNFJXQkhZMEE5RnhTV3EyQ3NsWlI4VlBBVUVvYVl1Z3lIaDVjMGZlR0l1d3BlN3ZEc3lFQW5Vam5KLUREcUowblcxdmRYQjZSZWZn?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1428",
+      "titulo": "El Real Madrid espía en directo a un jugador del Porto",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.net",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcWZ4NE9hUDJHZU4wQ1RqQzE3blBQWm5nRWJqVFlDS2ZQcnM3bFhUZ0tmMTAwUTN5RFl3TGFVNTFhUGRrb29MMWxVQ0ZGaUswbVNtaHJOc1hvVTdDN2FKckwwMkJ4TDZIcG0yZS1SeUN3bjJLRHpLRDJvUjRWM1AxYWNpTmNteDBTS3I1OGtOTEg?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1429",
+      "titulo": "Pochettino quiere fichar a estos cinco jugadores para salvar al Manchester United",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Zamin.uz",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnphUW9HeEE3d21nTktUc1FyOFVOaDBHcmlBZWlrV2hpYWNGaDVUdmVoSWtOczU1T0lrRGxqMW9VdVFQWkdXWnk0MGwtNW9QZFN2UnluOThobGYtVTRraFlVZnBVRkZsakU5QTVVNFdUV0RpanNaRnhGa3VvY1NDdllXUGs3a3pkSHRwcS0yQy1nMXJ5X2xudHZncWxfZ05EV1d2X0xSOXNBUXVsYnhwc1J3dWFsTmFXMmRrbDZPOA?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1430",
+      "titulo": "El Bayern Múnich podría fijarse en la estrella del Arsenal Kai Havertz por una razón clave",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMERhaGIyeENmcFBwY3pLTllYMmtySE5tTFhYdlJ0T2phMzlVQkNnby1zcVE1cXhXSE5uUm1oTFFQT01LVy1hX0liSjRMTEh5SDhacl9NQmMtU29Sc0xTemlmdzBES1RaX1FxU3dNVVdNcm1jZVFVb2JGdVZWd25WMGk2ZnBjVWxvWk50QXcwM181Wk5OMUl3NjgydWFQUU5wNHJndkJ1Qk1idkI2cmltdjJkZmd2a1VwU2JuczdHQU9QczlOcERsU9IBzgFBVV95cUxOX1pXQWd5TXZSWnB5aUhBSWMwVTVhbWlrOEJQYnZLdERZV0JHRldSUjVLRENCdU9ycmVJWVNOOVlfMnpydjVaT2FDa0NlMVNwcWgxZlVFS3ZmYVhmNlp6bkJJOTVNNmtsWm1LOEtadEJFWllZRFNWRm1KTVFvdHRoQWdIMGYzZE5XVmJFWHZJMl8yU3MtMTUyN2wwdHB1SjlGcTlMTHpHT3doYjhWdnhLckZRTlFDNVFrZnBHTXlLUXRXaE5GQUQxOW1mYzlldw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1431",
+      "titulo": "El Barcelona lanza ultimátum a Alejandro Balde, vinculado a una salida, ante el interés de Milan y Liverpool – informes",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYjVDbTF6OGxnMXN4LTNJdkdFRHUydFgySzVGSnQ1b3AxZkU5SVR0Ykc5X25STUZHVlNvTTVPOGk3NDlRYnBCX0hDbXY5VVdmYnNnQlhHVF90Q1Rvd2NtSXhvRTlXSGtxVVE0WTNTMGVadHpxT2p1bWlCWlptcG10bFN1VXlvWTE1emdyazRDVTJKU0h0UllUcmQ3R0pIUGJ2dXJJc0hzd2hsTXBRalMydjA5V2JUbWJXOGo4Rm1FYjY2eDR6TjRJ0gHMAUFVX3lxTFBYYUhwdjJrVlZSbU5Cb3BCR3V1N2ViMEhqTzNJQWFIVVMwaHZrdnVLRmFGNnRDc0p3Z2twM29Xdmh1M1praFA1Rm8wUjVLT2lwRk0wZ04xbTEwTlZOTzc5SUk5ZlFJV1NORDlxQnctTGpZcU1HTzJmTU13YmRIaVJ5cHZwbW5DbGRSdXNIU3VwaWRJeC1abkZwUEhuMV9kaTlSdWd5cUJPTFVTNnNWMmlNV1ZkV09JMmtGY19CTFRWYkNoNkppZkJ2RUszbQ?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1432",
+      "titulo": "La gran petición de Rúben Amorim al AC Milan",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalk2ZVlDeFdlUW1SaWtFVTVobldUeDA0Xy1tdkJDQ1pud0NLR21hMXZ1by1VYUtrUjI2VnJzZENqaUJySmkxbUdBb2hzR21KcHFpeWphV3JTb0kxeE5SS1FWMGNrRElfWFRWVFFiQUVIbWJJNllEWU5QSDREN0JUSVlQaDNZQnRCdV9rQUt4YmxSSm5L?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1433",
+      "titulo": "Inter Miami fichajes y rumores 2027: altas, bajas y renovaciones",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Deportes TVC",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFc3bGRwQTRHZGp6T0ZwejR2ZURHZFpMN3VYRkxNNUkyMFRzMmxxXzE4dzIzc3ExS1RwbHBBak9zR01nSmlidERfbTVCdy02dGVxS2hFNUxZaDlwdC1aMUVPcVFwZ19KZDk4Y2E1RVpWaEdYTzM2bmswSVF1d09udlA0VC10TGpXcXJ5ODlETlZ0SE1SRFdYa2hRbDYzeTgwMVFBOVg3WHdFVVFVQmd6WXdSQzJvOTlPSkJYMw?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1434",
+      "titulo": "Tiago Gabriel, en el radar del Napoli: el Inter también acecha",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLVNXNUM1bzJqcEVZV1RXVEpmZGpjU0twVlF6MUlEN3FxT1JCMGZXSVdYN3djNEtCanY4Tjcxbkt3eFNHb0JLbVFOV1V5Q1kyS3pQcy1kNVBjYURBVkw0WFZCTmlMSi02VHJPay1ORUZvYWRBazduY3YxWjNIM0ZMckd3eHFyYXBnZngxVENGWDFneDlfNUlQcFlPM3hNa3pONnB0QTJWb2k?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1435",
+      "titulo": "Milan desafía la postura de Mourinho y mantiene su interés por Endrick",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "La Revista Peninsular",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0hHdVRxcEJWUTNEU0ZLUmNSbnhmSEFOUmhjRUJLdEFDNGNISXp0ckJzd0hxU29NMUtuM25rRUNKU1Z1ZjJCWjdPbnhVN25LRVhCel93bDJsZ2o2UjRMTnFSZm5Yb0FNQjBvY3IxS3ZnN0RFeHBQbFhNOVdFOEY3NThmaXVaQ1NqakJNYUV0bnZZSXRKamQ5bmZmeFFNV0V0VWtfUlZyRzNKOHM4NmFfakl5SXQ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1436",
+      "titulo": "El Milan busca fichar al brasileño Endrick ante su posible salida del Real Madrid",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Diario El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmJBWURFdmp0MUlJTnZwamV6NHdtak1oOGlzRXFXcG9GLXVDYWVKZ2ZaSHFmN002WXFJRkxVbDRraW5SdjlWZjRUZHhaVDFLcURzX1hfV2RkX3VRbGJKY0pVZ1dMYjVtbE9uN254dktOZm5jSl9qRVRfdS1obGZTcXo3YjZmNEJJOVpqZ3JNMlNnMTB6eTNWRlplb2hZSGdBbzZiWUx1WU4wMDZfeXB1WXEyQzZMR2fSAcIBQVVfeXFMTWxRdWNLZmZoWmF6RUdvbURPTmhZXzZpQTdZbnAyeVFTZkJha0VCT285elhhcnM2TlJpY21ZbXd2c0l4ajAwTjNldUZ0SlQ1TXptMWItbmNVeFo4cFJpREl2N3hIc1VSdWdnNXI2RC01bWo4bkQzVEZfOG5SbkpvSlA0SkRhTERaNHNuOG9YenBKMTFySTBMYXRxNjlnT1ZOQ3l6REhFNkt1QzhrSUdKTkU5cG8wZ2FNWkhNNHpCS0cyZ0E?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1437",
+      "titulo": "André Luiz, cerca del Napoli por algo más de 10 millones",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT1MwdVJsYkdtS1ppUG41cEc4MTdwclAzTmQ1NjU2b19WLUJuX3hMMGpCbWF0ZkdFR1BLcURxSnNXNGg3U045aTRjVkVxcXZUNUhXNkxfeTZzNWJ4Z0lZSEhOXzg0R3JkSFR1YS1EU3dxN2lZUmR4WFlnNHgzUjRkSVpJcGFHaXl1Qi1jZGdqUVkwYjd3bEROVGJaWFlxRF9rNlE?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1438",
+      "titulo": "Girelli y Bonansea quieren volver a la Serie A en enero",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQXBMUk1CN3psdC1BUzlKMjE0TkxaSUtHSGhDMUlkNTViYVl1TTREemVTenNjRmRWTGQxY2hpR0p3Zm5SSlc4V2tDRWluZXB3VW1Nd0tURVVKZHBtNTNPY05ud3ZBWGxyYzA5MGJUaE1JdGg1UllKMHlEU3JXanplUjREZWpuSUR1SXQ0aGJ1TjkzNHU3VjhUZ1RCQjY4SDNEc2c?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1439",
+      "titulo": "Thorstvedt, acuerdo de principio con el Napoli hasta 2030",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPckRjbGpReDlUTWxUaEtITlJqSm5MdGlPeFFGSWNpMkFkU1NsRmF2aTNiM1BKcmRBNU9KV2EzeHR6a0p2R25JMFppVmZNSkI3c0RJc2dKUzc3Z3pqMUJNMDdOYVEtdHZRWVNZZktZcEJfUTlvTnZzWHpFempxNVpXakZyaC1nbmJQSXJCOC1pdkRoMlRIZ3lraHpEY2JVYTM0Q2tn?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1440",
+      "titulo": "Endrick, con acuerdo verbal con el Milan por unos 80 millones",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORjF1Rk1neE9OaWZDeGJuMTdFanR1VmpiUXFtVXR3VTNzYjNJYWtfUXNiWDU4XzhRU1h4dDFlUnB1YnNmWURWQjZpbGJndXkyd2FvME5VSkhGczY2NUNFSTJMeW40aUItT2U4N18taEhQODVGa2dBNXN2STJaRjJHUEF0eWt5X1ByRGVtTUNGa2hKN2lfY3BKTG5MamhkRmRNdlhsUXRVNzE?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1441",
+      "titulo": "Kessié vuelve al Atalanta tras decir no a la Juventus",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZXNsS1JBOXdmdGRNUFVBZjc1MlBDVWRhbjBUN0VGUjRCb1NYSDYySUJrZ183djBCRXlCelRHT2dva2FSVTZaYW9RNW5iMWZRd180b0dCVzFDT2U2amRxRjE1d2RBRXJHaGVVMWZDdEpYdmh6TVctbUp6bEVkWlZxdTNqZlRialNnSGpNa0hCSkNDSDl1TWtic3pMaHRDeEE?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1442",
+      "titulo": "Jashari quiere jugar más: el Milan escuchará ofertas desde el verano",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYm5SdU1kcEZjMzFrTXp4VFFZd24wMlZ4bTNtQ1FIbTlPcmpoMnQ4MkxkSWxZblhuc1hRTXJDdTFOWVdRZ2ZKRW9zYmZrUWVNZkVQTm1OZEY4Z012MVhLeXBYZFFIRDdWUDFjVEVBNHN3VFVzRVhpbk9ZVXJ6R3BlVC1Wb1pkdm5nc2xiQUpJcWlsckxLTmplMlc3Z1B1NW9NNmVXUU0xclY?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1443",
+      "titulo": "Dele-Bashiru, problema en el tendón y la Lazio hará pruebas",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbzA4NkZlTXpGZGNUakVDSVoxTG1mT3dnUWhlTzlIWmQzejdrNmxUZUZBZ2hQaGdWV0NubVU5V1VUaVk1SXFhZWdMOVVZNXFKNjEzZE5RNlJ2N251ekl6b3J3SkhYdmlUbkpyMnE2ZU1KWE9Sc0pqbzlPNVh2UFpGVi1uS1ZFcU1FQVpFRUh2SEZZWDI3THVYeTh0anVKaWZ5NVAyQVlR?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1444",
+      "titulo": "André, a un paso del Napoli: visitas médicas tras Navidad",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMzFNNTcxRzR0MXBJelhqVFJyXzBYU0dyZ1prODdBUHlWNkx4MWx0bkNtTW1fOGdsaFdZdHB2ZW5EQUxib0hXV2VZQWEtRGZxbWVGTDU4bkNYbkZYcVJ1QTl5ME5UakVBX2puRjFpV1FTYkZEX3FCMU5QSnhUamZYZVBHQ3JJZ0dYbDNacjBQdUtsRTVzM2lCeW1BclA5MjNFVFE?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1445",
+      "titulo": "Alexander Sorloth, a la Juventus: el Atlético aceptaría 25 millones",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlg4V1VYdG85bjhPOHliQ2VrdlpCYjBtYTk0bEpDcENiYXpoWUlxRHpxd0ZVS25PRmFFV0VHcnFQclVwMTlWbm9JQ3pNV2Y5VmF1YjM1SzFTejFKN09iX01STl80NFFlbDhSU1N0MEYzM1VKN2ZQejBLUXR2anlfc0t2bk9PUFFUVGt3bUdOeUh6cHc4SW1MR3lmNjJ3VE9NU1RiUXRtcGc?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1446",
+      "titulo": "Mateo Kovacic, pronto fuera del City: el Milan se adelanta",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekFYZTgzeTloSXQ2a24yaEFrY3E1eklEQ2ppclFQTThKUWd5WFpEb0ctQUpfWHQ3LVlicVkyN1ZVSjlhNEoxdnpXT2tTQW52Ym02aXpjLWhSWmtueGJ3YXBaTDVJUmVjOFRwczZkZGNjSGFTU1dMc1EyTGRiN1JOZXhuOWRpVndrODN6aDMtaTdZeTIxSlYybThmdFVSOTlTRU9N?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1447",
+      "titulo": "Juventus: Mendes ofrece a Balogun en cesión con opción de compra",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd2V2bmpWSTM4ZWtRdE9YYTJ6TlFweG9VbGYzcV9zVjFwLUE2MG83TkRDck11SXhFMEM5ekt5WGY3SHJvUlMweVIyN1RmSjdKdVhCMG5zeTB1ZUdMOFRZQUVfaDFZMnkxS0xzUlI3Mkt6dTNZVWJrOUtBaDQtQk5yZWZpT05Ec2dVM1FkRVA0b0xxX2VKOW96WHFvSDVMQ05scjBKek5FVGI?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1448",
+      "titulo": "El Milan está dispuesto a pagar 80 millones de euros por Endrick tras acuerdo verbal — informes",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX1JFRlBHRnZ0dGdUTlZqaXpteF9mVlhSOHhhSWJNMmotR0x3dUl0dlJqTGdzR2FzakRtSXNLbVFQYzFYdkpqWkpVU2daekpWeWk2bmVQQVdCWXpFdGVkNkYycGpyV092WE51MldFcmFfd2NtcU9zNkJ1T0ZuZUVsTDJZNFZBbC1vMEhMVEw0LXV1UnY3OWxHdnZSMjM4WWZLNl9ER1NmZEhCSVlfWFhFVEJEcVVLOHVzR0Q5MzNpa3ZHNWU5ZGR6Y9IBzgFBVV95cUxQUmt0WllLQmJJdFZKTVFvVHhlYzI1VUdSODlGR1MyM3hzWWFFUEZ0aDJuZkhpZk10RUZuWGlzRm5sek1QdklpWHduakFmVklNbDU3SU5CcVRPNW5Eb0Z1Y2lYbUgxb0ZxTUxiVVdRdVZJR0dNX3NZV3JiV1ZhOG1sTThLcXI0eGwwZXV1MzlxbElrdnBqdnQxcXFSTFNsQnlmNkxWcmhhT1NNQV9rbG5faE1MVW9mZmdaQmpaYTdoUTlHcHNaUTRYTmF4Ym1sZw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1449",
+      "titulo": "El Inter estudia vender a Luis Henrique en enero",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "YSscores",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZU9QeHRsWHhfTTFLMldCbGFYOVJGeXhtUGdVR1ZJcmdXNkVuaGZzWUxYVTI0bVk3M3ZPaWRnWlNES1dRaWo5cU1IYVV0MlJtRnRvOVdXMUM3eTl1Q1JhaUNSU3Q0MlE3QVFTdkdqUzhSYk1vSDFseW00SUpPakt2QWp2a0NTLVBxd1JOY1hHcjBkc3Bf?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1450",
+      "titulo": "Mascherano es ofrecido al Napoli como posible reemplazo de Allegri – informes",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWHk0ZHNub0dwRmdkVDRyd3RJajY3WWJHaG5jXzJoZlhWZVVmLTNvelYtNi1MR19sbHEyeF9iWEVSQkhHaDNxWDE3a3AwOUJRcGdvd0tKWW4wVkkxTHBoaWE3TVNOd3lSQmVReGNrc0gxQ1dXLVprNDMwTGg2a3hGYi1PcVFSQlV1cmRQOU95TFNFcnZtQlQ1RUFkOTNOb1ZlS2YzZl9GS3U5eGw3blM4SGVGbEhKd9IBuwFBVV95cUxQVHpJVG1tQ2QxWVRrYk1ibkdOSTBIV3lNNTlfMUdMMHdHOHBnbEc1Q0V1cW9jaEowbVJhRnFVZ1EwZWR3UXl6Yks2MlBGWGhrQUEtQ0hSSTNibW11bmwxNnlwc2FzS0l0M2Mtdm5KdC04cFplNHFyMWNIRzl2WWJsZ1phb1UxNFZScURnWUFrREdIQngyU0VWYUhMM2xGbzY2dkpQbnBQMVRUZFRhV0g0Qlp0Q1puejNPd05R?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1451",
+      "titulo": "\"No creo que sea ético\": Mourinho critica al Milan por su interés en Endrick",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnFWU0hEam1peUhIRnZzNDhkcmU5aWRkd2I0bWFObmc3WXRkUkRnNmI2WXF6NHRiamJyaDFUenJSb1pzamFhLWQzMEhjUzJuaUZGYUFOSlctb0hlYjJDSVVRM2ZyQVhBYVFWVG1tdkNPckJJdXl2eWNxbDI4ZVBaY19OeFNPUi1LT2t3UzNVaURsai1UbWpZUW5EYUNGZ3pwSEJCSllJMU5ROFpqSlpfTXV3WdIBuAFBVV95cUxPU2hKd3RmQndaVWNxOWxzYktReVczSWt3SlhpeXNGNE03dTJtSTFXRWRJTnVBTVNSRXoxeVFyZWVrTUtyTDBzT0pVV1F3NEtueU9CY19qQXJjUkx2RG5SdXZyT18zcUE2VENCS0NBelktNThnUnhJWkcwWHR3QTFsTUY1bUFTTGRsQ0ltbkVJcW5xTlFoUWpEM0ZzMFJ0MmVnZGJyUFFneEM0U25HbmJvSmR1Z0I2ZUVI?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1452",
+      "titulo": "\"Lo que tenga que pasar, pasará\": Balde habla sobre su futuro en el Barcelona ante el interés",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbENCTFVuNzlYLUtjS3ZmZ2lGU0RjYy16MHdPU1BJRWhGYlhEc05iZjdERElnMmEzY2Y5cG1GT0F1MTFxUFB0SnVlUGxTUkdCb1JRY3J6UlRuTTNIYXFZTXczc0tOQ21yOUV2NDJMb0dvMk1XUkdfNWV5Vm90LWV3WkFmQzZWZTNpeGVRX3BSY0lNS0NYTW5uTnFiOEhQVUdZek1EdEtDVGpQWGZtdGktQk5YQmJNU3JGZHFKWVBOaHRTMVVKZlJTRtIBzgFBVV95cUxPM0tZcDFPTElvdnFwVkFUS3lNSzNaOWJRbnNkMHBsSHJ6TjRnSzBva0pDZVkxZ3NxQWVJLXFfOXEybWJKV2ZhSWpETi1oVlBfMW5TaU1oa196THZTaXRscVo5WUZZemlJRUV6ZjhMN21TVUJ3NFpaQTRMclVwZWc1NEpMM1VKaWlfM1Nob2psbC00dzVuN3YtbGxfcWYxa2t2TTBJQ09QcDA2V3NjUnlGRUNmaGRzZXhYMUZIR1ZPUUctS082WjZQV0hlNEVmdw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1453",
+      "titulo": "El Milan estudia una oferta de 60-80 millones de euros por la estrella del Real Madrid que quiere marcharse, Endrick, con una opción de recompra de 100 millones de euros – informes",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcVd5VlBIZUViWG5OQVBSMkFEaElpMUVmcDJKbHRtSU1GX2ZGSE1nVmJwQWJOOEE1Yk5jWGp1TnJGRktiQmowc3FsYmZGUnJqZjhyMUp1TUJBZ2dsalM5QVJtT283RFhrNURyaEVIbWF5WGd4bTF4MDg2T3B0b0VlS0NWZ3ZHTWR4MWUwS2t4b0Z2RjYzeWV5NVlfbEhYcnJEWHg3dk9jazhEb01Bb1RRVUdEaGxGRkwxOW53SVZ1QnhaSWd6WC1tUtIBzgFBVV95cUxQZHpNdkFXc0lkbkFua09kYTJSQUplaGdLVjlfSFk0YTlJcW9GbDBRU3RzMXdWR3JNb3lfdmFEalE5OUR4VVAtenllNDNDbE1DRkVaR19SaUV4Y1ZnTkRlUVJzMFlhbE42dWMybzRwNXB0dDRtRXl0eUQtMGcxbXdMa1hSVFU0R2VERzRsT0xTNHF4eVN0ZWZ1cGc2Rm1wUEg1TmhPaVo4NGFXb2dMSGktSV9BZ0tHUmVuU3Jsd1BQVUQ0R3N0WmFWdkEtMnNSUQ?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1454",
+      "titulo": "El Atlético de Madrid pone el ojo en la última joya de River Plate",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Esto es Atleti",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeXpGd2g5ZUt6X3ZrSjllcUlWMlNDalJINXlrSXdrekdkTHA4TThSS19pMlg1Y3p6Z1JrbmtMMS15S3pJdF81R2VvNncxeFl6T0ppa0Jqa2RXNERLcW1yQVppcTVUd0JiYVBmUlhkMnVOM0FVWkZROG5RWEkzdk0zYzhzRUo2UUduUHVJOGNOdU5VT0llcXBPNWRjdlFhdlpMRFF4ZVNB0gGrAUFVX3lxTE0zQW5Ib2lDWXdmNmsyaE5jZEVQamhubzU3ZUwxcU5JN2VYWnNfZ3ctcTZnX2xIOVBNT3lJTnM5SHVsblpCZ2VSSTI3MTByeVZGcnFLN1JZcXh6YkN1LUFuX0p0UkhCQXlURVdRYTBxbE55S0hNMTFIaUdoVTRPNWVpRS1raWNIVVJ0OFNoVnpxYXFwOWJzWHJYdmJOVEFtbVpkVXl2NVFFX05fVQ?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1455",
+      "titulo": "El Bayern Múnich hace un anuncio para el mercado",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWEZCOERiTk52SDlibkxnUU1uNFJRSElpclRoY25GVUZDN2pOaGFKekFzMkNjZGNnMWRaMlBPWm1vMEFNX2pjOC14SXdhUzdXSW9SVDNLaXA5SFNablhYOFoyMGtRcmpNLXhnSjh6RW81bm1DS0pmYVNGNGotR1hTRVRIWE1qYjBEUXhWVHJwMTNWMWU2SlMwUnFR?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1456",
+      "titulo": "Lewandowski, «siempre bienvenido» en el Bayern según Dreesen",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWlQY1lIajhZbXRrd0NHQ2hqbXpkX0V6MF9YN1Rnc094bDNFWU5PRDF5eHVNT2ZpR3dDckY3bW1QNnFzMWZDa0dCLVdTNmpSb1pCaEphQ2ZLYnE2WTVoSEwtemxIMllWckZnUnVNMTVnWGlBWmhJN1JFN1Y2WC1IYlM1Q1BNbXkwS2dkTXJLOWp5V29COGhJdm5oeXR1LXZHRTlFYQ?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1457",
+      "titulo": "Fichaje confirmado: Borussia Dortmund firma a Waldemar Anton.",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "OneFootball",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lQzNlRW04c1ZZTG0xN3R3N3NRUVNlOU5mdG1iYzBXcFViUHhpN3NhZTlpa3FvTVVjZ0JveG0yZjgwVEZXUVd3LXBnVVNpbHF4eVhteTFzaw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1458",
+      "titulo": "Bayern Múnich busca fichar a Rio Ngumoha del Liverpool por 70 millones",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "areacucuta.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzBYU3owVm5nSkVGNUV3Qk00TlhNWEZEeU9vRHQ2WEpwWUUxLWhnVmIzOEN4V2k1LUtFUGRZZFdyTHpZU0dBWEtBX3RRTng0bmJ0X2t4TEdlaTBEemgySkQ4YWN0SC1wc1dOMU9uUUhRa3F5UWIta3BfY0EwdGI3eHNIMGJIQzBWOTZCbFF0LWVVQnpaS04wRlNmTQ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1459",
+      "titulo": "Dreesen cierra la puerta a fichajes en enero en el Bayern",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEszQmVlSnJqclVFcXZPVXQ0SFF3dm42Qy1WdnlpUGlRdVNhNzkyVk1Hd1NqdVdCdlVQaVJVX2Qwd3NBaUdJa0w2UG1DTFZXTGhEYlduaVVsbGg2R3JyWlJqeWZSS21vcTJxanlwZUMzSkZZWGlIdTlFbllyYjBmZS1UdmNfZ0JUbTRiSml2WU01NE9sNk5YdXFGc1Y0bkpMQmowbA?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1460",
+      "titulo": "Malik Jakupović en Dortmund: precio frena el fichaje",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbkNhNm16Tk1YX0ZPaFhXVzN2RGxreERncGx5b0QxYmF1T3hwZHZGYU4xRU1tajlRVDdQeEZSVGNVS0dRSUZVN04yYzFQQVNTdzBZX2NVTVJOWWYycDB0ZHZpZHhsa1hIS0VORFBIS0szWVZmdWlFQ3BDbmlqSVZmMUxFSFVvV1VGcTVSOUE2aUdWT3BkWHpBTlZsbTJ5alNFVW9sZGE4LThORlRLUU8tTjlnNXpuUEYxbmZR?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1461",
+      "titulo": "El PSG ya tiene un objetivo de 100 millones de euros para el 2027",
+      "competicion": "Ligue 1",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeUdfNE1UbDNIeUoySUFLbG5RX3o0cHlLUXFsUUxRRm9fbmFSRHlhU093a1YxVmlOQUNRbGdMUnFFa2ZIVGlkcW1uclNOeGN3ZVdYV2wyWWh0VktZSFJCWFdiakR4UnRKS0ZxT1ZGOTF3VHJ3OWlmT0dLa0Rlc3plUzN3TkU1Z2tOekdjQUFWcHNjZWJScTNSODZoOHlSbl85eWNvMGdyY1JDblJvOGJCUw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1462",
+      "titulo": "El PSG avanza en las renovaciones de Dembélé y Kvaratskhelia",
+      "competicion": "Ligue 1",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd0dCU3R5OVpmUC1lRkZoUWRIVXplbmZnWmNvUmcyRWlJYTdHdlNVdkxFWk45RWl6S3B4N3JFSmItcVlnUmR4UHA2YnZSWUVYd01sMTZuVDAzcFlad25lbU5lN3c0cTQ1M2t1Ti05Y0JDLS1HTXRyS1daWWVJaXcyX2JjazlLaDB3ZHZ4NDRfbDdyU2c3cHdiLUZ2NFBIYlA2TWcxX2Z3cVo?oc=5",
+          "fecha": "2026-12-17",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1463",
+      "titulo": "Bayern Múnich quiere repetir el fichaje de Luis Díaz para su relevo",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "MARCA",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUZNcEktMVBpVG5wSjM1MnlwbTI3NWphOGI1R3M0QW9ySFVoa2EwRmtZbS05cjZRZXhMenItUFg4Y2JTTjZSNjZlVl9wRWl4TlVuTHVfYkZEc1d6YTdjWHQycW5uU0hwcFBZOTJHZ3pkSFRhYWdhb1YwZzc4TVpLb3Vxd1p3Yl9FZkVOWFh5WnR6OERYU3lJak530gGaAUFVX3lxTE9fMkYzcFVIbVZnZm05QTE4ek44QW5fSTlkWGJhZGpCRUdpS0VzekJicmI5MkdTcmVEMGNJNTNFVG4xdlhlUkhxTzN2RVozZG5XdGRNWlM5SGVGVnp2bVNYeU9wdGNMbW1HZ3VWREMzWlJfM01lTmhKNW5ZS0lXaG96QzNpbDJTVnMteHkzRVZ6ZURaU0UxMmxlY3c?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1464",
+      "titulo": "¿Dejará el Bayern de Múnich este invierno? Se frena por ahora el meteórico ascenso de un favorito de Kompany",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRlZaeUd1ZGhxWERZSDJPNzg5d0JCWXNjeEh0TzFnVFhKYjIwTFQ4UFdTUWlKWU1VS1dqRVh5VU5Tdm5KNld5d1BLNC1WRC1OSllnVFEtU1ZkVW5ySHhRcUtZSXJfa2xKUWJFUUZxakpvM1diNVJrNndLVzlYUTRGVzJxZ294c1pPa1hvNE5PVnV6Q1VMMTlDWFBLQmxKaWJhRWdBTTlOZ1RHdS1yTXBiZ3dJRnpkT2t1UFYtTmR5M0tZejVFMzFwZXBQN0d2WUtUdHNWODRxSG00X09aWHpTT1V1WkZJdW9FemYxbzVsVWU?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1465",
+      "titulo": "RB Leipzig-Borussia Dortmund: el Dortmund llega con seis bajas",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZllhNUdYVlh0aW9uMW1BcnJlVXZib2JtX1FUNFdJZUZsSHN4cmFYVWFQZHkzb0g3dEViWTkzbTFmY05kdndTTjZrYVMzb3dZaHhvT1JqekZEc21jOWxQV1J4MThKNm5hcmhLeXFtUWNnaldrdWx5WG4xbk1NSWR0X0x4VXd4RlAzWU56YjQxV3pUUkdWMERjck1Lcmc3MzNEVHRHbFk2dEU?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1466",
+      "titulo": "Johannes Schenk, ligado al Bayern: el portero del Beveren responde",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZWZSOFN5Q0J2b0EtYXBwUHVMaE84WW00RFlUdnl4VjhDLVptT240TWJBMVR1YjR6X1A1MHg2SEluOVRURElFU01ROUpuOEhMQXdMNW9MOFpLNExHNzhjbVZOc3kyUFE4dzdycjFwRV91MUw0QktXdkpyNHdJWVUySFFkMEdWclAtTjBtamw3ZE1oWXZPOUplMWFIUEpyOVRnVTBPY1loRkY?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1467",
+      "titulo": "Lucas Chevalier: el PSG prefiere un préstamo antes que una venta",
+      "competicion": "Ligue 1",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3pzYndEeWlVUW10RUpkYURCZ25QajVEdjBkVE8tNmNjUG5wLTFRVXBJME5yVFllbEJCSjNneGlYUlFaMW05TXZ0aE8tRHdvX2Q5UzNHVUp0OE5JTDNvNlJkRFdkVmZlZEZpdVl1OS1uMHg3V1FfYXlaMXpZQU1jaDk5UVV1aW1zWG9OLUhYdURGS3VSUlQwVjNFUWFxcFktV3VodldHeGM?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1468",
+      "titulo": "Anthony Musaba, en el radar del Lyon tras su gran cesión",
+      "competicion": "Ligue 1",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tu Futbolero",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQazhGUFFoYmtNWkl4ZHVCUHlMZ2RaaTVJelRyYURoNDZZNGVzN05fZjVEOURWNDkzOHh3RGxlcTZBTzMwYjhhcmdSWl9oUk9VRk5qZTFMZlVUSl9heUpqYXdMaU1Fc2VsM0ZXVllRNmpDdkNYTDN4OC04V3Z6dmNRbnJYczFWdHAzSzVLejB4aEhHcllrVHFnTi1uZ0NBbjNGeGc?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1469",
+      "titulo": "Una razón acerca a Michael Olise al PSG por delante del Real Madrid",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEZBc3JfbE5taS1YczRMX21ubjNNZW52dHFiMW03elpEYUlELXJETTNkX2toWFY0WGZHc3JCRWtsN05uVWJJOFpVUTNhQXRtOWJTZHNCTkJyR0xIWHdfR05oU04zNEpjblZodkt4SHFVaFVFdFlpamptMVhPQ29ZZWJkZHEtYUdWNWdna0ZMRkJoYzEyY1VCYURsRUVJS2RKMzlQSDdHaVRuUGg2UkNiUDNISQ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1470",
+      "titulo": "Robert Lewandowski recibe un guiño del Bayern Múnich y Atlas enfrenta un nuevo obstáculo: ¿se aleja su fichaje?",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Soy Futbol",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNei11WkhkTXdyTlJKUW9Ndndqb2ZDeFB2MGNPYlFRMGs4cGV4Njhfa0FGWG44SjZHTG43Y1kyV0ZWazg1SFVhN0xnZ2hJMmZRbEs1amhuaTlwNGxpRGNjMC1vVGF5Mi1Uc01ieDZQNGpNM2RWTWV0SUVuanBPS19oaHNTdU41REwtNW9qMUJqZWZteElwVmdnQlZncndMYjl6c19wUTA1THowV2hndGdnTl9yVF9nTDRBRlpIZF9KMkczc0ZPajB5SXlnb3FhQW9lVFVybTZOdlU3UldDcE9feDlUbEp6MldLWFY0eG1LdGVFMVNH?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1471",
+      "titulo": "Lewandowski y el Bayern: ¿regreso posible a Múnich?",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeURQZWtRUkJDaW9KWVRkaXc5Q0hzdVA3TG0yTTdMUlRaR0szSGdZajhHX1RCM2VEVmJfMG1XWFRTdXlaRDZNWk1BSzZpT3B0OUF5QWp3MUVDQ3VScHdtRVpweTROTFhSbWxUSi1ydkFXMFlFWGZjdXFnTFhYRFdqZDB5b2JEX1JaQ1hLRi1la1FqYWtZYTc3Q3ZFdHlQd2hUM2NJWW92VEViYi1xdGNmMUZvWVFHZmpyUno0?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1472",
+      "titulo": "Michael Olise toma una decisión y da una nueva esperanza al Real Madrid",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Fichajes.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZnZ0c0d3UlNWSGoxcWxqcXE1Zm5FVzc5TXBIUUMxeTk0S09kV3JpUHJWN1pPamdYVGswcUtGZTBDUTZlbkRjb1ZMX2hvR3dldEtZOHl3UmljYTgwSjR1ODEzUTRJRXFyS2pCZmhuRGR3cV84RVk0aXZfQmZYQzZDRlJaNXF3OFR6TTJDVnd5cFhoVE1reGV0RVdIZFIzQTdDUk5DeHI0Q0JXRTdoMmlIYTBqUjl4QkZn?oc=5",
+          "fecha": "2026-12-17",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1473",
+      "titulo": "El Bayern prepara una lista de cuatro porteros para reemplazar a Neuer — informes",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHluaTc1NDJxYXdPY1dSaWttem0ya2RIcE5Xcll3RWlZOVM0cG5iOGF4SmdZYW9oaXc4dlpNbXJXSkw1UGlVRXkyTi1YOVhlY1lLdm1xMHhSOXdIblFTT2tnQXpPSDlPZzlzREVUVmNzYV91aFpSdHNEU29qb0pDY3ZOY2FHR1BOQUluWkRUMGRpcDJraEtrRUgxcm54VEJlT2tsMURwOUpvd0RsTXZvbWdad0poRmF4amQw0gHAAUFVX3lxTE9CdFBTVy0xSXdvYWdDWko1dDJqQ1BwTE5TVHlSZVhjOXYyYm1seENIRUw3LWwwNmdLRG5IMzI0MkJsakxvcVFuYlpYRUpuaGxVaklwNFR2and2aGt2Q0Etd3cyRUFVemZxcGt1ZWxQUzhXcFJsRC1iRDVEcXRBX2x6OVZwX04tTWpyWnJwdG85aTNEZHFGc2JYcFFFMkVmZy0ycDFncWRGQmYtMV9Kd1UtbVRxQzBEdkxSdzRRS1QzTg?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1474",
+      "titulo": "El PSG deja fuera a cinco jugadores clave para el debut en la Copa de Francia",
+      "competicion": "Ligue 1",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc203dk1DQ1lNMXNNdDN4UmNaSkpJUnJzekxIaXBzRDUwRy1TeDNWTzFjdnJFRTVCUU8tRk5vQXFGLTdEamZIZFFhenhTRGhQV3lHbnM4dzJ0WlI4MUlOQmRNRS1KOXFsWC1fRWE1Vmo2d0haV19Idjd6TUR6SDdILUJqTlNLREc1YlhNTnR4TV8xNmc1MjdnaV96LXVBQVN6NFlIVnFkZFJIZHJMeUZDTlRGOTEtSGZU0gG-AUFVX3lxTE5PQy1xTllYVnNZVFJPd3pCX0VlS0NuWUhMdlh2X2M0aWg1RlhHQkozQVppU2VkODRDRUpEa1NXLUpINVluYzY4VUFoaWJ0T1lWejRTczZ2TG5YZ3BjQzh4WGQ4Qy00dVVzRG5GRmkzeE1JWkNIbHo2aVJCb0N6akh4ZEJwR291YnBGNlNpamRmTkxjaUwwaXkyTTJ6b1pPT1Qzek1uandDc0VvdXdWczZTX1M5WGdaYnpYdnlhT3c?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1475",
+      "titulo": "\"Será una buena prueba para nosotros\": Caqueret, estrella del Como, sobre los duelos de UCL ante el Barça y el PSG",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdEp3dXdTcU9WeFNPYi1HWl91c0FSYWlXZE85azlMRE1FU3FYaHY2OENBdWVpUlJGRXUwVVItWFZRc0I1S3RCelh0azk2aGVkc0NMQ25UQnJWTWFvR0swTG5GMW9tNDlEVzM3c0VCVnhxbnJyYW1tNnJ3THpsNTAwTDRkUXVTck9Wa3BvMXBRWE5TWHJEdXdNYXR6TE5JU2FxbUhYR18waWVXV00zc1ZWd0haRV9ERVdIb2EyMER4TW50cDJsa3kyYtIBzgFBVV95cUxPWjQyU2x6cHg2dmZPU3V5WmpnOFI5WnBuSHlUbnN6LVp5OXlUTElpcnlYQlVYblpWZ3Y1ZThUdmluTTVlNktDdVJHOU9fZlBMNm90a3pTSXhST1hpQi1JQkc1dGRKN3NUTUNrQl9TWU1GbTNvcG81NGZLTmR4MjBVcWVERDRFcVE4RVZUb0pQbjhOVTlaUHVtODZyY1hvXzI1Q0hfWFdQQWVUR1JvZHJRMmdDLWFkVkR3LWlKTkJGdnFXNnRIdUVldjB3MGtDUQ?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1476",
+      "titulo": "El Barcelona y Real Madrid se pelean por una joven promesa francesa — informes",
+      "competicion": "LaLiga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUm1fVS1WQUx0YUVKcUNJbXZfTTgycUc4MHdKWHN4Z3cwOGZJNkFoU09pZUx4VWpfbkJrUE9KbldmRG1WUncwTVVFc0VGMnVBNU1CZTU2WF9XVF9jdUo5c0VVUWNfcktwVnNOX2Y3REtrS2lRLUJ1cWRLQkI3Y3RpRWppRERKQV9EN2E5cV9CekQzZFJYTVZsUGxkQm1kelkzOFpiYXQ0YmgzTk50NExqdWM1cGxjNlnSAbwBQVVfeXFMTWtTc2Njc2F1WVZEQUVDd2pEVkNVZzBJZktHVGw1YUN5U2l4cmNlZkpZSXVmRTBqQ21FanZoWTJ4aW9tVDhQeVhyanZrT1JqblZMeUI5aC1PM2M1ZlgxYWR3Ums0NzBzMUN1aTdMRDFySGNqckFWWHFlMHNHVmpwRFNSTjVZZjhfSlV5RnQxNkxkLXZXQldBQXVvSHNvdzhUSXhGdmVKd1V3YWFOY3pWNmEzV1U1Q0JRQ3owY1M?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1477",
+      "titulo": "El Manchester United y Real Madrid, cerca de cerrar el fichaje de JJ Gabriel mientras avanzan las negociaciones por la compensación",
+      "competicion": "Premier League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Tribuna.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnRpbjJzN1gyTVVyVlh0VHAwSFRwX25VU0E1T0k5dmV4VWlGaHd5b2JVTm5TUm9DNldYY0hKU01YUDFxcUdqdE8tTjdTTHZReTdTZVhMdlVaNEtwX1ltNXVnYlVIYmx2UV84NGEtcXE3dTVvWXZROUlrSVVHWjJPZklmOWlKMlkydGxlUGY3N2k1aGt4VURTLWhxQXdYSlhvWjhzZEZCRWIwNGNFV3c4QXpxWHJBM3VMX3ZLQl9USlFHVHV4WU5tUtIBzgFBVV95cUxNVUJoMFhFeVlzT0NOUENBenhnemhMYWRoUld3dXFlc2FDSzdPQlljYlhWQ0hoSDJVa3NXNzdOdjZwbnpUem42UWlIbGZib3Z5M3huSHpXbXZhV2tubU4wUnJwMnFFSmJDTjYtRXp3RUNzakQzNnVYVnY5TzNkd0ZwYW5oTDlmX19udmlibDFITTZnLTdfUEtfbzUwRHpYOWxjeHRubm9qcU1tUll2blZXTkxXN0FKX0xibnZvQkE1dllaandyRm9hRGxVTGxlQQ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1478",
+      "titulo": "Michael Olise podría dejar el Bayern este verano: dos gigantes lo quieren",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Zamin.uz",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLVp1QlZkaW5WMTZLV2NsVWIzbFd0MXFfa2M1WlI0ZFZtTjY1cUw3LUthdlh1RDNYOU9ha0ozVEJpTVNhU2F4dWtwbk84ZHpldVctLWw3U1ZwV0NjQ2NtYzY0TktESXp5YTVSeFNrMVpCYnFtNnJLcXlqR3JZeXEyOXF3Q3lqWnVJWVItY3lDeHowU0JqbFc5V1BiYWtEQUkxZm5nLUQ2QXlxLVZNTkI1MUN3Yw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1479",
+      "titulo": "Alineaciones LASK vs Fenerbahçe | Champions League 2026/2027",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmZGU1hRbmRFUmZET0JJZlJqSXk0M0lKZkFCVkZyQ3BKclJUUmNfVU5ldmh4M0JjT1k2aGxrRGpfNDdiM083d2hEcFRnbnA2Sm00dU9UY1VEU2lwMlRtNUFRY3RXM2xlTFNhN0pObUhWX3lhT0xmQmJwc1BfX1FCMm1mMVRBUy1WaHB4VUc0MVBvSGZOa2lVcWRHUlpWZWZGNW1WWDcwNC1xal9pUS1ZYnhkSm9sZw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1480",
+      "titulo": "La UEFA sanciona al Marsella: jugará sin público el resto de la Europa League",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Claro Sports",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTTd2MjU1bFpacXRzQU5oQ2QwVmlFMk9LMElMVmtOeF8zS2dWaW1XaTJCUlV4ZFdsSXJoSmRzTllVZzg1Rk1iVXRDcU5hTHRHenRmN3JvXzVLVkpibEw2TnhiVDRGQkdFYUFzQU5lZ05nbEhSTkVpbFJIQU0zOHNDczBsY3RMandNd0NSV3E4QjRPc21SU3JVWTdId0UyQm9SZEplYXF5cU90SnBjZk1qS1V4VC1BeTdVNVJyX1N0R1JoMzlw?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1481",
+      "titulo": "Marsella recibe fuerte castigo por parte de la UEFA; jugará sin afición en la Europa League",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "El Universal",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNkdHcUdHSkVvTGFMRW1BbDJ3T0RCWHpoQ0YxYW1VeW11Y25IbTRtdUVaM0ZrZ3JIUjVmTllBVlBYN0F4VktEY1lCZGRmYmt3a2J4SXRDVmk3Ny1Oa2M4RGRUYldnanMyWlRmM1lmemttVmpwTUdpdXN5ak9vdlhHcURtdnVVS21namhFNDVFd0F1dEhWbmZEWnliSzllX20yaEp6WGdfQU1NRGNPTVo3bjdXY0hPYXZWdnR2YmFkdkllQm5PRHREUlJwSdIB3wFBVV95cUxNbDY3RDNBOUM1amc3UXI0TGJyYUdZVWozVmJpYThBVXBfc2tnWWE5QXBoZm0xY1kwbjFSVUZsWmRjNGtTeTBmc252S2RpQ3I5N284RlUwbUpxTGdVRmJOUHc2eWduaERfeXN0NUtTNF9yUTNEZ2J6XzFTSWZtZm1URnJsLTBHS194TVdlOWl2YXJBaHNCal9DXzQ5VE41c1RwcmgwcXItNXV4cDZ4SG1UaFNQUUc2bE9CLXhneldWNlo0TG9wSnpPdGN1OXk4eDFfOWJBUWVvNEJLMWltYkR3?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1482",
+      "titulo": "UEFA sanciona al Olympique de Marsella en la Europa League por violencia de su afición",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Milenio",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaU8yQ0FQY0RjR25LWExqeDUzWVZnbzJUSTg1czZTTDR4b2FHSlJyTDJFY1RidXdTeWtlMUtmZlpmREE0RDR0LThLOV9ONVc3VlVWcloweWV2aE16dVkwdnYxSlctazlrR0lSMS1WSmVVTXh5ZHNxT2drUTE0U2QwQ2dTLXdzcnpTcU5iZnRqcHlNT25xUms2T0JwUTJhMXlQZno5NTR6d9IBpwFBVV95cUxOVUZBdU5idjB4akQzbHY4VUU0Zk1Od3BPckl0cDZENXFXa3dyOGt3c1A0MDVSdjg1LTlRZ2Z4dGFiSFlWVTNaZXpwWFl5Ui10U3R0M194bTM5Q2pLQnkyMFRGQWpmZ2EtRWtHN1VGcnF5Yk40Z2I5X0w0NUp5SkphVUY1WUlBQ0k2OHlUbkt6d3JqdGF5akpQT1BpR2xMMTZ1VU1NMWo1Zw?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1483",
+      "titulo": "El Real Madrid Femenino se mide a la Roma en play-offs de Champions y evita al Barça",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "VAVEL.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYi1kVTVYQXJJSHhIcHdxVUxUdVViTGY5VWZ6YkFLS2JwZ1ItZHRuZzR4NTAtMnVqRkpySzNfbzlGZDd6Rm0tOGRUWkQzR20xTElrWDNKUU02anA2VzE1U2Y0N0hkRjRXd1kxalNWQWtuYVdaX19zX1Vya0Q2U2xjeDlqUEtMRzBYeENrcTJwU0ZYYVFUd2FXcVhMRXBNMHJ3Yjk3UkZUa3hsbXY5cjVrTGhUSkxmdVV3MmNSRDNBMHl5WUM5eGVyYw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1484",
+      "titulo": "Sorteo de la fase eliminatoria de la UEFA Women's Champions League: ¿cuándo fue y qué equipos participaban?",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "UEFA.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSjNuVFdrRWtqaTFZcjhVSW9uT0lDTFlrYlNYblhXOUdEVjNtZDRvNFQweVBkdFlWZzlfdWstVUpJR0ZZblZpRVFVdDlnNGJ4OWpVNmo4UU5NWFVvTTRjWWVDVHVYMGhVQWUxVEFkdEo0QW5OdDAzNXV2aGlYS09aVTJwN1ZsbmRNa3VnRVpyRVRkbWpwa1owTjJFdnloUDA5MGI3LXdVaEozd0FNTmF6c1VzdU00anFJdUs0ZXpla1dDU0lULWRzdGNZZnhNQ3lYOGJUa3hGRUc4X0Fq?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1485",
+      "titulo": "Alineaciones Lille vs Bayern | Champions League 2026/2027",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU3RFUXlLNkc2WF9HVUxPOF9Rc0NSN0NZYjNDR0tTbTI1Zm9NY2E2aERVVTN1dnVnT2NpOVp4bEJhdVpFclpjdVdGeGFtbjgta2VQWXE3dU9YX2hkMm1LMVYzUlRlSVJTcjZQQXNmOWgzbjBqMDZqQURiOUc1cmtEYm9qT1ZoV21falhMRS1FRjA0TVlJRVJPeW5BbER0T0tUY3V4WkItZ191ZDBhVE16cE1fSHljdw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1486",
+      "titulo": "Tercer baja del Bayern Múnich para Champions League",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "TUDN",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHgwVEdTSDAwUjRaWXIxeTBXa2JWdW1LSnJubm1ON1JEOFBDVnZOMV9HZnhCeW44Uk9NbWFEYk5SX0JmUWlYNVdJbW5neUVVWFRZR1ZOZXh4RlJLVU54dkIwS09uczdTUWc2S1lGMU1FSzVDYlMtaEFjTlEwbTZ1OHY3X2YyZDhrbmlSWUJ4S1FmbC15bGNxeFhFSGVmWFF4TWxKUlg0WTZNUm9mb2d1TFBaUQ?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1487",
+      "titulo": "Alineaciones Marsella vs Levski | Europa League 2026/2027",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcUVkR01tZ19JV1Z6R2JZbVA0TWZfLWRKd1JGNC11d2IzdWJtM2pVWXNsbEktb3htWUNYc0hOcEVWRUJkaGZMUG9nc3hxNGZRa19WMjB5b1NPdFRhWGZRTUlwM2lIcExfU28wX1I4T09ERDRZY0RQWGtvZXZ4NmRaeVZ6M0ZEMHMwdkhEMWNidHMwdjZzUVN6WG5MUDFtLUdEak5aRlFfQVJ5ZkVvZFduS2h0NjBYSDNUdjBn?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1488",
+      "titulo": "¡Orbelín se estrena con gol en Europa League!",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "TUDN",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGZUU3l0QV9SbXhWcjJNTzk3Ni1CcW1UUlh2WkE4TnFMbnJBYmJRZW82RkRFUHNSRHdjc3ltXzgxQV9vdXNRRlhFZWdJOXBmOUUyR3ljZjY3MVJyMVQzbERaOWNjU19TeTZmem9Pd2RiR1FOZnlhN1BUN1FGczJfS1U0R1VJODZPcVRKa3llV0hTQVBCTnZEU1VPRFFNaHJVd2tLbHFIaV8?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1489",
+      "titulo": "MNK Olmissum-Barça | Alineaciones | UEFA Champions League de Fútbol Sala 2026/27",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "UEFA.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORTFpMkFNLWJDQ2VlSUpCMkpXUVdJMVk3YjNOZmJKM21ydzVkTGxBZVRhOWFMZDhlZFdvbXdmdVNLQXJMbXNlODBVY2Rvb0pRSk0wb3BFQTFUQ1hDdmVyaDRldzVpd0hrWU0waHprM3h6RV9qRFVJa0h0MEIwUnBPYkx0YVgwMWhyaG8za1ZmSjJXUDdVVGc?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1490",
+      "titulo": "Alineaciones Friburgo vs Twente | Conference League 2026/2027",
+      "competicion": "Conference League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbmNoOWVSVktfVmRBUEN5NHZLMFQxX2NGdllQUERPcXhYZVF0d1BvQ2R5QXBNRF9obzQzVm1JXzhBdlN2YVVmSWJjNW9jaDdST0g0cV9mRlg2TzlEdEhieWpjcWZtcWRFYlExYWJXT2dkM1A4cVJET2JDZlRudjQwQVhvQjlXTEVjSkJkTFpqcmZ4TUthOThjYkt0dndobFE5WVZRR00yTDF0Nk1wYWxhTUhnTjVHM0M1cmZMeGphbXM?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1491",
+      "titulo": "La UEFA castiga al Olympique de Marsella tras trifulca en Europa League",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Excélsior",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYTRxb2FndDdyMnFaUTlYT2x3a1lacF92RXJDZnhfLURncXNYVVJ1ZWhvbG1zRk9RVzBSeDZ5aEJqMTZ6TTZBVXhEdS02UzJraXB0UVpjSExhUENrY0RsM2FsU0tNMW84WElxd3RjTmFsR2oxcGh6VUZibThnbGJidjg3WmwtX2xmb2ZwYmtWZWpWV0NJeVhXSUJ1c2NZUdIBowFBVV95cUxOYzlaVThRQmNqcTJnV1l2QnFYazZNZmcyREdrRDRCNUFmZ3ZaV1h6a1k0MTRBWDM1cVVsS1FiN2EtcWUzZEhhaWxPaktrbEZJdkpHRHgwREVvZm1iazJxVV8yVXV2MlVTOUpVVDdOTHJLdnJkTHY1SjdHYlctMlJhWE02cDBHVUE1QU8zY3ZLcURwZlVZQ1VPbnpaUUZVVUY3cEVj?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1492",
+      "titulo": "Alineaciones Anderlecht vs Hoffenheim | Europa League 2026/2027",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeV9zZWxzaEJ6bHFNejIxaTVXZl9YNVNISlJxc1BYT0hvVjV4bzBYeS1tcXdiUVZaNlpfMU1CR3ZTM0hxN2pKVGxJeEJWZDJLTEsteXFFSmJpYjhpdVUteHpNY29CVXJrRmNJNmxJZlA1TEN0c1p2S1E0MmRuMkROelo3Q01TUGhEZTJ5ZVpGdzU0OURGUUV4Q0syUUFpWmxjWHJjemFHMEg3RXBfNzE2Uk9BYVVEUl9YcWFV?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1493",
+      "titulo": "Inter de Milan es semifinalista de la Europa League",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "TUDN",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYUV2b1VvaW95VGNlV1otckE3QjNxYXh1LWJmbXdwOFdFbGRxU2FJUEszWVQ2cEszX3hsbmJ3cHhtWDNYb2FYaS1Jc0ZzdmgwUWdKUHpicUxhVlIzcW9kZGFLVUYxLTh0VzlyU0RRRDRVMUMwa05ScV9HX1h5MXhEUkVhc3dMajl4bnlwOFEwY0g1aHJwMTFzSHZUZDVYcVpnOF9oRFFIYVQ1VER2Tml3?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1494",
+      "titulo": "Resultados por equipos de la fase liga de la Conference League",
+      "competicion": "Conference League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "UEFA.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY1RkWmN2OXM0NGNNQkc4SWhFallyaUNPS19PTHkyM1hEVGVNai1wZ1lGWmZka041RG1qM3ZuTjVBX3pNRDJFRTQ4SmdHTXB3d1Vqa0FJUVNFcWpfaE9URFhzdmZVSmQwMndENjdzdXB6QnVSbER1bHJSVmpEM0d0STdyTll6cFFlLVBYNlVRbDVJdEtVYVJwUk5nZUtTUktIbzV2QmU5MjUzS0Jkd2ZoZWoySC1hRUlTWDMzc3pRZk5wM0ZPOV9uY1J5UHhtV291cGloZFRuWTY?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1495",
+      "titulo": "Alineaciones Olympiacos vs Milan | Europa League 2026/2027",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3VhX1RzVFFvUzZmcHU5YnJpeWJHUWNnam4wMVNPWnFnYUFyUG12ZjFLY1h2SVVKYjRJMHpBYWNpUHlkYTVRams3Y2FxNTNUaFdoUnR1RUpua3FkNFhsMDlCMmRaQ1ZDcGhKbVNyWW5zN1daa0hIMHpKYUc4Q1JQQmN5X3pNbURKZjZySVFORnpsMmFXQlg4ejNIaHBlbVpGVTlWMVNPX3dLM1c0RDl6dXJvV1AzOHcyREpr?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1496",
+      "titulo": "Los mejores momentos de la fase liga de la Women's Champions League 2026/27",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "UEFA.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONnl5clRhQkE0Wi1uaUFWRklUNEQyX0JsQUUyb3RxY2tzRTgtclk5ejJwZE1yYTBxVzFOc1JBUklHWlNabkdrWmVuWDFJX1lLNjVLOFNPNVJLaUt6a20taDNYQVVIek5tUnNZVXlGTXB6UDExRFFhM3FnU1QxajJKbEU1cFVwMDY0VzlQc0dhWmhQcE1adXM1eDkyWnhsNUNIcFNWX0lkcVB3R1h4LXBBNTBiWjJoci1CMUctWFZ6SzhXQ3R2X0gzTURGSk1kYTl4bjU2Y0tHTWpqUV9ld3dj?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1497",
+      "titulo": "Alineaciones Egnatia vs Lincoln Red Imps | Conference League 2026/2027",
+      "competicion": "Conference League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUXdoV2JMZjlBNnVPekk4UDBJUjZ1LWxyc1Zad3diT21yRGhlSnRsR1M0VFE5cnM3NmgwUWZ4cm1FUzNBQkhvZVdQeTRaWklkZE5sX053d1hlRkVQYjk0QUMyVVl0TGF6aU44QVVDd0lsS21FdEE1ZjJxZS1TSU1tZnV0SEpiUG5lRmZTWS1qQ0RwanpZbXZ6YnJhQUdjZDZ0a3Z5WmVNbTFHN29xMHhuMTFwUkVFSW5jeTNBdEZCVkU?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1498",
+      "titulo": "Alineaciones Lech Poznan vs Ferencvaros | Europa League 2026/2027",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdXN4c3hDM3o0QzRpNUJ0Rk9POElGSVZ4bUdTMEliR09zb2xMMWxqakloTHFCdEZfdUNLY1FHcm9YQTJleVktM1o4N3drX1lPX2VDajhuNUx0V2R5OVBKRG5LRVo1OXVxbFBYNGNRcG5NbnQ4NThxcHk5ZjVCc3ltUndJWkpXSm9uVUc2b0dMY2xZVlBfZEdDOGxldldKaE5EVVRiTWpPeGU3RWpGUFF0b2R1cGdOQ2RwOG5J?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1499",
+      "titulo": "Alineaciones Omonia vs Celtic | Europa League 2026/2027",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNHEyOUVfbWk5cHN1MWlJemREMGQwVUFPcE94cE95WF9yV2w3R3V2QUh2cTZuNE0zcGJ5SDZuYTMwTVIwaTZ4dGlRMUFLOXdwczdfZklqeWtmcWZvSDlhYVlMRHZDRHFZUi1pM1lPU1B4R2w4Q2ZVMjNadHJ3QlRzMjE4aTdOOTdISk0yT1U2QzgtM0ZXZ2lrUTVNQ1NaN2M1QWFzSE5yVTctRUVsT2tyYjg0QWJ3TmtBdEM0?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1500",
+      "titulo": "Alineaciones CSKA S. vs Trabzonspor | Conference League 2026/2027",
+      "competicion": "Conference League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWG1kZU90R2VMSVRqYVFjX1VfaHFsbWFmRFlGNUR0OEw0NVNvTnFQMFFvamNzNG9ZaDFSWHZYb3IzRkgyQVJsUEhxcy1GdkNpR3ZqUGZiblZ2X2RNaHk4QnRqNHNiNFpzTkYzVWw3VmpVX2NRc213WGdDaVhvWWMwSzI1ZnBQajJZMmxuanFNSU9TWVFKV0Z6bW5EdnllWnRuSkVMcWlFRU5JRmJJallsLTZNdk5uQzdEd0s3SGFaQXM?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1501",
+      "titulo": "Alineaciones Sunderland vs Jagiellonia Bialystok | Europa League 2026/2027",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeXRkNW9FTmpZR2dQZFJzNlJnRXZYYm02TXBJRjRUS1hDcHp5dWxqdVQ0Y2k3aThhMUNMYnotM3VZcWRyb25LbE9hb09rT2ZTTE4zR1ZQVTJwb0YxXzQ3R004ZnEzYUprRWlnd2FtdldlTTdRZk4wNHRRQVoybzhCalR1UDFoUGNpZlp3aWxxX1YxNU5US1l6djF6cEtzUXRvU1lqemhUb3EwRktpU0N5c1FWSXRLQklLT2xv?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1502",
+      "titulo": "Alineaciones Aston Villa vs PSG | Champions League 2026/2027",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUxYZjRicDhidWRDZVVITnFWbHp1dThWYzhaQl9iX3E0cEVUYVlQMmU5bzBuTHVzZG9VWnZGb2JRN1hxZXc3WlU0cTd1anhDNFY2V0FEb20teDZwSUZsWGlWMnRJcXhHNE1Cakg2UzUyc3E2R0xacUtGUzFXVVQ4bi1kYXZVa3VoRmxXY2thcTdsd2szOGM1UXVXNlhIaERvNHVLX0xQeWRFSHRvTm9tWGxOQjNsUQ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1503",
+      "titulo": "Zidane perdió una Champions League ante el Real Madrid",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "TUDN",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZUNpS2F2WWVNQ1FoeTF1U013M1BvRXB0SmU2a0h6dUJsbTBZbE95Zi1VVUFsVkpoUUxXZC13cmc1LW5xYTJYelpIaGVSM25hLUJrTGczaVRrQVA0ajlMcTNKb04zbWEySlVOczlwOHlJS3RFRHdsNGYya0NZZVZQNVBOcUQtWHYzbjhiOE05cWFFOHZpUmRCekdMbF96ekdMMDdGS0RaTkUzUndsYXdvWHBjQU9tb2c?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1504",
+      "titulo": "Alineaciones Arsenal vs B. Dortmund | Champions League 2026/2027",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRExUU2VxU1BuQ3hDcUlsUTJ6TDNwY0FkM0pFaDhtUHJXendwQXVsaURwT3V3bFBXNW1MUXN5VmczSFZHM2ZzQnFmTGhlZURjcThNMkhnVS1SY01xQ3lna1lWRmhpMlRzLVZBaGgwcXJJU0VzNDNmZTVhSG9tZ25xRUpQU3R2Q0RQYlpHZzdtTWk5Tl9nNWdHSFl4bHhZejd1TnhHN01Kdzludk13ZVNnYnRSUWszUQ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1505",
+      "titulo": "Rodrigo Huescas es titular y Copenhague golea en el cierre de la Conference League",
+      "competicion": "Conference League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "vanguardia.com.mx",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNREZWTk51bmFrZDdNU3Q4QlZpR3hlZXo0M3M4aG11clpsZ1NnMXpjWl8wN0dKZ3dibFI2ZGdFOGVTc29IT0xwRW5jUU5la2xrYkI3Rk5ManI4STZBaHF6YmUxbVYxWV9tSk1MSWc2WG1WbmZJMk9QMExySi1JV3l3V25qY0RCSTVIQjRpQTUydnZTSi04RHBqdVVFeUtBZHpJS2ZxYkJRWHJLWWpRYnM4c0s0WWRSSU5yWndERUZoOUFsNWV4R0RsR1pUZWh4VzVldWZuMkZsalhWSDlqaDNuMHRGUQ?oc=5",
+          "fecha": "2026-12-17",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1506",
+      "titulo": "Resultados de Bundesliga 2 de Alemania",
+      "competicion": "Bundesliga",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "ESPN Argentina",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNbGpzaHdGZXhZNVZvY2hWT1pWMWI3bmVEVHJyZkp5VFFnZ3hGdWZJeXdnRnprY0pkMWdOeGJGU3Vvclc0MnVUWjhUUEY2Nkozb1NVeFpGRUtaUW5TYnk3TE1wWHg1eTFjNDNVTjNXVDFlTEpqb013?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1507",
+      "titulo": "Alineaciones M. United vs Roma | Champions League 2026/2027",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjJVWE5SaUFtMzZBUmxhdTBCbGY1aVhhelZkeWI2N0lRVmtvc0Jmb3Y4cU1wQVVRUDI2MFR2bUdBLWU1TVlCenRodkU3N0l3aFh5ejJIdkhVdFRxeUQ4bjhjYVZGNEY5Z01felQ1bW5faUZCVjVrRkhxZmprc3g0NU5NeUgzNHpqSEtFSmFsZ3pWS3VNd1F5RXNZOWtQcWFLWHNrUTFUTnF3SHlhNEY1bHlSd2Zpdw?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1508",
+      "titulo": "Alineaciones Bodø/Glimt vs LASK | Champions League 2026/2027",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUlZYWEyR2gtbXdtejdOamVvakJxeV93dFMzSDRKcGRROTFVX1hQVXFSUENGVmZwampZRmtEYXZJdWlxRzRTSmFSOHV3M0dxdEZDVGUyTXpYemV4Yl9XeFFhQnVWS0V4cS1ibkhIYUVMdmN3VmFzNDVCcW9ja0V3OEFoamR0U1dFZm5xTGV4WnNZTWlubkxmNTZORTEzWVZJMF83bExkUGp0aVNoMEg5ZWIyZW54UQ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1509",
+      "titulo": "Alineaciones Brujas vs Liverpool | Champions League 2026/2027",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUpReFh0YlFxOHEtVS1CVU1QM0JoNUxyQVFTWmtVeUhRVTlxWS1DRU82c3pyM2pkZ1Y3S3AyS21YQk9wMVQ1Q1RsZ0RaYTlGNW5BUW9TSTM5R3Bmd0RWQ09BM0lVa2NLRTQxQVYyQk9WalN2cE8yZGtPaWt3SlNNVHJMdHA5aFZsaUcwTXE1endDRFFSMUlpYVBoVHdpWXV4M194a3R3WWd0V1doS2N2M3ItcExCQQ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1510",
+      "titulo": "Champions League: Oficial: Iberia 1999 Tbilisi, multado con 50.000 euros por múltiples infracciones de su afición",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ucGRJVDNLTmFoNFEwcmRIS0NCVUdiQU1YNVVaa3F2SHZrUGprRnpLTkZMQmI5bm9wM1JkZ2I1MGNGX1VDRE5ZcnVPc08wSERVU2dxcURYRQ?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1511",
+      "titulo": "Alineaciones M. United vs RB Leipzig | Champions League 2026/2027",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcU9MZ1pXcUhHdkUyeXlCSGVLYlp5bEpXa3JHVGJrbGVZQV9ZaHduSkJLdEFhWjI5cFZUUGt5ZFJlRkU0NWZlSnBHczlzZjg4NVBISHltUktHU2lNX0ljdTU5V0FKMlotMThKMEpaMWpIa1BZU0U0LUZUZDFKTUFyalBzZGNRYnpkdC1MeEl6ZURiTDBPdzV3UHhSYW5GdTRuMEV0OFhZMk1rNUFEbnZ2QmhacWtzQQ?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1512",
+      "titulo": "Alineaciones Sl. Bratislava vs Shakhtar | Champions League 2026/2027",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWVNWSHRMbmE0bndVYnpwcEVDZWJ0T0V4emJPb2syMUVGeGIxMVhfbzhjbC02cWYzV2VPOTNaeHpjMFo1LU83UHlnTTNfMDNDTUE0bDE2SkxLeHVIa1FQc0JBUm9PdkFvRHB5RHBhdDFoNzZaUzZLODZHU2NMYmdydURmN0M4NGVXZHpGdmZKcHM4a0Fmem00dHMwa2hxU3drQmpSX05QRW9wWEZ6UlFVVGRoNmFQZw?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1513",
+      "titulo": "Real Betis Plantilla UEFA Champions League 2026-27",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "ESPN Ecuador",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVG8ydjdSazdQUzhZTU9IM2otbElid3RUNjVXV1dWUklORzdEanY1eE1iWGhWdm1ZN1Z4c3J6d0VxYi1vOGJjWTBhSXYzVy1WQXNCcm5neUJJaTZSeG1XUmtJN1BReEdVV2pOTThROW95YUJtczBXZHVqaXRZRjU0ZlI3R1JWVlFwckZFeG9pdkg?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1514",
+      "titulo": "Alineaciones PSG Femenino vs Juventus Femenino | Champions League Femenina 2026/2027",
+      "competicion": "Champions League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeWh3V0FvandPNXJBOHMtdnJLd25Kd2JEelRPRzc4cURrVzBHZEJSNWplcXE3QjEtbVRaRzF4emxnaWYxbUhhM3d2V0VBdlJEeS1qMHpiZldQd25HWFBRQXlMNFFuQ3lCc1hZdU5BRUxSdDRfcHBjSXh6Y0xDX0M4NXRXY3ByZ0ZySVh1dWhCRmtOa0lUdUtWckZFOVpNQzg2M1BEenZHeDJya1hfcjRxY3lKbi0xUDlsS3NPNGRSMVZPX2phMG9tbXRjZw?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1515",
+      "titulo": "Marsella jugará sus partidos en casa sin público en la Europa League",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "VS Sports",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3dQaDNBWFVGazZuWWczMWZrYV9RSURSd3BlZW12MWxBS0stRGd1cEhINDB1Rm90UlVobmZaNVcyczRXZzVydGF3RHhUMWdtMDFURVRSeS1FU1Vfd1llT0RTUGZ3MFBtZHFSM0l2b2pjTE5Qdmxpbjd3bU9iSnBmOHE3aFFrQzB0MWdjTlhnQWZiN1hscGc4Tm5XMG9uRzRXUldwbFpFeUtTcFpac0Q1Z0R3Rzg?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1516",
+      "titulo": "Estadísticas de Goles de Juventus",
+      "competicion": "Serie A",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "ESPN Panamá",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT2hvNTlrLUg1OXBOOVRDakRFVFdGRnlBNkRlVTlYZTNXRVQ5LTRULVQxQjkya2ZCRk9vd1dOd3pCa29yV3NTQnRIQnI5Xy1aR1A2ZjRvWWVpZHM1MWxCamRQMmtyVE1kM2tVS0ZxQ3gtME1JYkFNclhQMmVKZTgzZTVsaDZjQkw0czU2c1AxSUlITXVkdW9vVUlxQkx3X2Y4djJ5Y2FDRkxvOS15WFNobmVvOA?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1517",
+      "titulo": "Alineaciones Rennes vs D. Zagreb | Europa League 2026/2027",
+      "competicion": "Europa League",
+      "equipos": [],
+      "estado": "reportado",
+      "fuentes": [
+        {
+          "medio": "EL PAÍS",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTlFMzluWUk5Wm5pcS14NzZOOWVwZmktXzZuZmxGU052SlBsT0hSNXhwdThnZUdaMmdGN1QyYlVnRVMxNkpxNGNFcXFvTzhMQ0tzZzRZSUx0bEdjVU9GWDNqdlhCa3NaWUNOVExGei1xY0duN013M1lZcnZVdUx2S0hXck4wUnRfaGVuOUtTYlJydS1sVVRuX3pyOExmWkRzaElkMEhFVHM1c3dscVhxbEptSkJJQUpxVUk0?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "reportado",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1518",
+      "titulo": "Aris Limassol Plantilla UEFA Conference League Qualifying 2025-26",
+      "competicion": "Conference League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "ESPN Panamá",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM1BSXzZRWFJsSXlXVDM0dmZfRTlOQmQyQmRFTXplRGxVdmVncVRSNlp5Mm1Od0ttVVVhaTBNemt4ZHhQVVhlZ2JjMmZ4WTlndkNFZmdqRlhJSzZSc3c0U2RQRElBRHdGLWY3ZG1ZMmxCSjBrRm1wSV9xTjRORDZWNGd6N3gzYjQw?oc=5",
+          "fecha": "2026-12-19",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
+    },
+    {
+      "id": "N1519",
+      "titulo": "Equipo de FC Midtjylland - Plantillas y estadísticas | UEFA Conference League 2026-2027",
+      "competicion": "Conference League",
+      "equipos": [],
+      "estado": "rumor",
+      "fuentes": [
+        {
+          "medio": "Las Provincias",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXY0amtDbElaeFNUNm95aWhERThGTWxVckhfZld0YndBUHJpSmxnc242VUM2STlJMC01aG5GdjhYS1pDNEJoeTF5MXFiXzZXTm01WFZEN21rbnJUdXYxSS1nQm5Ha3pQZTVEUkM4SjZXQUZvYVA0c2F1VzFnaUFTZWpzYnoteklNQzV6R1Rnb0dCVi0xcXM1bnU0c1kyZ2I5RTFXZ1VBUDJGT2NzTVFLUTlNOEo4b09HR2hFdENpOA?oc=5",
+          "fecha": "2026-12-18",
+          "oficial": false,
+          "desmiente": false,
+          "registrada": "2026-12-19"
+        }
+      ],
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "estado": "rumor",
+          "motivo": "alta"
+        }
+      ],
+      "creada": "2026-12-19",
+      "actualizada": "2026-12-19",
+      "notas_editor": "Alta automática del radar RSS: verificar antes de trabajarla.",
+      "aprobada_para_publicar": false
     }
   ]
 }
