@@ -76,3 +76,34 @@ class TestEleccionAutomatica(unittest.TestCase):
     def test_sin_voces_avisa(self):
         with self.assertRaises(RuntimeError):
             voz._elegir_auto([], "x")
+
+
+class _Resp:
+    def __init__(self, status, cuerpo):
+        self.status_code, self._cuerpo, self.text = status, cuerpo, str(cuerpo)
+
+    def json(self):
+        return self._cuerpo
+
+
+class TestElevenLabs(unittest.TestCase):
+    def test_error_explica_el_motivo(self):
+        e = voz.ErrorElevenLabs("(lista)", _Resp(401, {"detail": {"status": "missing_permissions", "message": "x"}}))
+        self.assertEqual(e.status, 401)
+        self.assertEqual(e.motivo, "missing_permissions")
+        self.assertIn("permiso", str(e))
+        self.assertEqual(voz.ErrorElevenLabs("(x)", _Resp(401, {"detail": {"status": "invalid_api_key"}})).motivo,
+                         "invalid_api_key")
+
+    def test_language_code_solo_donde_se_acepta(self):
+        self.assertNotIn("language_code", voz.cuerpo_elevenlabs("hola", "eleven_multilingual_v2"))
+        self.assertEqual(voz.cuerpo_elevenlabs("hola", "eleven_v4")["language_code"], "es")
+
+    def test_mexicana_antes_que_latinoamericana(self):
+        filas = ["a1 · Alcar · male · latin american · es", "b1 · Arturo · male · mexican · es"]
+        self.assertEqual(voz._elegir_auto(filas, "x"), "b1")
+
+    def test_plan_gratis_se_explica(self):
+        e = voz.ErrorElevenLabs("(x)", _Resp(402, {"detail": {"status": "paid_plan_required"}}))
+        self.assertEqual(e.motivo, "paid_plan_required")
+        self.assertIn("plan gratis", str(e))
